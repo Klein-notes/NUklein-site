@@ -1,0 +1,947 @@
+{
+  "siteTitle": "新世界狂歡 | 攻略筆記",
+  "siteTagline": "轉貼關卡攻略、角色簡易資料庫、關卡隊伍紀錄，方便照抄過往隊伍用✌️",
+  "myTeamsDescription": "僅存在你目前這台裝置、這個瀏覽器裡\n清除瀏覽紀錄、換裝置、換瀏覽器，或使用無痕視窗，都會遺失已記錄的隊伍內容。\n<span style=\"color: rgb(201, 164, 92);\">重要的隊伍建議用「匯出備份」存在你的裝置內。</span>",
+  "teamNotesDescription": "此區為  <span style=\"color: rgb(226, 96, 79);\">過 往 關 卡</span>。\n\n所有隊伍與文字，僅存在你目前這台裝置、這個瀏覽器裡，清除瀏覽記錄就會消失。\n可回 [我的隊伍] 頁面按「匯出備份」，下次匯入後即可還原紀錄。",
+  "stagesDescription": "<span style=\"color: rgb(79, 200, 176);\">【 12/20 】更新  忘卻遺跡 8-1 ～ 8-3\n【 12/25 】更新  永恆凝願 高難\n</span><div><span style=\"color: rgb(201, 164, 92);\">※已匯出的檔案，匯入時會自動對應原關卡，不受編號影響。</span></div>",
+  "cardsDescription": "初次讀取因圖片量多，會稍慢。  <font color=\"#4fc8b0\">\n【 12/09 】新增 『數值對照』實驗性功能\n【 12/20 】新增 「永恆凝願」八雲、玖夜、可爾</font>",
+  "stageButtonStyle": {
+    "fontFamily": "display",
+    "fontSize": 15,
+    "paddingY": 5,
+    "paddingX": 6,
+    "borderRadius": 4,
+    "gradientEnabled": true,
+    "gradientAngle": 196,
+    "gradientColors": [
+      "#241c0a",
+      "#1c170d"
+    ],
+    "bgColor": "#211f30",
+    "borderColor": "#574828",
+    "borderOpacity": 100,
+    "borderWidth": 1,
+    "dividerWidth": 1,
+    "dividerGradientEnabled": false,
+    "dividerColors": [
+      "#4d4128",
+      "#5b5549"
+    ]
+  },
+  "chapterStyles": {
+    "忘卻遺跡 第 22 季": {
+      "bgColor": "#1a3c34",
+      "bgOpacity": 33,
+      "borderColor": "#866f41",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#627a70",
+        "#237059"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#4e6b4c",
+        "#d2ee87",
+        "#4e6b4c"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#416859",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 3,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#2b3536",
+          "#182f2e"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 64,
+        "borderWidth": 1,
+        "textColor": "#d9b66c",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#514c29"
+        ]
+      }
+    },
+    "魔法檢定所 第 26 季": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 54,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#565348",
+        "#684a18"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#866e3c",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#37332e",
+          "#3f2f1c"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 62,
+        "borderWidth": 1,
+        "textColor": "#d9b76d",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#94703d"
+        ]
+      }
+    },
+    "魔法檢定所 第 22 季": {
+      "bgColor": "#211f30",
+      "bgOpacity": 0,
+      "borderColor": "#3a3650",
+      "borderOpacity": 100
+    },
+    "極速追風 高難": {
+      "bgColor": "#211f30",
+      "bgOpacity": 48,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 21,
+      "bgGradientColors": [
+        "#933438",
+        "#5e1225"
+      ],
+      "bgGradientPositions": [
+        0,
+        50
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#705734",
+        "#e8d9a0",
+        "#765c37"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#8d5858",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 3,
+        "gradientEnabled": true,
+        "gradientAngle": 185,
+        "gradientColors": [
+          "#5d0e2a",
+          "#5b3434"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#d9b66c",
+        "borderOpacity": 79,
+        "borderWidth": 1,
+        "textColor": "#d9b66c",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": false,
+        "dividerColors": [
+          "#c9a45c",
+          "#c9a45c"
+        ]
+      }
+    },
+    "忘卻遺跡 第 23 季": {
+      "bgColor": "#1a3c34",
+      "bgOpacity": 38,
+      "borderColor": "#866f41",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#627a70",
+        "#237059"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#4e6b4c",
+        "#d2ee87",
+        "#4e6b4c"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#416859",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 3,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#2b3536",
+          "#182f2e"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 64,
+        "borderWidth": 1,
+        "textColor": "#d9b66c",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#514c29"
+        ]
+      }
+    },
+    "舞動☆心願 高難": {
+      "bgColor": "#9669c3",
+      "bgOpacity": 42,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 41,
+      "bgGradientColors": [
+        "#924aa5",
+        "#de9c3f"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 135,
+      "borderGradientColors": [
+        "#e8d9a0",
+        "#8a7140"
+      ],
+      "borderGradientPositions": [
+        0,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#866e3c",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 8,
+        "gradientEnabled": true,
+        "gradientAngle": 203,
+        "gradientColors": [
+          "#6d4a3c",
+          "#573659"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45d",
+        "borderOpacity": 63,
+        "borderWidth": 1,
+        "textColor": "#d9b76d",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45d",
+          "#93703d"
+        ]
+      }
+    },
+    "虛擬性悖論 高難": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 50,
+      "borderColor": "#8af7ff",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 143,
+      "bgGradientColors": [
+        "#9d65c3",
+        "#75c3ff"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#66e5e3",
+      "numberColorDisabled": "#6e8aaf",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 75,
+        "gradientColors": [
+          "#64558b",
+          "#576b98"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#78f5f7",
+        "borderOpacity": 62,
+        "borderWidth": 1,
+        "textColor": "#81ecee",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#81eced",
+          "#5f88bf"
+        ]
+      }
+    },
+    "魔法檢定所 第 27 季": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 54,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#565348",
+        "#684a18"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#866e3c",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#37332e",
+          "#3f2f1c"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 62,
+        "borderWidth": 1,
+        "textColor": "#d9b76d",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#94703d"
+        ]
+      }
+    },
+    "靈魂狂宴 高難": {
+      "bgColor": "#181611",
+      "bgOpacity": 55,
+      "borderColor": "#8599ff",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 70,
+      "bgGradientColors": [
+        "#805bb9",
+        "#ba82f2"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#b3bbff",
+      "numberColorDisabled": "#a07bbc",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 29,
+        "gradientColors": [
+          "#6c5298",
+          "#a179c8"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#7abfff",
+        "borderOpacity": 77,
+        "borderWidth": 1,
+        "textColor": "#9ed0ff",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#d494ff",
+          "#b17ee7"
+        ]
+      }
+    },
+    "忘卻遺跡 第 24 季": {
+      "bgColor": "#1a3c34",
+      "bgOpacity": 38,
+      "borderColor": "#866f41",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#627a70",
+        "#237059"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#4e6b4c",
+        "#d2ee87",
+        "#4e6b4c"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#e2d5bb",
+      "numberColorDisabled": "#416859",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 3,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#2b3536",
+          "#182f2e"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 64,
+        "borderWidth": 1,
+        "textColor": "#d9b66c",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#514c29"
+        ]
+      }
+    },
+    "失序驚魂夜 高難": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 54,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#1c6e55",
+        "#df3030"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#ff7070",
+      "numberColorDisabled": "#8c4a4d",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#1a473c",
+          "#912b30"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#c9a45c",
+        "borderOpacity": 62,
+        "borderWidth": 1,
+        "textColor": "#d9b76d",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#c9a45c",
+          "#94703d"
+        ]
+      }
+    },
+    "隕石風暴 高難": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 54,
+      "borderColor": "#95815b",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 17,
+      "bgGradientColors": [
+        "#528465",
+        "#684a18"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#bcfbc8",
+      "numberColorDisabled": "#75643e",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#2e4737",
+          "#55422b"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#5ddf9c",
+        "borderOpacity": 62,
+        "borderWidth": 1,
+        "textColor": "#d9b76d",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#57c180",
+          "#94703d"
+        ]
+      }
+    },
+    "永恆凝願 高難": {
+      "bgColor": "#2c220c",
+      "bgOpacity": 45,
+      "borderColor": "#33ddff",
+      "borderOpacity": 100,
+      "borderWidth": 1,
+      "bgGradientEnabled": true,
+      "bgGradientAngle": 23,
+      "bgGradientColors": [
+        "#106fd5",
+        "#5cf4ff"
+      ],
+      "bgGradientPositions": [
+        0,
+        100
+      ],
+      "borderGradientEnabled": false,
+      "borderGradientAngle": 180,
+      "borderGradientColors": [
+        "#817046",
+        "#e8d9a0",
+        "#807046"
+      ],
+      "borderGradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "numberColor": "#66fffc",
+      "numberColorDisabled": "#47aee1",
+      "buttonStyle": {
+        "fontFamily": "display",
+        "fontSize": 15,
+        "paddingY": 3,
+        "paddingX": 6,
+        "borderRadius": 4,
+        "gradientEnabled": true,
+        "gradientAngle": 17,
+        "gradientColors": [
+          "#1b5798",
+          "#30a3bb"
+        ],
+        "bgColor": "#211f30",
+        "borderColor": "#56ffeb",
+        "borderOpacity": 68,
+        "borderWidth": 1,
+        "textColor": "#57ffeb",
+        "dividerWidth": 1,
+        "dividerGradientEnabled": true,
+        "dividerColors": [
+          "#56ffeb",
+          "#3890a9"
+        ]
+      }
+    }
+  },
+  "pastSectionStyle": {
+    "dividerColor": "#828282",
+    "dividerWidth": 1,
+    "chapterTitleColor": "#8b87a3",
+    "chapterTitleFontSize": 15,
+    "boxBgColor": "#191820",
+    "boxBgOpacity": 71,
+    "boxBorderColor": "#4f4f54",
+    "boxBorderOpacity": 77,
+    "seriesTitleColors": {
+      "忘卻遺跡": "#3b8770",
+      "魔法檢定所": "#957d50"
+    },
+    "buttonStyle": {
+      "fontFamily": "display",
+      "fontSize": 15,
+      "paddingY": 3,
+      "paddingX": 6,
+      "borderRadius": 4,
+      "gradientEnabled": true,
+      "gradientAngle": 191,
+      "gradientColors": [
+        "#2a2532",
+        "#2f2c35"
+      ],
+      "bgColor": "#151f23",
+      "borderColor": "#544861",
+      "borderOpacity": 89,
+      "borderWidth": 1,
+      "textColor": "#d4d4d4",
+      "dividerWidth": 1,
+      "dividerGradientEnabled": false,
+      "dividerColors": [
+        "#45404f",
+        "#5c5c5c"
+      ]
+    }
+  },
+  "homepageStyle": {
+    "header": {
+      "color": "#100f18",
+      "opacity": 100,
+      "gradientEnabled": true,
+      "gradientColors": [
+        "#111019",
+        "#633573",
+        "#131018"
+      ],
+      "gradientPositions": [
+        0,
+        50,
+        100
+      ],
+      "gradientAngle": 28
+    },
+    "main": {
+      "color": "#100f18",
+      "opacity": 100,
+      "gradientEnabled": false,
+      "gradientColors": [
+        "#211f30",
+        "#100f18"
+      ],
+      "gradientPositions": [
+        0,
+        100
+      ],
+      "gradientAngle": 135
+    },
+    "cards": [
+      {
+        "image": "assets/img/homepage/card1.webp",
+        "cropRatio": "2:3",
+        "imageZoom": 2.25,
+        "imageOffsetX": 0.4400735294117647,
+        "imageOffsetY": 0,
+        "linkMode": "follow",
+        "followIndex": 2,
+        "bgColor": "#211f30",
+        "bgOpacity": 100,
+        "bgGradientEnabled": false,
+        "bgGradientColors": [
+          "#c9a45c",
+          "#8a7140"
+        ],
+        "bgGradientPositions": [
+          0,
+          100
+        ],
+        "bgGradientAngle": 135,
+        "borderColor": "#c9a45c",
+        "borderOpacity": 100,
+        "borderWidth": 2,
+        "borderGradientEnabled": false,
+        "borderGradientColors": [
+          "#e8d9a0",
+          "#8a7140"
+        ],
+        "borderGradientPositions": [
+          0,
+          100
+        ],
+        "borderGradientAngle": 135,
+        "overlayColor": "#16040c",
+        "overlayStops": [
+          {
+            "position": 38,
+            "opacity": 66
+          },
+          {
+            "position": 100,
+            "opacity": 0
+          }
+        ]
+      },
+      {
+        "image": "assets/img/homepage/card2.webp",
+        "cropRatio": "2:3",
+        "imageZoom": 2.01,
+        "imageOffsetX": 0.44766948581079585,
+        "imageOffsetY": 0.12548475611721316,
+        "linkMode": "follow",
+        "followIndex": 2,
+        "bgColor": "#211f30",
+        "bgOpacity": 100,
+        "bgGradientEnabled": false,
+        "bgGradientColors": [
+          "#c9a45c",
+          "#8a7140"
+        ],
+        "bgGradientPositions": [
+          0,
+          100
+        ],
+        "bgGradientAngle": 135,
+        "borderColor": "#c9a45c",
+        "borderOpacity": 100,
+        "borderWidth": 2,
+        "borderGradientEnabled": false,
+        "borderGradientColors": [
+          "#e8d9a0",
+          "#8a7140"
+        ],
+        "borderGradientPositions": [
+          0,
+          100
+        ],
+        "borderGradientAngle": 135,
+        "overlayColor": "#000000",
+        "overlayStops": [
+          {
+            "position": 38,
+            "opacity": 66
+          },
+          {
+            "position": 100,
+            "opacity": 0
+          }
+        ]
+      },
+      {
+        "image": "assets/img/homepage/card3.webp",
+        "cropRatio": "2:3",
+        "imageZoom": 2.17,
+        "imageOffsetX": 0.6698681838494585,
+        "imageOffsetY": 0,
+        "linkMode": "independent",
+        "followIndex": 0,
+        "bgColor": "#211f30",
+        "bgOpacity": 100,
+        "bgGradientEnabled": false,
+        "bgGradientColors": [
+          "#c9a45c",
+          "#8a7140"
+        ],
+        "bgGradientPositions": [
+          0,
+          100
+        ],
+        "bgGradientAngle": 135,
+        "borderColor": "#c9a45c",
+        "borderOpacity": 100,
+        "borderWidth": 1,
+        "borderGradientEnabled": true,
+        "borderGradientColors": [
+          "#fff0a3",
+          "#856123",
+          "#a17d30"
+        ],
+        "borderGradientPositions": [
+          0,
+          33,
+          100
+        ],
+        "borderGradientAngle": 198,
+        "overlayColor": "#000000",
+        "overlayStops": [
+          {
+            "position": 38,
+            "opacity": 66
+          },
+          {
+            "position": 100,
+            "opacity": 0
+          }
+        ]
+      }
+    ]
+  },
+  "seriesOrder": [
+    "永恆凝願",
+    "忘卻遺跡",
+    "魔法檢定所",
+    "隕石風暴",
+    "失序驚魂夜",
+    "靈魂狂宴",
+    "虛擬性悖論",
+    "舞動☆心願",
+    "極速追風"
+  ],
+  "myTeamsTabPaddingY": 3,
+  "teamNotesTabPaddingY": 3,
+  "modTeamsDescription": "這不是什麼隱藏關卡😳\n是站長自己的隊伍紀錄",
+  "seriesNotes": {
+    "忘卻遺跡": "<span style=\"font-size: 0.9rem;\">同一章節無法選取重複卡片</span>",
+    "魔法檢定所": "",
+    "極速追風": "",
+    "舞動☆心願": "",
+    "虛擬性悖論": ""
+  },
+  "pastEventOrder": [
+    "虛擬性悖論 高難",
+    "極速追風 高難",
+    "舞動☆心願 高難"
+  ],
+  "pastEventOpacity": 60,
+  "stageFlagsChapterOrder": [
+    "永恆凝願 高難",
+    "忘卻遺跡 第 24 季",
+    "魔法檢定所 第 27 季",
+    "隕石風暴 高難",
+    "靈魂狂宴 高難",
+    "虛擬性悖論 高難",
+    "極速追風 高難",
+    "舞動☆心願 高難",
+    "失序驚魂夜 高難",
+    "魔法檢定所 第 26 季",
+    "忘卻遺跡 第 23 季",
+    "忘卻遺跡 第 22 季"
+  ]
+}

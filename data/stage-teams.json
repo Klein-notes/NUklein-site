@@ -1,0 +1,580 @@
+[
+  {
+    "stageId": "stage_8_2_2",
+    "teams": [
+      {
+        "name": "學奧+劍副+SR",
+        "note": "https://youtu.be/fsmGaFiLYTk",
+        "members": [
+          "card_036",
+          "card_127",
+          "card_084",
+          "card_134",
+          "card_128"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_8_2",
+    "teams": [
+      {
+        "name": "學奧+SR",
+        "note": "https://youtu.be/sNfOZ4XVYmA",
+        "members": [
+          "card_036",
+          "card_132",
+          "card_133",
+          "card_125",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_7_2",
+    "teams": [
+      {
+        "name": "學奧+偵布+SR",
+        "note": "https://youtu.be/ZtaBkkRUelY",
+        "members": [
+          "card_036",
+          "card_062",
+          "card_125",
+          "card_130",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_8_3",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/YfMBLJy85QE",
+        "members": [
+          "card_129",
+          "card_126",
+          "card_134",
+          "card_130",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_7_3",
+    "teams": [
+      {
+        "name": "華歛+華啖+SR",
+        "note": "https://youtu.be/jbuDNlWMr68",
+        "members": [
+          "card_129",
+          "card_096",
+          "card_095",
+          "card_133",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_55_3",
+    "teams": [
+      {
+        "name": "學奧+魔伊+偵布+SR",
+        "note": "https://youtu.be/Qakr93OuGWg",
+        "members": [
+          "card_036",
+          "card_053",
+          "card_062",
+          "card_126",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_55_2",
+    "teams": [
+      {
+        "name": "學奧+槍啖+SR",
+        "note": "https://youtu.be/UXWQpw6vFUs",
+        "members": [
+          "card_036",
+          "card_049",
+          "card_130",
+          "card_126",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_50_2",
+    "teams": [
+      {
+        "name": "學奧+白八+SR",
+        "note": "https://youtu.be/voRSVdeF4P",
+        "members": [
+          "card_036",
+          "card_010",
+          "card_126",
+          "card_127",
+          "card_130"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_45",
+    "teams": [
+      {
+        "name": "馬啖+夏啖+馬可+SR",
+        "note": "https://youtu.be/9q0ppmXsuI0",
+        "members": [
+          "card_087",
+          "card_020",
+          "card_086",
+          "card_126",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_7_1",
+    "teams": [
+      {
+        "name": "蝶奧+火狐+SR",
+        "note": "https://youtu.be/KjHHkVpR-uc",
+        "members": [
+          "card_129",
+          "card_064",
+          "card_126",
+          "card_015",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_35",
+    "teams": [
+      {
+        "name": "偵布+劍副+SR",
+        "note": "https://youtu.be/mw3kbl1JjPk",
+        "members": [
+          "card_129",
+          "card_062",
+          "card_084",
+          "card_130",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__03",
+    "teams": [
+      {
+        "name": "學奧+槍啖+SR",
+        "note": "https://youtu.be/jjM7yeacrAg",
+        "members": [
+          "card_049",
+          "card_036",
+          "card_127",
+          "card_130",
+          "card_125"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__02",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/BKG_htZ3ne0",
+        "members": [
+          "card_129",
+          "card_127",
+          "card_132",
+          "card_134",
+          "card_130"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_7_1_2",
+    "teams": [
+      {
+        "name": "茶狐+魔狐+SR/R",
+        "note": "https://youtu.be/PYHt7aBGcMc",
+        "members": [
+          "card_129",
+          "card_148",
+          "card_127",
+          "card_032",
+          "card_088"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_1",
+    "teams": [
+      {
+        "name": "刃崑+魔伊+偵布+華啖+星布",
+        "note": "https://youtu.be/Zd6y9F12knc",
+        "members": [
+          "card_081",
+          "card_053",
+          "card_062",
+          "card_095",
+          "card_070"
+        ]
+      },
+      {
+        "name": "舞可+馬啖+墨菲+舞布+刃歛",
+        "note": "https://youtu.be/odrDc0oG3IU",
+        "members": [
+          "card_099",
+          "card_087",
+          "card_126",
+          "card_100",
+          "card_082"
+        ]
+      },
+      {
+        "name": "修八+潛崑+屍啖+墨菲+星布",
+        "note": "https://youtu.be/2Db8mrXu1bw",
+        "members": [
+          "card_126",
+          "card_092",
+          "card_091",
+          "card_102",
+          "card_070"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_2",
+    "teams": [
+      {
+        "name": "兔伊+華歛+劍副+華啖+眼鏡伊",
+        "note": "https://youtu.be/GSQ0XrnwhnA",
+        "members": [
+          "card_080",
+          "card_096",
+          "card_084",
+          "card_095",
+          "card_108"
+        ]
+      },
+      {
+        "name": "舞可+馬啖+舞布+馬可+SR八",
+        "note": "https://youtu.be/yauV4GMstN0",
+        "members": [
+          "card_099",
+          "card_087",
+          "card_100",
+          "card_086",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_3",
+    "teams": [
+      {
+        "name": "獄副+華歛+華啖+魔布+劍八",
+        "note": "https://youtu.be/WMeKESIlKFY",
+        "members": [
+          "card_060",
+          "card_089",
+          "card_096",
+          "card_095",
+          "card_083"
+        ]
+      },
+      {
+        "name": "馬啖+馬可+兔伊+雨歛+眼鏡伊",
+        "note": "https://youtu.be/CVHaHNKnXZk",
+        "members": [
+          "card_087",
+          "card_086",
+          "card_038",
+          "card_080",
+          "card_108"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_4",
+    "teams": [
+      {
+        "name": "魔伊+偵布+馬啖+馬可+星布",
+        "note": "https://youtu.be/hgqeiwT_NKk",
+        "members": [
+          "card_053",
+          "card_062",
+          "card_087",
+          "card_086",
+          "card_070"
+        ]
+      },
+      {
+        "name": "塵陽dustsun 的毒隊",
+        "note": "https://youtube.com/shorts/f8gW5ZOenwc",
+        "members": [
+          "card_079",
+          "card_109",
+          "card_015",
+          "card_064",
+          "card_040"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_4_2",
+    "teams": [
+      {
+        "name": "星布+偵布+遊布+魔伊+馬可",
+        "note": "https://youtu.be/kMMXjsbw0E0",
+        "members": [
+          "card_070",
+          "card_062",
+          "card_079",
+          "card_086",
+          "card_053"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__02_2",
+    "teams": [
+      {
+        "name": "SR+R",
+        "note": "https://youtu.be/TqxIHlPhiY4",
+        "members": [
+          "card_129",
+          "card_133",
+          "card_127",
+          "card_152",
+          "card_125"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__01_2",
+    "teams": [
+      {
+        "name": "全R卡",
+        "note": "https://youtu.be/MkrTDZsxaaE",
+        "members": [
+          "card_148",
+          "card_147",
+          "card_152",
+          "card_144",
+          "card_146"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__03_2",
+    "teams": [
+      {
+        "name": "學奧+SR",
+        "note": "https://youtu.be/6p5j-gKTnLQ",
+        "members": [
+          "card_127",
+          "card_130",
+          "card_134",
+          "card_129",
+          "card_036"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__01_3",
+    "teams": [
+      {
+        "name": "全R卡",
+        "note": "https://youtube.com/shorts/H9KgITxfUE0",
+        "members": [
+          "card_148",
+          "card_146",
+          "card_145",
+          "card_153",
+          "card_144"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__02_3",
+    "teams": [
+      {
+        "name": "全SR/R卡",
+        "note": "https://youtu.be/5sNoBJUTzss",
+        "members": [
+          "card_129",
+          "card_148",
+          "card_127",
+          "card_134",
+          "card_130"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__03_3",
+    "teams": [
+      {
+        "name": "學奧+SR/R",
+        "note": "https://youtu.be/Oh1KfKmr5OM",
+        "members": [
+          "card_036",
+          "card_127",
+          "card_145",
+          "card_134",
+          "card_130"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_SP_4_3",
+    "teams": [
+      {
+        "name": "銀伊+眼鏡伊+華歛+槍啖+華啖",
+        "note": "https://youtu.be/XHp5On7dFVQ",
+        "members": [
+          "card_030",
+          "card_108",
+          "card_096",
+          "card_049",
+          "card_095"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__01_6",
+    "teams": [
+      {
+        "name": "全R卡",
+        "note": "https://youtu.be/FCjjikjmRhc",
+        "members": [
+          "card_148",
+          "card_151",
+          "card_147",
+          "card_150",
+          "card_146"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__03_6",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/ACsrvR3MJQ8",
+        "members": [
+          "card_125",
+          "card_129",
+          "card_127",
+          "card_134",
+          "card_126"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage__02_6",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/NmylEvKugFA",
+        "members": [
+          "card_129",
+          "card_126",
+          "card_125",
+          "card_127",
+          "card_134"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_8_1_2",
+    "teams": [
+      {
+        "name": "槍啖+劍副+醫崑+SR",
+        "note": "https://youtu.be/w-rdnjT4GcQ",
+        "members": [
+          "card_129",
+          "card_049",
+          "card_085",
+          "card_075",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_8_2_4",
+    "teams": [
+      {
+        "name": "全SR",
+        "note": "https://youtu.be/w-rdnjT4GcQ",
+        "members": [
+          "card_129",
+          "card_128",
+          "card_134",
+          "card_130",
+          "card_127"
+        ]
+      }
+    ]
+  },
+  {
+    "stageId": "stage_8_3_3",
+    "teams": [
+      {
+        "name": "學奧+白八+雨崑+SR",
+        "note": "https://youtu.be/OwxSIXrrZUk",
+        "members": [
+          "card_130",
+          "card_036",
+          "card_129",
+          "card_010",
+          "card_037"
+        ]
+      },
+      {
+        "name": "速攻",
+        "note": "https://youtube.com/shorts/KXHmD5yllTU",
+        "members": [
+          "card_109",
+          "card_064",
+          "card_040",
+          "card_015",
+          "card_108"
+        ]
+      }
+    ]
+  }
+]

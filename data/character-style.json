@@ -1,0 +1,304 @@
+{
+ "八雲": {
+  "light": "#c47257",
+  "dark": "#51312e",
+  "mark": "#f99393",
+  "pair": [
+   "#fcc9c9",
+   "#f99393"
+  ],
+  "bar": [
+   "#f18a81",
+   "#ffcbc2"
+  ],
+  "deep": "#8a5459",
+  "figure": {
+   "image": "assets/img/characters/full/char_04.webp",
+   "height": 92.8,
+   "w": 696,
+   "h": 1724,
+   "bust": [
+    0.6,
+    0.29
+   ]
+  }
+ },
+ "艾德蒙特": {
+  "light": "#9eb8e4",
+  "dark": "#5f76a7",
+  "mark": "#52ceff",
+  "pair": [
+   "#a8e6ff",
+   "#52ceff"
+  ],
+  "bar": [
+   "#84dafe",
+   "#cfefff"
+  ],
+  "deep": "#3a6a80",
+  "figure": {
+   "image": "assets/img/characters/full/char_05.webp",
+   "height": 90.9,
+   "w": 708,
+   "h": 1688,
+   "bust": [
+    0.57,
+    0.31
+   ]
+  }
+ },
+ "奧利文": {
+  "light": "#b0be80",
+  "dark": "#6d754d",
+  "mark": "#6ee36e",
+  "pair": [
+   "#b6f1b6",
+   "#6ee36e"
+  ],
+  "bar": [
+   "#91e36e",
+   "#cff1b6"
+  ],
+  "deep": "#47704a",
+  "figure": {
+   "image": "assets/img/characters/full/char_06.webp",
+   "height": 89.1,
+   "w": 738,
+   "h": 1654,
+   "bust": [
+    0.67,
+    0.31
+   ]
+  }
+ },
+ "崑西": {
+  "light": "#c1a573",
+  "dark": "#8e734c",
+  "mark": "#dec168",
+  "pair": [
+   "#dec168",
+   "#dec168"
+  ],
+  "bar": [
+   "#dcbb6f",
+   "#fdebb3"
+  ],
+  "deep": "#7a6333",
+  "figure": {
+   "image": "assets/img/characters/full/char_07.webp",
+   "height": 99.9,
+   "w": 752,
+   "h": 1856,
+   "bust": [
+    0.46,
+    0.27
+   ]
+  }
+ },
+ "玖夜": {
+  "light": "#9e9acd",
+  "dark": "#6a5da6",
+  "mark": "#ADA1DD",
+  "pair": [
+   "#e2c0f8",
+   "#ADA1DD"
+  ],
+  "bar": [
+   "#9f9ee3",
+   "#d5d3ff"
+  ],
+  "deep": "#675a85",
+  "figure": {
+   "image": "assets/img/characters/full/char_08.webp",
+   "height": 93.3,
+   "w": 584,
+   "h": 1733,
+   "bust": [
+    0.48,
+    0.27
+   ]
+  }
+ },
+ "可爾": {
+  "light": "#92847f",
+  "dark": "#635148",
+  "mark": "#76625a",
+  "pair": [
+   "#c8c0bd",
+   "#76625a"
+  ],
+  "bar": [
+   "#7d6658",
+   "#d2c5b9"
+  ],
+  "deep": "#574a44",
+  "figure": {
+   "image": "assets/img/characters/full/char_09.webp",
+   "height": 85.0,
+   "w": 818,
+   "h": 1578,
+   "bust": [
+    0.45,
+    0.31
+   ]
+  }
+ },
+ "布儡": {
+  "light": "#9fa4bd",
+  "dark": "#747492",
+  "mark": "#cec8d6",
+  "pair": [
+   "#e6e4ea",
+   "#cec8d6"
+  ],
+  "bar": [
+   "#c4cdd7",
+   "#f7f8f8"
+  ],
+  "deep": "#6b6878",
+  "figure": {
+   "image": "assets/img/characters/full/char_10.webp",
+   "height": 92.4,
+   "w": 874,
+   "h": 1716,
+   "bust": [
+    0.46,
+    0.32
+   ]
+  }
+ },
+ "啖天": {
+  "light": "#d97f75",
+  "dark": "#893b34",
+  "mark": "#d14143",
+  "pair": [
+   "#e8a0a1",
+   "#d14143"
+  ],
+  "bar": [
+   "#cb4143",
+   "#faccb1"
+  ],
+  "deep": "#7d3538",
+  "figure": {
+   "image": "assets/img/characters/full/char_11.webp",
+   "height": 97.6,
+   "w": 978,
+   "h": 1813,
+   "bust": [
+    0.63,
+    0.31
+   ]
+  }
+ },
+ "歛": {
+  "light": "#a29f9e",
+  "dark": "#666163",
+  "mark": "#b2b8bb",
+  "pair": [
+   "#d8dcdd",
+   "#b2b8bb"
+  ],
+  "bar": [
+   "#a9adaf",
+   "#ededed"
+  ],
+  "deep": "#565c60",
+  "figure": {
+   "image": "assets/img/characters/full/char_12.webp",
+   "height": 97.8,
+   "w": 722,
+   "h": 1816,
+   "bust": [
+    0.5,
+    0.3
+   ]
+  }
+ },
+ "伊得": {
+  "light": "#947f75",
+  "dark": "#64544e",
+  "mark": "#77CAE3",
+  "pair": [
+   "#cad8e8",
+   "#77CAE3"
+  ],
+  "bar": [
+   "#8acff7",
+   "#abf9ea"
+  ],
+  "deep": "#465b7a",
+  "figure": {
+   "image": "assets/img/characters/full/char_14.webp",
+   "height": 91.0,
+   "w": 855,
+   "h": 1689,
+   "bust": [
+    0.66,
+    0.33
+   ]
+  }
+ },
+ "艾斯特": {
+  "light": "#ffc2ed",
+  "dark": "#a25867",
+  "mark": "#ff86db",
+  "pair": [
+   "#ffc2ed",
+   "#ff86db"
+  ],
+  "bar": [
+   "#ff87cf",
+   "#ffc2ed"
+  ],
+  "deep": "#85506f",
+  "figure": {
+   "image": "assets/img/characters/full/char_02.webp",
+   "height": 79.1,
+   "w": 582,
+   "h": 1469,
+   "bust": [
+    0.42,
+    0.3
+   ]
+  }
+ },
+ "墨菲": {
+  "light": "#cf87cc",
+  "dark": "#774369",
+  "mark": "#cf87cc",
+  "pair": [
+   "#cf87cc",
+   "#cf87cc"
+  ],
+  "bar": [
+   "#b27ec6",
+   "#e2cdf1"
+  ],
+  "deep": "#6d4069",
+  "figure": {
+   "image": "assets/img/characters/full/char_03.webp",
+   "height": 92.7,
+   "w": 916,
+   "h": 1721,
+   "bust": [
+    0.43,
+    0.27
+   ]
+  }
+ },
+ "蒼葉": {
+  "light": "#7cafd4",
+  "dark": "#416a95",
+  "mark": "#4ccea3",
+  "pair": [
+   "#a6e6d1",
+   "#4ccea3"
+  ],
+  "bar": [
+   "#4ccea3",
+   "#a6e6d1"
+  ],
+  "deep": "#35705f"
+ }
+}

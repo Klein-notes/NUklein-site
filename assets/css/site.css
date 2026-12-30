@@ -1,0 +1,12 @@
+/* 各頁的樣式在 src/boards/ 裡；這裡只有還沒畫出畫面前的底色，和全站都不顯示捲軸。 */
+html{background:#f1f4f8;color-scheme:light;-webkit-text-size-adjust:100%}
+html.dk{background:#1b1b1e;color-scheme:dark}
+body{margin:0}
+.sc-host{display:block}
+*{scrollbar-width:none!important}
+*::-webkit-scrollbar{display:none!important;width:0!important;height:0!important}
+/* 給搜尋引擎和沒有開 JavaScript 的人看的文字，畫面出來後會整個換掉 */
+.pre{opacity:0;max-width:800px;margin:0 auto;padding:24px 20px;font:15px/1.8 sans-serif}
+.nf{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:17px/1.8 "Noto Sans TC",sans-serif;color:#5b6480}
+.nf a{color:#c2a663}
+html.dk .nf{color:#a2abc2}

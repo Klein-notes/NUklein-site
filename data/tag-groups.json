@@ -1,0 +1,260 @@
+{
+ "desktop": [
+  {
+   "name": "傷害類型",
+   "rows": [
+    [
+     "normal_atk",
+     "burst",
+     "dot",
+     "trigger"
+    ],
+    [
+     "aoe",
+     "multi_hit",
+     "target_pos"
+    ],
+    [
+     "atk_support",
+     "aoe_heal_atk"
+    ],
+    [
+     "followup_atk",
+     "proc_followup"
+    ]
+   ]
+  },
+  {
+   "name": "我方增傷",
+   "rows": [
+    [
+     "self_burst_dmg_up",
+     "team_dot_dmg_up",
+     "atk_buff_self"
+    ],
+    [
+     "team_normal_dmg_up",
+     "team_proc_dmg_up"
+    ],
+    [
+     "own_burst_dmg_up",
+     "own_dot_dmg_up",
+     "own_dmg_up"
+    ],
+    [
+     "own_normal_dmg_up",
+     "own_proc_dmg_up"
+    ]
+   ]
+  },
+  {
+   "name": "敵方增傷",
+   "rows": [
+    [
+     "atk_buff_enemy",
+     "enemy_elem_dmg_up"
+    ],
+    [
+     "enemy_burst_dmg_up",
+     "enemy_dot_dmg_up"
+    ],
+    [
+     "enemy_normal_dmg_up",
+     "enemy_proc_dmg_up"
+    ]
+   ]
+  },
+  {
+   "name": "生存/治療",
+   "rows": [
+    [
+     "heal_tag",
+     "hot",
+     "heal_received_up"
+    ],
+    [
+     "cleanse",
+     "own_cd",
+     "target_pos_cd"
+    ],
+    [
+     "shield",
+     "shield_gain"
+    ],
+    [
+     "team_burst_dmg_down",
+     "team_dmg_down"
+    ]
+   ]
+  },
+  {
+   "name": "異常/控制",
+   "rows": [
+    [
+     "def_down",
+     "heal_down",
+     "break_shield"
+    ],
+    [
+     "taunt",
+     "force_taunt"
+    ],
+    [
+     "atk_down",
+     "enemy_dmg_down"
+    ]
+   ]
+  },
+  {
+   "name": "免疫能力",
+   "rows": [
+    [
+     "immune_stun",
+     "immune_silence",
+     "immune_sleep"
+    ]
+   ]
+  },
+  {
+   "name": "機制/特殊",
+   "rows": [
+    [
+     "self_dmg",
+     "counter",
+     "lifesteal"
+    ]
+   ]
+  }
+ ],
+ "phone": [
+  {
+   "name": "傷害類型",
+   "rows": [
+    [
+     "normal_atk",
+     "burst",
+     "dot",
+     "trigger"
+    ],
+    [
+     "aoe",
+     "multi_hit",
+     "target_pos"
+    ],
+    [
+     "atk_support",
+     "aoe_heal_atk"
+    ],
+    [
+     "followup_atk",
+     "proc_followup"
+    ]
+   ]
+  },
+  {
+   "name": "我方增傷",
+   "rows": [
+    [
+     "atk_buff_self"
+    ],
+    [
+     "self_burst_dmg_up",
+     "team_dot_dmg_up"
+    ],
+    [
+     "team_normal_dmg_up",
+     "team_proc_dmg_up"
+    ],
+    [
+     "own_dmg_up"
+    ],
+    [
+     "own_burst_dmg_up",
+     "own_dot_dmg_up"
+    ],
+    [
+     "own_normal_dmg_up",
+     "own_proc_dmg_up"
+    ]
+   ]
+  },
+  {
+   "name": "敵方增傷",
+   "rows": [
+    [
+     "atk_buff_enemy",
+     "enemy_elem_dmg_up"
+    ],
+    [
+     "enemy_burst_dmg_up",
+     "enemy_dot_dmg_up"
+    ],
+    [
+     "enemy_normal_dmg_up",
+     "enemy_proc_dmg_up"
+    ]
+   ]
+  },
+  {
+   "name": "生存/治療",
+   "rows": [
+    [
+     "heal_tag",
+     "hot",
+     "heal_received_up"
+    ],
+    [
+     "cleanse",
+     "own_cd",
+     "target_pos_cd"
+    ],
+    [
+     "shield",
+     "shield_gain"
+    ],
+    [
+     "team_burst_dmg_down",
+     "team_dmg_down"
+    ]
+   ]
+  },
+  {
+   "name": "異常/控制",
+   "rows": [
+    [
+     "def_down",
+     "heal_down",
+     "break_shield"
+    ],
+    [
+     "taunt",
+     "force_taunt"
+    ],
+    [
+     "atk_down",
+     "enemy_dmg_down"
+    ]
+   ]
+  },
+  {
+   "name": "免疫能力",
+   "rows": [
+    [
+     "immune_stun",
+     "immune_silence",
+     "immune_sleep"
+    ]
+   ]
+  },
+  {
+   "name": "機制/特殊",
+   "rows": [
+    [
+     "self_dmg",
+     "counter",
+     "lifesteal"
+    ]
+   ]
+  }
+ ]
+}

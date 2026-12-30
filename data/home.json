@@ -1,0 +1,53 @@
+{
+ "heroImage": "assets/img/home/hero.webp",
+ "heroAlt": "聖誕節賀圖，玖夜把星星放上聖誕樹，奧利文、八雲和艾德蒙特在樹旁",
+ "fullCards": [
+  "card_160",
+  "card_161",
+  "card_162"
+ ],
+ "news": [
+  {
+   "date": "2026-12-25",
+   "text": "更新　永恆凝願 高難"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "更新　忘卻遺跡 8-1 ～ 8-3"
+  },
+  {
+   "date": "2026-12-20",
+   "text": "新增　「永恆凝願」八雲、玖夜、可爾"
+  },
+  {
+   "date": "2026-12-09",
+   "text": "新增　『數值對照』實驗性功能"
+  }
+ ],
+ "newsColors": {
+  "desktop": {
+   "light": {
+    "latest": "#FF8F44",
+    "text": "#1b2342",
+    "date": "#5b6480"
+   },
+   "dark": {
+    "latest": "#FF9D47",
+    "text": "#e8ebf3",
+    "date": "#a2abc2"
+   }
+  },
+  "phone": {
+   "light": {
+    "latest": "#f27ee3",
+    "text": "#697499",
+    "date": "#5b6480"
+   },
+   "dark": {
+    "latest": "#FF8A7A",
+    "text": "#b2b7c8",
+    "date": "#a2abc2"
+   }
+  }
+ }
+}

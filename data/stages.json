@@ -1,0 +1,2864 @@
+[
+  {
+    "id": "stage_8_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 1",
+    "title": "忘卻遺跡 第 24 季 6 - 1",
+    "enemies": [
+      {
+        "name": "自信的居民",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_2_0_自信的居民.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.4950986925741105,
+        "imageOffsetY": 0.5132211538461539
+      },
+      {
+        "name": "熱情的居民",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_8_2_1_熱情的居民.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.5261501498989293,
+        "imageOffsetY": 0.45486378169574027
+      },
+      {
+        "name": "活潑的居民",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_8_2_2_活潑的居民.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.5975236357565221,
+        "imageOffsetY": 0.5506117769127893
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3ixk7uwspo\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十二季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>每回合都要打一下每個粉絲，否則粉絲會減傷+加攻</p><p>最後一回合必須把三位粉絲同時打到1%，否則粉絲會補血至15%</p><p>必須在16回合或以內打完，否則第16回合我方全滅</p><p><br></p><p>推薦帶至少1隻群攻角／分岔攻擊手</p><p><span style=\"color: rgb(226, 96, 79);\">留意綠色粉絲會幫血量最低的粉絲減傷20%（最多2層）</span></p><p>可以帶一隻單攻角，令其中一位粉絲保持壓在三粉絲中的血量最低，只讓他一個人吃盡減傷</p><p><br></p><p>本關沒什麼特殊機制，可以全程攻擊就不寫回合表了。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "roundTable": [],
+    "rowBreak": true,
+    "sortOrder": 6.1,
+    "archived": false
+  },
+  {
+    "id": "stage_8_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 3",
+    "title": "忘卻遺跡 第 24 季 6 - 3",
+    "enemies": [
+      {
+        "name": "霞羽？",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_3_0_霞羽_.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.548988537910657,
+        "imageOffsetY": 0.5727671045776275
+      },
+      {
+        "name": "歛",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_8_3_1_歛.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5967107267461271,
+        "imageOffsetY": 0.5260222634495736
+      },
+      {
+        "name": "啖天",
+        "note": "",
+        "elementId": "",
+        "image": "assets/img/enemies/stage_8_3_2_啖天.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5333160523943573,
+        "imageOffsetY": 0.5465771876403048
+      },
+      {
+        "name": "玖夜",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_3_3_玖夜.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.5563653884258292,
+        "imageOffsetY": 0.5233595874342336
+      },
+      {
+        "name": "自信滿滿的劫匪",
+        "note": "主要敵人",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_8_3_4_自信滿滿的劫匪.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.5750357472998464,
+        "imageOffsetY": 0.5286948253135475
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ixk7uwspo\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十二季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p><br></p><p>觸發隊專場，Wave 2的木屬劫匪才是真正的敵人</p><p>需要帶坦，推薦帶觸發角</p><p>沒有觸發角就推薦3/6CD角、易傷角、火屬角或多輔助</p><hr class=\"ql-divider\"><p>Wave 1：故事簡介，不用打</p><p><br></p><p>Wave 2：重點打劫匪（木屬），劫匪狀態：</p><p>．每回合受到 普攻 傷害減少3%（最多30層）</p><p>．每回合受到 必殺 傷害減少4%（最多30層）</p><p>．每回合受到 持續 傷害減少6%（最多30層）</p><p><br></p><p>Wave 3：故事結束，不用打</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "roundTable": [
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">Wave1</span>",
+        "col2": ""
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T1</span>",
+        "col2": "隨便行動"
+      },
+      {
+        "col1": "",
+        "col2": ""
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px; color: rgb(201, 164, 92);\">Wave 2（6CD機制）</span>",
+        "col2": ""
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T2</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">全攻，能開大的可以開大打劫匪（我方全體CD歸0）</span>"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T3、9、15、21</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">全防（我方防禦時受到持續傷害減少75%）</span>"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T5、11、17、23</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">坦角普攻，其他人開必殺打護盾（要靠必殺的觸發來打破護盾）</span>"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T7、13、19、25</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">坦角必殺開嘲諷，其他人普攻不要開大</span>"
+      },
+      {
+        "col1": "",
+        "col2": ""
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px; color: rgb(201, 164, 92);\">Wave 3</span>",
+        "col2": ""
+      },
+      {
+        "col1": "T1",
+        "col2": "<span style=\"font-size: 14.4px;\">隨便行動</span>"
+      }
+    ],
+    "sortOrder": 6.3,
+    "rowBreak": false,
+    "archived": false
+  },
+  {
+    "id": "stage_8_2_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "6 - 2",
+    "title": "忘卻遺跡 第 24 季 6 - 2",
+    "enemies": [
+      {
+        "name": "天真的小偷",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_2_2_0_天真的小偷.webp",
+        "imageZoom": 1.11,
+        "imageOffsetX": 0.4541311553030304,
+        "imageOffsetY": 0.593512101606889
+      },
+      {
+        "name": "暴躁的小偷",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_8_2_2_1_暴躁的小偷.webp",
+        "imageZoom": 1.14,
+        "imageOffsetX": 0.5267210460844494,
+        "imageOffsetY": 0.5692507094662127
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3ixk7uwspo\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十二季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p><br></p><p>開場紫小偷減傷500%</p><p><span style=\"color: rgb(226, 96, 79);\">先打紅色天真的小偷</span>，後打紫色暴躁的小偷</p><p><br></p><p>每4回合裡紅小偷有2回合都有護盾+減傷保護</p><p><span style=\"color: rgb(226, 96, 79);\">推薦帶 3-4CD 必殺角，在紅小偷沒護盾的回合開必殺</span></p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">場上只剩紫小偷時，每回合找1個人防禦</span></p><p>第一次把紫小偷打到1%後，他會立即補血到51%，且必須在2回合內打完</p><p>所以第一次打紫小偷接近1%時記得保留大招</p><p><br></p><p>把<span style=\"color: rgb(226, 96, 79);\">紅小偷</span>打到1%的回合，以及後續所有回合──</p><p>．讓血量健康的一人防禦（紫小偷會打防禦的人）</p><p>．在即將打到1%時保留大招</p><p><br></p><p>把<span style=\"color: rgb(79, 200, 176);\">紫小偷</span>打到1%──</p><p>．紫小偷回復至51%血量，必須2回合內打掉</p><p>．如果不能1回合擊殺，繼續讓血量健康的一人防禦（紫小偷會打防禦的人）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "roundTable": [
+      {
+        "col1": "T1、5、9",
+        "col2": "（我方全體被降攻5%／紫小偷增攻，可疊加）"
+      },
+      {
+        "col1": "T3、7、11",
+        "col2": "（紅小偷有護盾2回合+減傷30%，<span style=\"color: rgb(226, 96, 79);\">不需要</span>打破護盾，會自動消失）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 6.2,
+    "archived": false
+  },
+  {
+    "id": "stage_7_1",
+    "chapter": "魔法檢定所 第 26 季",
+    "order": "40",
+    "title": "魔法檢定所 第 26 季 40",
+    "enemies": [
+      {
+        "name": "窺探內心 玖夜",
+        "note": "無視屬性相剋",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_7_1_0_窺探內心_玖夜.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5771490732828777,
+        "imageOffsetY": 0.5728400770083879
+      }
+    ],
+    "guide": "<p>本場戰鬥中 <span style=\"color: rgb(226, 96, 79);\">僅可攜帶一名＜守護者＞，且須配置於3號站位。</span></p><p>否則玖夜將給予高額的持續傷害且無法進行治療，任何掙扎皆無效果，戰鬥提前結束。</p><p><br></p><p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ira0vwdik\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十五季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li><span style=\"color: rgb(79, 200, 176);\">必須帶坦，坦必須放第3位</span>，否則第2回合全體被毒死</li><li>T7、13等回合有麻痺機制，<span style=\"color: rgb(79, 200, 176);\">免疫麻痺角可以免麻</span></li></ul><p><br></p><p>由於降攻機制，這關 <span style=\"color: rgb(79, 200, 176);\">適合必殺隊</span>，平常防禦，集中在必殺回合攻擊；雙輔助加攻也是好選擇</p><p>根據關卡機制，坦角頻繁防禦負責扛毒傷，其他人輪流防禦負責扛單擊</p><hr class=\"ql-divider\"><p>我方狀態：</p><p>．攻擊時，自身攻擊力減少7%（最多30層）</p><p>．1245位受到持續傷害增加500%</p><p>．第3位受到必殺傷害增加500%</p><p>．第3位防禦時，自身獲得嘲諷1回合（防禦可嘲諷）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "roundTable": [
+      {
+        "col1": "一般回合",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">坦角防禦</span> 獲得嘲諷（坦角嘲諷來吸魔玖的下毒）"
+      },
+      {
+        "col1": "T2、8、14",
+        "col2": "坦角可攻擊，找坦角以外的人防禦，<br><span style=\"color: rgb(226, 96, 79);\">最後防禦的人獲得嘲諷</span><br>（魔玖必殺單擊，被攻擊者受到傷害增加30%，永久，可疊加）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "坦角可攻擊（普攻坦防禦）找坦角以外的人防禦，<br><span style=\"color: rgb(226, 96, 79);\">最後防禦的人獲得嘲諷</span><br>（魔玖必殺單擊，被攻擊者受到傷害增加30%，永久，可疊加）"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">坦角必殺</span>（1245位被麻痺）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 40,
+    "archived": true
+  },
+  {
+    "id": "stage_7_1_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 1",
+    "title": "忘卻遺跡 第 24 季 5 - 1",
+    "enemies": [
+      {
+        "name": "在走廊徘徊的幽",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_7_1_2_0_在走廊徘徊的幽.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5405277344598023,
+        "imageOffsetY": 0.5464218250219373
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3imc3tk7xi\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十一季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p><br></p><p>開場我方全體狀態：必殺時，觸發降攻99%（3回合）</p><p>每當我方必殺3次，幽靈的魔法能量注滿了，就會對我方群攻+我方全體受到闇屬性傷害+10%（可疊加）</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">本關推薦帶4CD隊</span>，由於有降攻機制，請帶 <span style=\"color: rgb(79, 200, 176);\">輔助加攻</span></p><p><span style=\"color: rgb(79, 200, 176);\">毒隊最佳，其次必殺隊</span>，<span style=\"color: rgb(226, 96, 79);\">不推薦普攻隊/觸發隊</span>，放完必殺後2回合普攻都是99%降攻，但輔助量夠用也是可以打</p><p><br></p><p>機制很簡單，每4回合開3-5次必殺，慢慢打就過了</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "roundTable": [
+      {
+        "col1": "T5、9、13",
+        "col2": "幽靈減傷600%，我方先找3人必殺（每人消除幽靈降攻200%）<br><span style=\"color: rgb(226, 96, 79);\">最後讓 攻擊手</span> 攻擊對幽靈造成傷害"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 5.1,
+    "archived": false
+  },
+  {
+    "id": "stage_45",
+    "chapter": "魔法檢定所 第 26 季",
+    "order": "45",
+    "title": "魔法檢定所 第 26 季 45",
+    "enemies": [
+      {
+        "name": "環",
+        "note": "無視屬性相剋",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_45_0_環.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5768640766973081,
+        "imageOffsetY": 0.5100411642111327
+      },
+      {
+        "name": "入夢儀",
+        "note": "",
+        "elementId": "none",
+        "image": "assets/img/enemies/stage_45_1_入夢儀.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.6680228033914822,
+        "imageOffsetY": 0.5433607190214774
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ira0vwdik\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十五季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li>這關必須帶<span style=\"color: rgb(79, 200, 176);\">輔助、補師、坦角</span></li><li>第二階段環，減CD機制無效化（魔伊、星布無法減CD）</li><li>推薦帶較高<span style=\"color: rgb(79, 200, 176);\">緩補</span>能力的補師，以及可以<span style=\"color: rgb(79, 200, 176);\">少回合打破護盾</span>的角色（檢定60的護盾是237,648）</li></ul><hr class=\"ql-divider\"><p>環弟身上有個「忌妒與憤怒」的機制</p><p>如果環沒有特別說話／動作，「忌妒與憤怒」會疊加1層，疊到4層環弟焦躁了，我方全體會出現狀態：</p><p>．攻擊時，攻擊力減少10%（可疊加）</p><p>．防禦時，受到治療量減少30%（可疊加）</p><p>然後「忌妒與憤怒」歸零從新倒數</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(226, 96, 79);\">補充，如果帶純毒隊（例如火狐）</span></p><p><span style=\"color: rgb(226, 96, 79);\">即使把【動搖】的護盾和血條都毒掉了，我方不直接攻擊掉1%是不會中斷【動搖】階段的</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">第一階段：入夢儀</span>",
+        "col2": ""
+      },
+      {
+        "col1": "T5、8、11",
+        "col2": "【本回合不能自殘】全體防禦"
+      },
+      {
+        "col1": "T6、9、12",
+        "col2": "【本回合不能自殘】"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">第二階段：環</span>",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">開場我方被打到殘血，從這裡開始減CD無效</span>"
+      },
+      {
+        "col1": "&nbsp;T1",
+        "col2": "補師以外的人防禦，補師最後攻擊或防禦"
+      },
+      {
+        "col1": "&nbsp;T2",
+        "col2": "隨意"
+      },
+      {
+        "col1": "<span style=\"color: rgb(226, 96, 79);\">循環 T1【孤單】</span>",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">坦角以外的人攻擊</span>，坦角最後防禦"
+      },
+      {
+        "col1": "<span style=\"color: rgb(226, 96, 79);\">循環 T3【得與失】</span>",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">輔、補、坦 3人開大</span>，其他人防禦（帶雙輔助可以只讓1個輔助開大）"
+      },
+      {
+        "col1": "<span style=\"color: rgb(226, 96, 79);\">循環 T5【動搖】</span>",
+        "col2": "目標是打破護盾+造成1%傷害，沒完成目標【動搖】狀態不會結束。"
+      },
+      {
+        "col1": "",
+        "col2": "期間入夢儀每回合都會幫環補血。<br>達成目標後，環會施展【面對】對我方群攻痛擊"
+      },
+      {
+        "col1": "",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">【動搖】狀態結束後，下回合會重新啟動【孤單】機制</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 45
+  },
+  {
+    "id": "stage_50_2",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "35",
+    "title": "魔法檢定所 第 27 季 35",
+    "enemies": [
+      {
+        "name": "享樂時光 小墨菲",
+        "note": "無視屬性相剋",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_50_2_0_享樂時光_小墨菲.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.5472396427939973,
+        "imageOffsetY": 0.559185606060606
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j030rdzet\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十六季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li><span style=\"color: rgb(226, 96, 79);\">要帶坦+坦放第3位</span></li><li>如果想確保全程補師補血，補師要放24位</li><li>20%有鎖血線</li></ul><p><br></p><p>本關有全體反擊機制，<span style=\"color: rgb(79, 200, 176);\">推薦帶不會造成直接傷害的角色</span>，例如毒隊的火狐、鬥牛可。</p><p>含觸發輔助的雙輔助隊（不會攻擊的輔助）也是很好的選擇，可以同時保持輸出和補血量</p><p>如果帶舞可，可以讓舞可只必殺不普攻</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">小墨菲開場狀態──</span></p><p>被普攻：以60%攻擊力反擊敵方全體</p><p>被必殺：以120%攻擊力反擊敵方第3位</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、10",
+        "col2": "最少3個人攻擊（對小墨菲降攻）<br><span style=\"color: rgb(79, 200, 176);\">第一個攻擊的角色不要選打人的角色（否則會吃高傷害反擊）</span><br>我方防禦可以80%攻擊力全體補血"
+      },
+      {
+        "col1": "T5、13",
+        "col2": "2、4 必殺（降低小墨菲造成傷害）<br>3 攻擊<br>1、5 防禦（全體護盾）"
+      },
+      {
+        "col1": "T8、16",
+        "col2": "坦角嘲諷"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 35
+  },
+  {
+    "id": "stage_7_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 2",
+    "title": "忘卻遺跡 第 24 季 5 - 2",
+    "enemies": [
+      {
+        "name": "回憶重現 驅魔師",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_7_2_0_回憶重現_驅魔師.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5138767978601289,
+        "imageOffsetY": 0.5235094160132904
+      },
+      {
+        "name": "永夜輪迴 驅魔師",
+        "note": "★主要打這隻",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_7_2_1_永夜輪迴_驅魔師.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.5113803755952583,
+        "imageOffsetY": 0.5355113636363636
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3imc3tk7xi\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十一季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p><br></p><p>敵人是藍毛驅魔師和金毛驅魔師</p><p><span style=\"color: rgb(226, 96, 79);\">關鍵敵人只有藍毛一個</span>，把藍毛打到1%就能通關了（把金毛打到1%不能通關）</p><p><br></p><p>藍毛是弟弟，防禦型驅魔師，HP66%以上減傷70%，HP33%~66%減傷40%，HP33%以下減傷0%</p><p>金毛是哥哥，攻擊型驅魔師，HP66%以上造傷60%，HP33%~66%造傷20%，HP33%以下造傷0%</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">平常重點攻擊藍毛</span></p><p>T6、16藍毛幫金毛補滿血之後，</p><p>在T10、20金毛大招之前打金毛的血量降低至66%以下，確保我方全體能夠承受金毛的大招</p><p><br></p><p>本關推薦帶 高易傷角（例如偵布、星副、劍副等等）</p><p>否則前期打藍毛會磨得很苦</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、15",
+        "col2": "全防（我方防禦可減傷50%；藍毛+金毛群攻）"
+      },
+      {
+        "col1": "T6、16",
+        "col2": "（藍毛幫金毛補滿血至100%）"
+      },
+      {
+        "col1": "T9、19",
+        "col2": "（藍毛破防群攻，我方全體受到傷害+60%，降療30%）"
+      },
+      {
+        "col1": "T10、20",
+        "col2": "全攻，記得幫我方全員補血。<br><span style=\"color: rgb(79, 200, 176);\">這回合請把金毛的血量降低至66%以下（金毛破防群攻）</span>"
+      },
+      {
+        "col1": "T11、21",
+        "col2": "（藍毛幫金毛補滿血至100%）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 5.2
+  },
+  {
+    "id": "stage_7_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "5 - 3",
+    "title": "忘卻遺跡 第 24 季 5 - 3",
+    "enemies": [
+      {
+        "name": "八雲",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_7_3_0_八雲.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5813997533476307,
+        "imageOffsetY": 0.5788329304128453
+      },
+      {
+        "name": "蘇爾",
+        "note": "★主要敵人",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_7_3_1_蘇爾.webp",
+        "imageZoom": 1.25,
+        "imageOffsetX": 0.5950520833333334,
+        "imageOffsetY": 0.5522763405317141
+      },
+      {
+        "name": "布儡",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_7_3_2_布儡.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.5223174603370098,
+        "imageOffsetY": 0.5108142507070389
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3imc3tk7xi\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十一季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>敵人是蘇爾，八布是我方的夥伴</p><p>八布天生減傷500%，我方攻擊不會傷害他們，只有蘇爾能攻擊八布</p><p>這關除了打蘇爾，重點還要維持八布的血量，八布任何一人死了就會輸</p><p><br></p><p>T5、9等回合，我方攻擊八布可以幫八布補血</p><p>通常八布血量在30%必須補血，打到近20回合通常要每個循環要攻擊八布3次才能穩定八布的血量</p><p><span style=\"color: rgb(79, 200, 176);\">帶群攻角、能攻擊的輔助可以幫八布輕鬆補血</span></p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">本關全員必殺的回合沒辦法打出任何傷害</span>（輸出全部打在護盾）</p><p>不推薦必殺隊，護可那種一回合爆發型觸發角也不建議上場</p><p><span style=\"color: rgb(79, 200, 176);\">推薦毒隊、普攻隊，其次觸發角</span></p><p>比起SR奧那些必殺/傳統輔助，能攻擊又高血量的兔伊會是較好的選擇</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T1-3",
+        "col2": "全防"
+      },
+      {
+        "col1": "T4、8、12、16",
+        "col2": "全員必殺<br><span style=\"color: rgb(79, 200, 176);\">蘇爾減傷200%（永久）<br>我方必殺可以令目標 受到傷害增加40%（5人共200%）</span><br>（蘇爾群攻）（我方不必殺並不會被打死）"
+      },
+      {
+        "col1": "T5、9、13、17",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">HP最高的角色防禦（被敵人痛擊）</span><br>如果八布血量太低，我方需要攻擊他們<br>（當八布被我方攻擊，補血30%）"
+      },
+      {
+        "col1": "T7、11、15、19",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">ATK最高角色 和 補師防禦</span><br>（ATK最高角色攻擊會自爆，補師攻擊會幫敵人補血10%）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 5.3
+  },
+  {
+    "id": "stage_55_2",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "40",
+    "title": "魔法檢定所 第 27 季 40",
+    "enemies": [
+      {
+        "name": "初試琴音  歛",
+        "note": "無視屬性相剋",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_55_2_0_初試琴音_歛.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5122248015788772,
+        "imageOffsetY": 0.5288508352146813
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j030rdzet\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十六季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li>＜守護＞的 <span style=\"color: rgb(226, 96, 79);\">必殺技CD需 ≤ 4</span></li><li>本關有回合限制，超過20回合就會輸</li><li>本關必須帶坦，<span style=\"color: rgb(226, 96, 79);\">坦建議放第4位</span>，補師建議帶<span style=\"color: rgb(226, 96, 79);\">緩補</span></li></ul><p><br></p><p>小歛的攻擊全部是群攻，對坦角單坦要求低，</p><p>因此推薦<span style=\"color: rgb(79, 200, 176);\">能強化隊友的坦（兔伊、女僕啖）、反擊坦或者群體盾/減傷坦</span></p><p><br></p><p>由於攻擊妨礙角會提升小歛的攻擊力，輔助補師開必殺能夠降低小歛的減傷，</p><p>因此推薦帶<span style=\"color: rgb(79, 200, 176);\">短CD的輔助和補師，或者雙輔助</span></p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">我方開場狀態──</span></p><p>【攻擊妨礙】攻擊時，小歛的攻擊力增加2%（最多20層）</p><p>【輔助補師】必殺時，小歛的攻擊力增加2%（最多20層） 官方狀態欄文字有bug，</p><p>這個是「必殺時，減少1層小歛的『受到傷害減少6%』」，戰鬥TIPS的描述才是正確。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、8、14",
+        "col2": "補師 先 防禦，其他人行動"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "全員防禦"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "第4位先必殺，其他人行動"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 40
+  },
+  {
+    "id": "stage_55_3",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "45",
+    "title": "魔法檢定所 第 27 季 45",
+    "enemies": [
+      {
+        "name": "半信半疑  玖夜",
+        "note": "無視屬性相剋",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_55_3_0_半信半疑_玖夜.webp",
+        "imageZoom": 1.3,
+        "imageOffsetX": 0.5349383884006076,
+        "imageOffsetY": 0.5001091427273221
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j030rdzet\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十六季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li>3星條件要帶<span style=\"color: rgb(226, 96, 79);\">坦</span></li></ul><p><br></p><p>如果戰力不足打超過20回合，可以不帶坦，打2次來2星通關</p><hr class=\"ql-divider\"><p>本關 <span style=\"color: rgb(79, 200, 176);\">90%、50%、30%鎖血</span>，鎖血機制只有在累積足夠的「認可」才能解封</p><p>解鎖 90%：認可 x2（第5回合）</p><p>解鎖 50%：認可 x4（第11回合）</p><p>解鎖 30%：認可 x5（第14回合）</p><p><br></p><p>本關的機制很簡單，不過要注意只有特定回合才能獲得「認可」</p><p>所以隊伍再強，也會長期處於鎖血狀態，<span style=\"color: rgb(79, 200, 176);\">必須等到第15回合，才能等到小玖血量全解鎖。</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、11",
+        "col2": "至少3人普攻【認可+1】"
+      },
+      {
+        "col1": "T4、13",
+        "col2": "全員普攻或防禦（必殺會令自身受到治療量減少50%，最多3層）"
+      },
+      {
+        "col1": "T5、14",
+        "col2": "全員防禦【認可+1】"
+      },
+      {
+        "col1": "T7、16",
+        "col2": "（小玖會清除身上的持續傷害）"
+      },
+      {
+        "col1": "T8、17",
+        "col2": "會攻擊的輔助或坦角可以先開必殺（第一擊不要普攻）<br>然後讓一個 <span style=\"color: rgb(79, 200, 176);\">攻擊角或妨礙角 必殺</span> 打斷蓄力【認可+1】<br><br>＊如果前面回合都跟著機制打，T17不需要特地保留攻擊手的必殺"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 45
+  },
+  {
+    "id": "stage__01",
+    "chapter": "極速追風 高難",
+    "order": "巔峰-01",
+    "title": "極速追風 高難 巔峰-01",
+    "enemies": [
+      {
+        "name": "崑西",
+        "note": "不會受任何傷害",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_0_崑西.webp",
+        "imageZoom": 1.25,
+        "imageOffsetX": 0.5703470959641417,
+        "imageOffsetY": 0.5617192586263021
+      },
+      {
+        "name": "啖天",
+        "note": "不會受任何傷害",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__01_1_啖天.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5857204861111113,
+        "imageOffsetY": 0.5143039237983403
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j4bryds2o\" rel=\"noopener noreferrer\" target=\"_blank\">極速追風高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>全R卡可以過，單純跟著機制走13回合的 <span style=\"color: rgb(79, 200, 176);\">純機制關</span></p><p>我方不能對敵人造成傷害或補血</p><p>新手可以帶多輔助、坦角、高血量的角色，但<span style=\"color: rgb(226, 96, 79);\">補師只能帶1個</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、6、10",
+        "col2": "全員普攻"
+      },
+      {
+        "col1": "T3、7、11",
+        "col2": "全員防禦"
+      },
+      {
+        "col1": "T4、8、12",
+        "col2": "第 1、2、4、5 位對啖天和崑西兩人<span style=\"color: rgb(79, 200, 176);\">各必殺2次</span>"
+      },
+      {
+        "col1": "T5、9",
+        "col2": "全員防禦"
+      },
+      {
+        "col1": "T13",
+        "col2": "1防禦，2普攻，3必殺，4普攻，5防禦"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02",
+    "chapter": "極速追風 高難",
+    "order": "巔峰-02",
+    "title": "極速追風 高難 巔峰-02",
+    "enemies": [
+      {
+        "name": "車隊選手(火)",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__02_0_車隊選手_火_.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5009875827365451,
+        "imageOffsetY": 0.5006377625608158
+      },
+      {
+        "name": "車隊選手(水)",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_1_車隊選手_水_.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5867992543392696,
+        "imageOffsetY": 0.4556125738681891
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j4bryds2o\" rel=\"noopener noreferrer\" target=\"_blank\">極速追風高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li>本關要帶至少 <span style=\"color: rgb(226, 96, 79);\">2名 攻擊 或 妨礙</span> 角色，並且至少有一隻<span style=\"color: rgb(79, 200, 176);\">解除防御</span>（例如SR啖）</li><li>有些回合需要全防，推薦帶<span style=\"color: rgb(226, 96, 79);\">緩補</span></li></ul><hr class=\"ql-divider\"><p>全SR可以過</p><p>敵方兩位賽車手開場有75%減傷（5層15%減傷）</p><p>我方跟著機制走，就會慢慢削走敵方的減傷效果</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、8",
+        "col2": "全員普攻（敵方減傷減少1層）"
+      },
+      {
+        "col1": "T3、9",
+        "col2": "全員防禦（敵方減傷減少1層）"
+      },
+      {
+        "col1": "T5、11",
+        "col2": "至少2人普攻；對紅色敵人破防"
+      },
+      {
+        "col1": "T6、12",
+        "col2": "補血迎接敵人群攻（兩個敵人群攻，扛不住就防禦）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03",
+    "chapter": "極速追風 高難",
+    "order": "巔峰-03",
+    "title": "極速追風 高難 巔峰-03",
+    "enemies": [
+      {
+        "name": "逐日之速 瑞特",
+        "note": "無視屬性相剋",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__03_0_逐日之速_瑞特.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.4848148279022752,
+        "imageOffsetY": 0.5148795380153978
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3j4bryds2o\" rel=\"noopener noreferrer\" target=\"_blank\">極速追風高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><ul><li>必須攜帶至少三名有攻擊能力的角色</li><li><span style=\"color: rgb(79, 200, 176);\">1、5 號站位成員，必殺技CD須小於等於 4。</span></li></ul><hr class=\"ql-divider\"><p><span style=\"color: rgb(79, 200, 176);\">必殺和防禦都會令我方受到治療量減少</span></p><p>除非打很快or有增療角/強補師，否則不適合星布、魔伊那些減CD角，<span style=\"color: rgb(226, 96, 79);\">甚至不特別推薦帶多個短CD角</span></p><p>本關較難對軸開大，所以<span style=\"color: rgb(226, 96, 79);\">不太推薦必殺隊</span></p><p>推薦帶<span style=\"color: rgb(79, 200, 176);\">普攻角、觸發角、分叉角，可以輕鬆打斷T4回合的蓄力</span></p><hr class=\"ql-divider\"><p>本關無法全SR通關，角色也需要一定強度</p><p><br></p><p>不愧是賽車競速關卡，<span style=\"color: rgb(226, 96, 79);\">超過20回合敵人贏了我們會全滅</span></p><p>屬性相剋無效</p><p><span style=\"color: rgb(79, 200, 176);\">建議補師放第3位</span></p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">開場我方全員的機制──</span></p><p>防禦：使我方全體「受到治療量減少 5%」增加 3 層（ 最多 16 層，共 80% ）</p><p>必殺：使我方全體「受到治療量減少 5%」增加 3 層（ 最多 16 層，共 80% ）</p><p>普攻：使我方全體「受到治療量減少 5%」減少 1 層</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">留意敵人在60%、20%會鎖血並追加機制</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、8、14、20",
+        "col2": "看敵人切入左邊還是右邊彎道（沒看清楚就回頭看對話）<br>【切入&nbsp;<span style=\"color: rgb(226, 96, 79);\">左&nbsp;</span>邊彎道】<span style=\"color: rgb(226, 96, 79);\">第 1 位防禦，第 5 位必殺</span><br>【切入&nbsp;<span style=\"color: rgb(79, 200, 176);\">右&nbsp;</span>邊彎道】<span style=\"color: rgb(79, 200, 176);\">第 5 位防禦，第 1 位必殺</span>"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "（如果沒有普攻/觸發/多段攻擊角）至少2人必殺，然後其他人普攻，<br>推薦必殺後讓普攻傷害最高的攻擊手普攻。<br>（我方必須打敵人5下）<br>（我方必殺可以讓全體獲得20%普攻追擊效果，<span style=\"color: rgb(79, 200, 176);\">但普攻會清除普攻追擊效果</span>）"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "（敵人群攻大招）"
+      },
+      {
+        "col1": "",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">血量60%以下，追加以下機制──</span>"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "看敵人封鎖左邊還是右邊路線（沒看清楚就回頭看對話）<br>【封鎖&nbsp;<span style=\"color: rgb(226, 96, 79);\">左&nbsp;</span>邊路線】<span style=\"color: rgb(226, 96, 79);\">第 2 位攻擊，第 4 位防禦</span><br>【封鎖&nbsp;<span style=\"color: rgb(79, 200, 176);\">右&nbsp;</span>邊路線】<span style=\"color: rgb(79, 200, 176);\">第 2 位防禦，第 4 位攻擊</span>"
+      },
+      {
+        "col1": "",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">血量20%以下──</span>"
+      },
+      {
+        "col1": "",
+        "col2": "必須在3回合內打掉敵人"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage_35",
+    "chapter": "魔法檢定所 第 26 季",
+    "order": "35",
+    "title": "魔法檢定所 第 26 季 35",
+    "enemies": [
+      {
+        "name": "星界探勘 布儡",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_35_0_星界探勘_布儡.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5703323285540194,
+        "imageOffsetY": 0.5926784440582874
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ira0vwdik\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十五季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>開局機制：</p><p>．星布受到持續傷害減少60%</p><p><br></p><p>星布有【星隕強襲】（攻擊強化）和【星隕守護】（防禦強化）兩種形態</p><p>【星隕守護】：星布受到傷害減少70%</p><p>【星隕強襲】：星布造成傷害增加50%</p><p><br></p><p>平常星布是【星隕強襲】，一旦我方有人必殺就會立即切換成【星隕守護】狀態</p><p>所以這關對必殺隊不利，毒隊必須帶蝶奧才能有效抵消持續傷害減少buff</p><p>推薦帶高易傷角，普攻隊或觸發隊</p><p><br></p><p>另外這關有個【星隕胎動】的機制，每回合加1層，疊到4層就會引爆，只要有一個人開必殺就會清零</p><p>只要不要帶純大炮隊或瘋狂憋大招，這個機制基本可以無視</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T6、11、16",
+        "col2": "體降攻80%中，永久效果<br>（防禦即可清除降攻狀態，但不一定必須在這回合防禦）"
+      },
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">【星布50%血量後追加以下機制】</span>"
+      },
+      {
+        "col1": "T8、12、16、20",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">全體防禦（星布群攻）</span><br>註：如果早就打進50%，T11可以保持攻擊，T12防禦可以順便清除降攻"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 35
+  },
+  {
+    "id": "stage_6_1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 1",
+    "title": "忘卻遺跡 第 24 季 4 - 1",
+    "enemies": [
+      {
+        "name": "辛辣蛋包飯",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_6_1_0_辛辣蛋包飯.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.5931287996413577,
+        "imageOffsetY": 0.5286938231668354
+      },
+      {
+        "name": "酸甜蛋包飯",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_6_1_1_酸甜蛋包飯.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5722274663392043,
+        "imageOffsetY": 0.5973429824366715
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3icdvwqjmh\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>每回合都必須打兩隻蛋包飯</p><p>否則沒有被吃的蛋包飯受到傷害減少15%（可疊加），也會令我方造成傷害進一步減少</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">必須同時把兩款蛋包飯打到1%</span>，否則蛋包飯會自動補血</p><p>蛋包飯會群攻（加觸發攻擊）及毒傷，沒什麼特別，跟著回合打就對了</p><p><br></p><p>建議帶<span style=\"color: rgb(79, 200, 176);\">群攻</span>或<span style=\"color: rgb(79, 200, 176);\">分叉攻擊手</span>，平均削血</p><p>這關不需要坦，但由於每2回合血量最高的角色要防禦，隊伍不夠強／補量不足的話建議帶坦角</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、6、10、14",
+        "col2": "血量最高角色防禦（<span style=\"color: rgb(226, 96, 79);\">紅色蛋包飯&nbsp;</span>打血量最高角色）"
+      },
+      {
+        "col1": "T4、8、12、16",
+        "col2": "血量最高角色防禦（<span style=\"color: rgb(201, 164, 92);\">黃色蛋包飯&nbsp;</span>打血量最高角色）"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 4.1
+  },
+  {
+    "id": "stage_6_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 2",
+    "title": "忘卻遺跡 第 24 季 4 - 2",
+    "enemies": [
+      {
+        "name": "難相處的鹿妖",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_6_2_0_難相處的鹿妖.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3icdvwqjmh\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p><br></p><p>這關必殺隊無法完美對軸，加上鹿妖客人會隨機挑一名攻擊手減少必殺技傷害40%，所以對必殺隊不算友好，如果帶必殺隊，要確保攻擊手有能力打掉護盾。</p><p><br></p><p>這關不需要帶坦</p><p>但 T7、13、19 等回合的隨機單擊略痛，如果角色練度低血量少打得慢，可以帶隻坦角來擋順便吸走40%的必殺debuff</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">官方TIPS：</span></p><p>推薦以<span style=\"color: rgb(79, 200, 176);\">普攻型</span>傷害及<span style=\"color: rgb(79, 200, 176);\">持續傷害</span>為主要輸出的角色。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、11、17",
+        "col2": "全員防禦（不防禦會被加CD）"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "找兩個人放必殺"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "（隨機一位攻擊手必殺傷害減少40%）"
+      },
+      {
+        "col1": "T8、14、20",
+        "col2": "打掉護盾<br>（打掉護盾鹿妖會被麻痺，沒打掉會令我方全體治療量下跌）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 4.2
+  },
+  {
+    "id": "stage_6_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "4 - 3",
+    "title": "忘卻遺跡 第 24 季 4 - 3",
+    "enemies": [
+      {
+        "name": "無敵女僕 可可",
+        "note": "無視屬性相剋的",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_6_3_0_無敵女僕_可可.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.6002902076357888,
+        "imageOffsetY": 0.563709305675122
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3icdvwqjmh\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p><br></p><p>這關要 <span style=\"color: rgb(226, 96, 79);\">帶坦，坦角要放第一位</span>，T4要嘲諷，所以 <span style=\"color: rgb(226, 96, 79);\">不能 </span>帶 4CD 嘲諷坦</p><p>可可每次循環都會補血10%，也會不斷降低我方必殺傷害</p><p>推薦帶<span style=\"color: rgb(79, 200, 176);\">減療角</span>例如SR玖，推薦帶<span style=\"color: rgb(79, 200, 176);\">普攻隊/毒隊</span></p><p><br></p><p>可可50%鎖血，之後每一次循環攻擊力提升15%（可疊加）</p><p>但SR隊都能順利過了就不需要擔心血量問題</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T4、10、16、22",
+        "col2": "坦角嘲諷，其他人全防<br>（坦角被痛擊+被麻痺）"
+      },
+      {
+        "col1": "T7、13、19、25",
+        "col2": "4人必殺，最後攻擊手普攻或必殺打斷敵人的蓄力<br>（我方全體造成傷害減少450%；<br>&nbsp; &nbsp; 開必殺令我方全體造成傷害增加100%）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 4.3
+  },
+  {
+    "id": "stage_5_1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 1",
+    "title": "忘卻遺跡 第 24 季 3 - 1",
+    "enemies": [
+      {
+        "name": "湖裡的小可愛",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_5_1_0_湖裡的小可愛.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.548393743127483,
+        "imageOffsetY": 0.5124007936507937
+      },
+      {
+        "name": "湖中的小可愛",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_5_1_1_湖中的小可愛.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.5133912076045128,
+        "imageOffsetY": 0.4231156848725818
+      },
+      {
+        "name": "湖底的小可愛",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_5_1_2_湖底的小可愛.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.600549062093099,
+        "imageOffsetY": 0.576539774039842
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3i3ho86b0w\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十九季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>紅藍綠三隻小可愛，造成傷害100%能夠回復HP吸血，並且被治療時回復量增加25%</p><p>我方全體HP低於2%時無法補血，所以要避免血量太低</p><p><br></p><p>小可愛打人不太痛，但是會群攻，吸血也兇</p><p>一個小可愛死了，剩下的小可愛攻擊力會提升20%</p><p><br></p><p>這關需要<span style=\"color: rgb(79, 200, 176);\">全員3-4CD</span>，推薦帶<span style=\"color: rgb(79, 200, 176);\">緩補</span></p><p>如果有練常駐玖/強群攻角/分叉角可以群攻</p><p>如果無法群攻速攻，建議帶單攻逐一擊破小可愛</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、8、13",
+        "col2": "全員防禦"
+      },
+      {
+        "col1": "T5、10、15",
+        "col2": "全員必殺"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 3.1
+  },
+  {
+    "id": "stage_5_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 2",
+    "title": "忘卻遺跡 第 24 季 3 - 2",
+    "enemies": [
+      {
+        "name": "兇猛的雪怪",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_5_2_0_兇猛的雪怪.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5723754035101997,
+        "imageOffsetY": 0.5546170603302177
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3i3ho86b0w\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十九季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>雪怪每回合都會長毛，長出「受到傷害減少60%（2層，共120%）」，被攻擊會減少1層，所以我方第3下攻擊才有100%輸出，我方全體攻擊時，會令自身受到傷害增加2%（可以疊50層）</p><p><br></p><p>這關需要帶<span style=\"color: rgb(79, 200, 176);\">至少3隻能攻擊的角色</span></p><p>強力推薦帶能攻擊的輔助，如果只有SR奧那倒不如換成兔伊+3攻+補</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">推薦帶必殺隊</span>，平常防禦避免debuff，必殺回合大招就安全了</p><p><span style=\"color: rgb(79, 200, 176);\">攻擊順序由弱至強，先讓坦角攻擊，最後讓主攻擊手進攻</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、12",
+        "col2": "坦角嘲諷（坦角攻擊可消除其他人身上的嘲諷效果）"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "必須打破雪怪護盾，否則被大招全滅"
+      },
+      {
+        "col1": "",
+        "col2": "註：雪怪護盾破了被打暈，就無法減少層數<br>帶4個攻擊手打4下也只能減少3層<br>（第4下雪怪暈了不能減少層數），必定有+25%攻擊力殘留<br>如果只帶3個能攻擊的，雪怪有+50%攻擊力殘留<br>但是雪怪的+25%攻擊力buff最多只有4層，T14會重置"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3.2
+  },
+  {
+    "id": "stage_5_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "3 - 3",
+    "title": "忘卻遺跡 第 24 季 3 - 3",
+    "enemies": [
+      {
+        "name": "可爾",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_5_3_0_可爾.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5692166780170642,
+        "imageOffsetY": 0.6187969186452514
+      },
+      {
+        "name": "艾德蒙特",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_5_3_1_艾德蒙特.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5857211925365307,
+        "imageOffsetY": 0.5715712493208831
+      },
+      {
+        "name": "崑西",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_5_3_2_崑西.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.6287428538004557,
+        "imageOffsetY": 0.561365748764178
+      },
+      {
+        "name": "元素精靈",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_5_3_3_元素精靈.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.610211448063926,
+        "imageOffsetY": 0.5811579919404957
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3i3ho86b0w\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十九季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全R卡可以過</p><p>目標是先打死精靈（三人組不能死），之後幫三人組補滿血</p><p>霜可開場減少治療量500%（共50層），我方普攻減少3層，必殺減5層</p><p><br></p><p>第3位是一個機制開關，決定要額外攻擊還是補血</p><p><span style=\"color: rgb(201, 164, 92);\">第3位攻擊時──</span></p><p>     1245位普攻會追加對 自身以外的我方＆晶霜三人組 以基礎攻擊力250%攻擊</p><p>     1245位必殺會追加對 自身以外的我方＆晶霜三人組 以基礎攻擊力350%攻擊</p><p><span style=\"color: rgb(201, 164, 92);\">第3位防禦時──</span></p><p>     當第3位被攻擊，會以攻擊力350%對晶霜三人組<span style=\"color: rgb(79, 200, 176);\">補血</span></p><p>     （即第3位防禦後會變成AED，1245攻擊就能把AED拿去幫三人組治療）</p><p><br></p><p>正常行動的情況下，第3位和晶霜三人組比較容易受傷</p><p>如果三人組血量不夠，就讓第3位防禦</p><p>如果第3位（或其他人）血量不夠，就讓1245位防禦，補師補血</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T4、10、16",
+        "col2": "1245位防禦<br>（全員攻擊會打斷崑西蓄力，不過打斷了也沒有太大影響）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "第3位先防禦，再讓1245位必殺打斷精靈蓄力"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "全防（精靈群攻大招，補師被降療200%）"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">精靈死掉後</span>",
+        "col2": "第3位防禦，1245位攻擊，等晶霜三人組滿血或死掉退場"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3.3
+  },
+  {
+    "id": "stage_4_1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 1",
+    "title": "忘卻遺跡 第 24 季 2 - 1",
+    "enemies": [
+      {
+        "name": "獄卒",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_4_1_0_獄卒.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5409444173177084,
+        "imageOffsetY": 0.521448112615253
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hulu63vkr\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十八季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p>要帶 <span style=\"color: rgb(79, 200, 176);\">補+坦+3個能攻擊的</span></p><p>（坦角有免麻痺可以帶少一個攻擊，帶分叉攻擊手也可）</p><p>要帶破防角例如SR啖</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">第1、5位要放血量較高的角色</span></p><p>但第1、5位會被攻擊+被降療100%，</p><p>坦角承傷力強的仍然可以放1、5位，</p><p>承傷能力差的要小心無法補血而被打死</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、9、15",
+        "col2": "1、5位防禦"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "坦角嘲諷"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "對獄卒破防"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "普攻 獄卒 三下打暈他"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 2.1
+  },
+  {
+    "id": "stage_4_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 2",
+    "title": "忘卻遺跡 第 24 季 2 - 2",
+    "enemies": [
+      {
+        "name": "囚犯 40 號",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_4_2_0_囚犯_40_號.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.6510280149954337,
+        "imageOffsetY": 0.6456671439847306
+      },
+      {
+        "name": "囚犯 28 號",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_4_2_1_囚犯_28_號.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5719741538718895,
+        "imageOffsetY": 0.6000086466471355
+      },
+      {
+        "name": "囚犯 11 號",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_4_2_2_囚犯_11_號.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5857204861111112,
+        "imageOffsetY": 0.5331140197483839
+      },
+      {
+        "name": "囚犯 35 號",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_4_2_3_囚犯_35_號.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.6062729779411765,
+        "imageOffsetY": 0.5950315721022948
+      },
+      {
+        "name": "囚犯 57 號",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_4_2_4_囚犯_57_號.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.5509121263270558,
+        "imageOffsetY": 0.5603300032737422
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hulu63vkr\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十八季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>這關推薦<span style=\"color: rgb(79, 200, 176);\">至少帶一隻群攻</span></p><p>把每個敵人磨到剩少量血了，就一口氣放必殺收掉</p><p><br></p><p>機制──</p><p>合共五名囚犯：囚犯會群攻（沒有任何回合機制）</p><p>剩餘四名囚犯：囚犯會群攻，另外以攻擊力10%對我方單人下毒（1回合）</p><p>剩餘三名囚犯：囚犯會群攻，我方全體CD被重置</p><p>剩餘兩名囚犯：囚犯會群攻，並以觸發「對敵方全體造成最大HP2%真實傷害」</p><p>剩餘一名囚犯：囚犯會群攻，攻擊時，有100%機率觸發「使敵方全體受到傷害增加5%（最多20層）」</p><p><br></p><p>另外，每次打死囚犯之後，剩餘囚犯會獲得護盾50回合</p><p>但護盾不會累積（一口氣打死4個囚犯，會更新成最後1層的護盾量，不會累積4層）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [],
+    "rowBreak": false,
+    "sortOrder": 2.2
+  },
+  {
+    "id": "stage_4_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "2 - 3",
+    "title": "忘卻遺跡 第 24 季 2 - 3",
+    "enemies": [
+      {
+        "name": "艾德蒙特",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_4_3_0_艾德蒙特.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.5119632197488736,
+        "imageOffsetY": 0.5584457859848484
+      },
+      {
+        "name": "崑西",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_4_3_1_崑西.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.5604430336502062,
+        "imageOffsetY": 0.5259324570994531
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』 的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hulu63vkr\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十八季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>帶<span style=\"color: rgb(226, 96, 79);\">輔補坦攻攻</span>，推薦帶<span style=\"color: rgb(79, 200, 176);\">3-4CD攻擊手</span></p><p>一般建議帶 <span style=\"color: rgb(79, 200, 176);\">雙群攻</span>／大招分叉攻擊手</p><p>T5+4n回合對獄副和獄崑大招兩次（雙群攻開大）</p><p>否則崑副的「等待時機」層數會遞減</p><p>等到時機到了，獄崑獄副的普攻傷害會增加20%（最多5層）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T4、8、12、16",
+        "col2": "坦角嘲諷（被崑副痛擊+降攻）"
+      },
+      {
+        "col1": "T5、9、13、17",
+        "col2": "攻擊手對獄崑和獄副開大"
+      },
+      {
+        "col1": "T6、10、14、18",
+        "col2": "（如果用SR八，在這回合開大緩補）"
+      },
+      {
+        "col1": "T7、11、15、19",
+        "col2": "全防（全體被崑副連擊）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2.3
+  },
+  {
+    "id": "stage_SP_1",
+    "chapter": "忘卻遺跡 第 22 季",
+    "order": "SP - 1",
+    "title": "忘卻遺跡 第 22 季 SP - 1",
+    "enemies": [
+      {
+        "name": "冬日裡的溫暖 玖夜",
+        "note": "剋屬無效",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_SP_1_0_冬日裡的溫暖_玖夜.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.5889076050205458,
+        "imageOffsetY": 0.42689424090915257
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3i3ho86b0w\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第十九季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>要帶坦，<span style=\"color: rgb(226, 96, 79);\">坦角不要放2、4位</span></p><p>對坦的要求極高，以3星SSR/5星SR來說</p><p>大約只有天天、刃崑和墨菲這些護盾坦才能坦住T6的第一擊</p><p><br></p><p>坦角優先選坦度最高的天天，不需要特殊組隊配置就可以單人撐到T14的第二擊</p><p>而刃崑、墨菲要坦住T14的第二擊通常要靠減傷角，如果無法坦住最好在T14以內解決遊玖</p><p>（可以的話最好在T12解決，因為遊玖群攻大招吸血能夠補血10%以上）</p><p><br></p><p>遊玖補血量超高，推薦帶<span style=\"color: rgb(79, 200, 176);\">強角速攻</span></p><p>補血方面，<span style=\"color: rgb(226, 96, 79);\">推薦只帶星布不帶補</span>，或者帶<span style=\"color: rgb(79, 200, 176);\">免麻痹補、減傷補</span>或者帶<span style=\"color: rgb(79, 200, 176);\">緩補的瞬補</span></p><p><br></p><p>補充：</p><p>．遊玖T4、12一下群攻大約可以補血10%</p><p>．如果不是帶偵布魔伊星布速攻組，T4遊玖群攻會恢復100%滿血狀態，無法速攻的話前3回合可以防禦並節省大招</p><p>．這關對坦角要求很高，請確認坦角能撐多少回合（例：有減傷或高護盾又能速攻，就可以帶3星兔伊）</p><p>．這關對輸出要求很高，可以按計算機測試，一般無減療/減傷的情況下，12回合打完大約要300+萬輸出，20回合內打完要更高輸出</p><p>．當初在檢定所是9CD機制，現時轉8CD機制，所以高輸出的4CD必殺隊（妨礙隊）&gt;3CD必殺隊（馬戲組）</p><p>．現時所見的3星隊伍，通常靠星布、舞可或鱗八/舞布/迷崑來達成高輸出</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T3、11、19",
+        "col2": "（補師被睡覺+沈默+麻痺3回合，嘲諷無法幫吸效果）"
+      },
+      {
+        "col1": "T4、12、20",
+        "col2": "全防（遊玖群攻）<br>※ 遊玖T4、12一下群攻大約可以補血10%<br>無法速攻的話前3回合可以防禦並節省大招"
+      },
+      {
+        "col1": "T6、14、22",
+        "col2": "坦角嘲諷"
+      },
+      {
+        "col1": "T9、17、25",
+        "col2": "【攻擊手開大會對我方全體造成傷害50%】<br>要攻擊遊玖3次打斷蓄力，但遊玖被普攻會減傷500%<br>所以要先必殺攻擊兩次，最後攻擊手/坦角攻擊打掉蓄力<br>（多段攻擊角/觸發角可以直接打幾次暈掉遊玖）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 9.1
+  },
+  {
+    "id": "stage_SP_2",
+    "chapter": "忘卻遺跡 第 23 季",
+    "order": "SP - 1",
+    "title": "忘卻遺跡 第 23 季 SP - 1",
+    "enemies": [
+      {
+        "name": "艾斯特",
+        "note": "劇情龍套",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_SP_2_0_艾斯特.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5207776925303107,
+        "imageOffsetY": 0.5241613388061523
+      },
+      {
+        "name": "墨菲",
+        "note": "劇情龍套",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_SP_2_1_墨菲.webp",
+        "imageZoom": 1.22,
+        "imageOffsetX": 0.601110876364412,
+        "imageOffsetY": 0.4310493469238281
+      },
+      {
+        "name": "休伊的意識？",
+        "note": "主要打這位",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_SP_2_2_休伊的意識_.webp",
+        "imageZoom": 1.59,
+        "imageOffsetX": 0.5416315500872694,
+        "imageOffsetY": 0.704463320230617
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3icdvwqjmh\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>剋屬無效</p><p>我方全體被附上CD變動免疫效果</p><p>星布、魔伊等減CD無效，偵布、遊布等等也沒辦法第1回合開必殺</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">第一階段：</span></p><p>休伊每回合受到傷害減少150%，被攻擊1下增加75%（最多2層）</p><p>我方第3次攻擊才能對休伊造成100%輸出，下毒和反擊無效</p><p>推薦帶 <span style=\"color: rgb(79, 200, 176);\">會攻擊的輔助  例如馬啖、沙副、舞可、萬可</span></p><p>不推薦自殘角學奧，如果要帶上場某些回合不能攻擊</p><p><br></p><p>打到5%鎖血，再攻擊一回合便進入第二階段</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">第二階段：</span></p><p>休伊從1%滿血復活</p><p>機制大部份跟第一階段相同，但休伊沒有150%減傷（下毒、反擊生效）</p><p>攻擊招式也有變化，例如群攻後追加失控攻擊</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">第一階段</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "T3、9",
+        "col2": "全防，我方全員起碼要七、八成以上血量<br>攻擊手不能必殺，不能自殘<br>（休伊群攻＆我方追加受到血量百分比120%傷害）"
+      },
+      {
+        "col1": "T4、10",
+        "col2": "攻擊手不能必殺，不能自殘"
+      },
+      {
+        "col1": "T5、11",
+        "col2": "坦角和補師防禦<br>（坦補防禦會令治療量+減傷大增應付下回合<br>&nbsp; &nbsp; 攻擊會永久降攻100%）"
+      },
+      {
+        "col1": "T6、12",
+        "col2": "坦角和另一人開大，其他人防禦<br>（另一人通常是補師，有緩補可以讓另一隻角色開大）<br>（休伊痛擊坦角+全體群攻）"
+      },
+      {
+        "col1": "T7、13",
+        "col2": "（休伊令我方全體造成傷害減少15%（永久））"
+      },
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">休伊5%鎖血：我方攻擊（進入第二階段）</span>"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">第二階段</span>",
+        "col2": ""
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "坦角和補師防禦，另外我方角色防禦會有20%護盾。<br><span style=\"color: rgb(79, 200, 176);\">如果下回合能打完，攻擊手攻擊</span><br><span style=\"color: rgb(226, 96, 79);\">如果無法打完，全體防禦準備接休伊大招</span>"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "這回合能打完就直接打休伊<br>否則找兩個人開大，其他人防禦<br>（休伊使出「無形的力量」，超痛群攻，<br>&nbsp; &nbsp; 要撐群攻推薦全體盾／減傷角）"
+      },
+      {
+        "col1": "",
+        "col2": "註：<br>如果好好控血，在T12打進5%鎖血線，<br>T13就不會吃到休伊的造傷減少15%，<br>第二階段會有較高輸出"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 9.1
+  },
+  {
+    "id": "stage_SP_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 1",
+    "title": "忘卻遺跡 第 24 季 SP - 1",
+    "enemies": [
+      {
+        "name": "愛與正義 布儡",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_SP_3_0_愛與正義_布儡.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.6087501852362872,
+        "imageOffsetY": 0.4927524536375016
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3imc3tk7xi\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十一季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>布儡被普攻，會以攻擊力75%反擊</p><p>布儡被必殺，會以攻擊力125%反擊</p><p><br></p><p>布儡都是集中單擊打坦角，推薦 <span style=\"color: rgb(226, 96, 79);\">帶承傷能力強的坦+強補師</span></p><p>普攻坦、嘲諷坦都可以上場，但普攻坦注意事項較多</p><p>這關帶魔布單坦能享受到瘋狂反擊的快感</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">這關一般要帶雙坦</span></p><p>如果有練魔布，這關可以玩魔布單坦，其他普攻角玩單坦隊要求較高</p><p>無論單坦還是雙坦，補師要求都很高，推薦<span style=\"color: rgb(79, 200, 176);\"> 3CD+單人補血的補師，或者用遊布/星布</span></p><p><br></p><p>6CD機制，所以攻擊手推薦帶3/6CD角，但強度足夠也沒差</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">第3位是血量安全的位置，</span><span style=\"color: rgb(226, 96, 79);\">把HP最高的坦放在第3位</span></p><p>T2、8的群攻回合第3位坦角自殘頗痛，但後續會剩下較安全的血量</p><p>把兩隻坦角都放在第1234位，T2、8的群攻回合，兩隻坦都能獲得1回合減傷，但被魔布痛擊後，基本上都是黃血狀態再承受隨機單擊了</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">兩隻坦分別稱為坦A/坦B，跟血量高低/位置無關</span>"
+      },
+      {
+        "col1": "T2、8、14、20",
+        "col2": "全員攻擊（1245位攻擊能給自身減傷50%）<br>(布儡觸發傷害+900%，要攻擊3次消掉增益)<br><span style=\"color: rgb(79, 200, 176);\">首先讓第3位以外的坦攻擊，</span><br><span style=\"color: rgb(79, 200, 176);\">再讓另一隻坦攻擊，之後再讓攻擊手攻擊</span><br>（布儡打1245位，再單擊打坦）"
+      },
+      {
+        "col1": "T3、9、15、21",
+        "col2": "HP最高的坦攻擊（攻擊能減傷）<br>他必須有75%以上血<br>（布儡固定打坦角最高HP的75%血量）<br>（如果另一隻是普攻坦，普攻坦要防禦）"
+      },
+      {
+        "col1": "T4、10、16、22",
+        "col2": "坦B先攻擊或者防禦，然後坦A嘲諷，其他人攻擊"
+      },
+      {
+        "col1": "T5、11、17、23",
+        "col2": "四人防禦，坦B嘲諷"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 9.1
+  },
+  {
+    "id": "stage_SP_4",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 2",
+    "title": "忘卻遺跡 第 24 季 SP - 2",
+    "enemies": [
+      {
+        "name": "衝鋒隊長 可爾",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_SP_4_0_衝鋒隊長_可爾.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5436771606205725,
+        "imageOffsetY": 0.4850647122252221
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3ixk7uwspo\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十二季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p><span style=\"color: rgb(226, 96, 79);\">每回合最多3人防禦</span>，當我方有4人或以上防禦，泳可就會抱怨枯燥然後變強了</p><p><br></p><p>沙堡的血量會讓泳可獲得獎勵──</p><p>沙堡血量90%：泳可獲得減傷20%</p><p>沙堡血量50%：泳可獲得大補血</p><p>沙堡血量30%：泳可獲得減傷30%</p><p><br></p><p>另外，回合也會影響──</p><p>T7時，可爾開始令我方全體回復量減少10%（可疊加）</p><p>T11時，可爾的普攻傷害增加（主要是打1245位更痛）</p><p><br></p><p>一般回合第3位可以全場保持攻擊</p><p>第1245位先讓1-2人攻擊，再讓剩下的人防禦來扣減護盾</p><hr class=\"ql-divider\"><p>本關重點：</p><p>．<span style=\"color: rgb(79, 200, 176);\">要保住第3位</span>（沙堡），並擊敗泳可</p><p>．沙堡護盾越厚，沙堡受到傷害越多</p><p>．強烈建議全程讓<span style=\"color: rgb(79, 200, 176);\">第3位保持在50%以上血量</span></p><p>．一般回合第1245位挑1-2人攻擊，其餘防禦來削減沙堡護盾</p><p>．T6、14、22必須打掉泳可護盾</p><p>．<span style=\"color: rgb(79, 200, 176);\">推薦帶具有永久/多回合增益的角色，例如舞可、舞布、偵布、魔伊、遊布等等</span></p><p>．<span style=\"color: rgb(226, 96, 79);\">這關不能帶坦，帶坦會開場被全滅</span></p><p>．<span style=\"color: rgb(226, 96, 79);\">不要帶會強化或追加 護盾 的角色</span></p><hr class=\"ql-divider\"><p>★ <a href=\"https://www.plurk.com/p/3iw4xrxojt\" rel=\"noopener noreferrer\" target=\"_blank\">塵陽dustsun&nbsp;的攻略</a></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、11、19",
+        "col2": "1人攻擊，3人防禦<br>（泳可造成傷害99%，<br>&nbsp; &nbsp; 3人防禦可以令泳可造成傷害消失）"
+      },
+      {
+        "col1": "T5、13、21",
+        "col2": "全攻<br>（可爾要休息，不會攻擊；泳可受到毒傷增加30%）"
+      },
+      {
+        "col1": "T6、14、22",
+        "col2": "第3位開大（第3位不會造成傷害），<br>然後1245位攻擊必須把泳可護盾打掉，<br>否則泳可會補血20%"
+      },
+      {
+        "col1": "",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">&nbsp;把泳可打到1%──</span>"
+      },
+      {
+        "col1": "最後一回合",
+        "col2": "沙堡的減療300%消失，<br><span style=\"color: rgb(226, 96, 79);\">必須把沙堡補血到50%以上去扛住最後一擊</span><br>（泳可無視護盾的最後一擊，固定傷害50%血）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 9.2
+  },
+  {
+    "id": "stage_SP_4_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 3",
+    "title": "忘卻遺跡 第 24 季 SP - 3",
+    "enemies": [
+      {
+        "name": "歛",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_8_3_1_歛.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5967107267461271,
+        "imageOffsetY": 0.5260222634495736
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3i8i35ilep?r=637612370204182\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十三季 檢定60</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>本關最多只能打21回合</p><p>必須帶補師並放在<span style=\"color: rgb(79, 200, 176);\">第3位</span></p><p><br></p><p>每經過1回合，華歛獲得減傷4%（最多20層）</p><p>我方1245位攻擊會導致攻擊力減少10%（可疊加），在一個循環最後可以消除40%攻擊力debuff</p><p>通常一個循環攻擊4次，然後防禦（純輔助可以保持攻擊）</p><p><br></p><p>推薦<span style=\"color: rgb(79, 200, 176);\">有緩補力的補師</span>，推薦帶<span style=\"color: rgb(79, 200, 176);\">會攻擊的輔助</span></p><p>建議帶至少3隻能攻擊的角色，確保後期護盾回合不會被打死</p><p>推薦<span style=\"color: rgb(79, 200, 176);\">3-5CD的必殺隊</span>，普攻隊、觸發隊的優先度較低</p><p>高額的輔助量可以減輕攻擊力減少的debuff，可以考慮會攻擊的雙輔助隊</p><p><br></p><p>注意越打到後期，華歛減傷越高越難打，20回合華歛就有減傷70+%了</p><p>建議至少帶一隻<span style=\"color: rgb(79, 200, 176);\">易傷角</span>，例如：偵布、劍副、槍啖、星副、舞布、泳啖等等</p><p>用毒隊帶蝶奧，就不需要考慮太多減傷/易傷的問題（蝶奧毒易傷高+持續傷害的公式略有不同）</p><p><br></p><p>由於我方每5回合開大，要有魔伊、星布那種減CD角才能帶大炮角</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T3、8、13、18</span>",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">補師先防禦，再讓其他人普攻</span><br>（補師防禦可解除我方全體防禦狀態，<br>&nbsp; &nbsp; 華歛被攻擊會反擊我方全體來消護盾；<br>&nbsp; &nbsp; 我方護盾越厚，華歛的群攻大招越痛）"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T5、10、15、20</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">1、2、4、5 開必殺，<span style=\"color: rgb(79, 200, 176);\">補師普攻（補師不能開必殺）</span></span>"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T7、12、17</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">1、2、4、5 防禦（1245位消除40%攻擊力debuff）</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 9.3
+  },
+  {
+    "id": "stage_SP_4_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "SP - 4",
+    "title": "忘卻遺跡 第 24 季 SP - 4",
+    "enemies": [
+      {
+        "name": "伊得",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_SP_4_3_0_伊得.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5452432876978166,
+        "imageOffsetY": 0.5449596307216548
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>．<span style=\"color: rgb(226, 96, 79);\">限制18回合</span>，沒辦法慢攻</p><p>．<span style=\"color: rgb(226, 96, 79);\">帶超過1隻輔助，我方全體造成傷害減少30%</span></p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">【伊得】</span></p><p>伊得被攻擊，會以20%攻擊力反擊我方的 攻擊者</p><p>我方普攻：伊得攻擊力+3%（最多40層）</p><p>我方必殺：伊得攻擊力+2%（最多10層）</p><p><br></p><p>如果前面不斷普攻+必殺，伊得的攻擊力會上升很快</p><p>如果會被打死，請控制節奏，避免普攻，補師也不要多餘的普攻</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">★ T4、10 等回合，要打掉護盾，但是有減傷機制</span></p><p>．必殺 / 觸發隊 建議帶２名 3CD角</p><p>．普攻隊 建議先讓 輔、補 普攻，最後才讓 主要攻擊手 普攻</p><p><br></p><p>由於6CD機制的關係，T4打護盾，T7必須普攻，純3CD必殺隊節奏被卡住，不會很好用</p><p><br></p><p>強烈建議帶 <span style=\"color: rgb(79, 200, 176);\">強緩補</span></p><p><br></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T1、7、13、19</span>",
+        "col2": "輔助、攻擊手 先普攻 → 補師 防禦"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T4、10、16、22</span>",
+        "col2": "必須打掉伊得的護盾，否則全體被降療80%<br>．伊得 被普攻/必殺的傷害 減少50%（減傷）<br>．伊得 被必殺1次，會解除50%必殺減傷<br>．我方普攻，會令伊得 受到普攻傷害+15%"
+      },
+      {
+        "col1": "<span style=\"font-size: 14.4px;\">T6、12、18、24</span>",
+        "col2": "<span style=\"font-size: 14.4px;\">至少3人攻擊、剩下2人防禦（下回合如果補師會死就補師防禦）</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 9.4
+  },
+  {
+    "id": "stage__01_2",
+    "chapter": "舞動☆心願 高難",
+    "order": "鬥舞-01",
+    "title": "舞動☆心願 高難 鬥舞-01",
+    "enemies": [
+      {
+        "name": "凱爾",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__01_2_0_凱爾.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5408249577199381,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "布儡",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_2_1_布儡.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.5871158781505765,
+        "imageOffsetY": 0.5714751238494106
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hsmu1cwac\" rel=\"noopener noreferrer\" target=\"_blank\">舞動心願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>補血關，全R卡可以過</p><p>要在同回合內把布儡和凱爾二人同時補血至25%、50%、75%，否則我方全體受到傷害增加一層（可不斷疊加）</p><p><br></p><p>如果不是新手，可以無視機制直接補血。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T3",
+        "col2": "1、2位防禦"
+      },
+      {
+        "col1": "T5",
+        "col2": "3人對凱爾開大"
+      },
+      {
+        "col1": "T7",
+        "col2": "4、5位防"
+      },
+      {
+        "col1": "T9",
+        "col2": "3人對凱爾開大"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_2",
+    "chapter": "舞動☆心願 高難",
+    "order": "鬥舞-02",
+    "title": "舞動☆心願 高難 鬥舞-02",
+    "enemies": [
+      {
+        "name": "高亢",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__02_2_0_高亢.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5025309276285556,
+        "imageOffsetY": 0.5553379609980943
+      },
+      {
+        "name": "冷靜",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_2_1_冷靜.webp",
+        "imageZoom": 1.11,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "沉穩",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_2_2_沉穩.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.5347912311553955,
+        "imageOffsetY": 0.4852844920714863
+      },
+      {
+        "name": "瀟灑",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__02_2_3_瀟灑.webp",
+        "imageZoom": 1.12,
+        "imageOffsetX": 0.5798436605299905,
+        "imageOffsetY": 0.4221678539152904
+      },
+      {
+        "name": "驕傲",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__02_2_4_驕傲.webp",
+        "imageZoom": 1.11,
+        "imageOffsetX": 0.7816136026792627,
+        "imageOffsetY": 0.6654950055209072
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hsmu1cwac\" rel=\"noopener noreferrer\" target=\"_blank\">舞動心願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>要把五位閃耀男子都打到1%</p><p>閃耀男子剩1%血不會離場，反而會永久加攻；當五位閃耀男子都只剩1%血才會一起退場</p><p><span style=\"color: rgb(79, 200, 176);\">所以建議在同回合／相近回合把他們打到1%</span></p><p><br></p><p>我方普攻會以基礎攻擊力25%打傷旁邊的兩位隊友</p><p>我方必殺會以攻擊力25%為旁邊的兩位隊友開護盾</p><p><br></p><p>主要是吃機制，一般不會因為普攻而打死隊友</p><p>如果會在閃耀男子5次群攻下被打死</p><p>可以在血少易死的角色旁邊放必殺角／攻擊高的角色，或者帶雙輔助來提升攻擊力，讓弱角有較高的護盾量撐過群攻</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、11",
+        "col2": "全員普攻（這回合護盾量越高，受到傷害越多）"
+      },
+      {
+        "col1": "T5、14",
+        "col2": "全員開大（這回合靠護盾擋住美麗男子的群攻）"
+      },
+      {
+        "col1": "T7、16",
+        "col2": "全員普攻（這回合護盾量越高，受到傷害越多）"
+      },
+      {
+        "col1": "T9、18",
+        "col2": "2、4位先開大，再讓1、3、5位普攻<br>（這回合護盾量越高，受到傷害越多）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_2",
+    "chapter": "舞動☆心願 高難",
+    "order": "鬥舞-03",
+    "title": "舞動☆心願 高難 鬥舞-03",
+    "enemies": [
+      {
+        "name": "霍斯",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__03_2_0_霍斯.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.5557538693544096,
+        "imageOffsetY": 0.571586487347541
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hsmu1cwac\" rel=\"noopener noreferrer\" target=\"_blank\">舞動心願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>霍斯不會攻擊，但會瘋狂下毒</p><p>我方角色HP高於65%時，受到毒傷增加75%</p><p>我方角色普攻會令攻擊力永久減少3%，<span style=\"color: rgb(79, 200, 176);\">所以平時儘量避免普攻</span></p><p><br></p><p>由於T9、17等回合我方要由右至左攻擊</p><p><span style=\"color: rgb(201, 164, 92);\">隊伍建議排序大概是：補攻攻攻輔／補攻攻輔輔</span></p><p>如果有練免疫睡眠角，可以由免疫睡眠角左邊的角色先行動</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T1",
+        "col2": "全防"
+      },
+      {
+        "col1": "T2",
+        "col2": "補師補血，攻擊手防禦"
+      },
+      {
+        "col1": "T3、11、19",
+        "col2": "全防（霍斯下毒）<br><span style=\"color: rgb(201, 164, 92);\">（T11 如果輔助沒有防禦，霍斯會令輔助CD+1）</span>"
+      },
+      {
+        "col1": "T4、12、20",
+        "col2": "先普攻讓霍斯進入睡眠，霍斯睡眠後，補師可以開大<br>其他人全員普攻，<span style=\"color: rgb(226, 96, 79);\">不能防禦</span><br><span style=\"color: rgb(79, 200, 176);\">（普攻令霍斯睡眠，防禦會導致全體吃傷害全滅）</span>"
+      },
+      {
+        "col1": "T5、13、21",
+        "col2": "全員攻擊<span style=\"color: rgb(79, 200, 176);\">（防禦會導致全體吃傷害全滅）</span>"
+      },
+      {
+        "col1": "T6、14、22",
+        "col2": "全防<br><span style=\"color: rgb(201, 164, 92);\">（T6 如果輔助沒有防禦，霍斯會令輔助CD+1）</span>"
+      },
+      {
+        "col1": "T7、15、23",
+        "col2": "先普攻讓霍斯進入睡眠，霍斯睡眠後，補師可以開大<br>其他人全員普攻，<span style=\"color: rgb(226, 96, 79);\">不能防禦</span>"
+      },
+      {
+        "col1": "T8、16、24",
+        "col2": "全員攻擊<span style=\"color: rgb(201, 164, 92);\"><br>（T16 必須全員攻擊，但霍斯會令輔助CD+1）</span>"
+      },
+      {
+        "col1": "T9、17、25",
+        "col2": "我方行動會令右方角色睡眠<br><span style=\"color: rgb(226, 96, 79);\">攻擊順序需要從右至左（例：3 &gt; 2 &gt; 1 &gt; 5 &gt; 4）</span><br>靠&nbsp;<span style=\"color: rgb(226, 96, 79);\">全員開必殺技</span>&nbsp; 打掉霍斯10%血<br><span style=\"color: rgb(79, 200, 176);\">（普攻會令我方全體造成傷害減少33%）</span>"
+      },
+      {
+        "col1": "T10、18、26",
+        "col2": "全防（霍斯下毒"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage__01_3",
+    "chapter": "虛擬性悖論 高難",
+    "order": "異常-01",
+    "title": "虛擬性悖論 高難 異常-01",
+    "enemies": [
+      {
+        "name": "伊得",
+        "note": "無視屬性相剋",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__01_3_0_伊得.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.527927599455181,
+        "imageOffsetY": 0.47714617499674605
+      },
+      {
+        "name": "蒼葉",
+        "note": "無視屬性相剋",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__01_3_1_蒼葉.webp",
+        "imageZoom": 1.24,
+        "imageOffsetX": 0.5118003951178657,
+        "imageOffsetY": 0.48986461864810404
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ja475zhps\" rel=\"noopener noreferrer\" target=\"_blank\">虛擬性悖論高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>全R卡可以輕鬆過</p><p>蒼葉減傷500%，<span style=\"color: rgb(201, 164, 92);\">我們的敵人是伊得</span></p><p><span style=\"color: rgb(226, 96, 79);\">伊得10%會鎖血，下回合必須打掉伊得</span></p><p><br></p><p>本關不需要坦角，新手撐不住才需要放隻坦在第3位</p><p>新手注意一下定期防禦，不要被瘋狂降攻就好</p><p><br></p><p>我方行動──</p><p>普攻：自身攻擊力減少5%增加1層（最多10層）</p><p>必殺：自身攻擊力減少5%增加2層（最多10層）</p><p>防禦：自身攻擊力減少5%減少2層（最多10層）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T3、7",
+        "col2": "第3位 防禦（伊得蒼葉單擊打第3位）"
+      },
+      {
+        "col1": "T6、10",
+        "col2": "對 蒼葉 必殺攻擊1次（解除嘲諷+清除伊得減傷）<br>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_3",
+    "chapter": "虛擬性悖論 高難",
+    "order": "異常-02",
+    "title": "虛擬性悖論 高難 異常-02",
+    "enemies": [
+      {
+        "name": "伊得？",
+        "note": "無視屬性相剋",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__02_3_0_伊得_.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.47178890086986397,
+        "imageOffsetY": 0.590874124456335
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ja475zhps\" rel=\"noopener noreferrer\" target=\"_blank\">虛擬性悖論高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>本關最大重點：伊得贖罪層數不同</p><p>（6回合內／12回合內／超過12回合完成關卡），結尾有不同對話！</p><p>有能力的人都努力打3次吧！</p><p><br></p><p>必須把<span style=\"color: rgb(79, 200, 176);\">一隻3CD角放在第3位</span>（T4要開大）</p><p>本關推薦3CD必殺角，4CD也可以</p><p>因為T6要開3次必殺+打掉10%血，對6CD必殺角、普攻角、毒隊都不友善</p><p>當然強度夠了也可以無視機制直接闖</p><p><br></p><p>如果只帶SR前4回合挺痛的，如果補血量不足請把補師放第3位</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、8、14",
+        "col2": "&nbsp;1、5 <span style=\"color: rgb(79, 200, 176);\">普攻</span>， 2、4 <span style=\"color: rgb(201, 164, 92);\">防禦</span>， 3 <span style=\"color: rgb(79, 200, 176);\">普攻</span>（行動順序不要錯）"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "&nbsp;1、5 <span style=\"color: rgb(201, 164, 92);\">防禦</span>， 2、4 <span style=\"color: rgb(79, 200, 176);\">普攻</span>， 3 <span style=\"color: rgb(226, 96, 79);\">必殺</span>（行動順序不要錯）<br>"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "3人 開必殺（清除敵人的毒傷增益）<br>這回合要打掉伊得10%血，否則我方治療量被減少33%（永久，可疊加）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_3",
+    "chapter": "虛擬性悖論 高難",
+    "order": "異常-03",
+    "title": "虛擬性悖論 高難 異常-03",
+    "enemies": [
+      {
+        "name": "橢圓巨塔",
+        "note": "大量減傷",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__03_3_0_橢圓巨塔.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.5413397162198571,
+        "imageOffsetY": 0.5172932942708334
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3ja475zhps\" rel=\"noopener noreferrer\" target=\"_blank\">虛擬性悖論高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>敵人橢圓巨塔有150%減傷，平常是打不痛的</p><p>我方要成功潛入6層，才能令巨塔增傷+100%（1回合）</p><p>1回合攻擊之後潛入掉回1又要重新潛入，<span style=\"color: rgb(79, 200, 176);\">通常是3-5回合才能打巨塔一次</span></p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">「潛入」：第3位防禦 + 至少另外兩人攻擊</span>（潛入+1。如果第3位滿血，潛入+2）</p><p>我方 1、2、4、5 防禦：全員獲得護盾</p><p><br></p><p>因為巨塔會下毒，即使補師行動時把第3位補滿血了毒素還會燒，要達成+2潛力就要靠防禦拿護盾</p><hr class=\"ql-divider\"><p>本關不需要帶坦角，但如果第3位在T6/16那些回合容易死掉，放隻坦角就很簡單，巨塔痛擊第3位時也不需要全員防禦</p><p><span style=\"color: rgb(79, 200, 176);\">本關推薦帶3CD必殺角</span></p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">★ 另外，本關帶聯動 伊得、蒼葉 放第3位有特殊增益</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "一般回合",
+        "col2": "第3位防禦，2-3人攻擊+1-2人防禦（潛入層數增加）"
+      },
+      {
+        "col1": "巨塔現身",
+        "col2": "抓緊機會打巨塔 （全必殺就對了）"
+      },
+      {
+        "col1": "T6、16、26",
+        "col2": "如果第3位還沒滿血就先補血<br>儘量全員防禦（第3位被痛擊）<br>（帶護盾坦就不用擔心血量問題）<br>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage_50",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "50",
+    "title": "魔法檢定所 第 27 季 50",
+    "enemies": [
+      {
+        "name": "幼年啖天",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_50_0_幼年啖天.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5660418449564183,
+        "imageOffsetY": 0.47509638468424475
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jc7grk06j\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十七季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><p>推薦帶3CD角</p><p><span style=\"color: rgb(79, 200, 176);\">第3位必須放3CD角，建議放 不會攻擊的角色 例如 輔助或補師</span></p><p>少於3CD放必殺會導致小啖治療量上升，本關不適合減CD角色</p><p><br></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2",
+        "col2": "全體普攻"
+      },
+      {
+        "col1": "T3",
+        "col2": "1、2、4、5 普攻，第 3 位 開大"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "（棉被從&nbsp;<span style=\"color: rgb(79, 200, 176);\">左側&nbsp;</span>滑落）<span style=\"color: rgb(79, 200, 176);\">1、2 防禦，3、4、5 攻擊</span><br>（棉被從 <span style=\"color: rgb(201, 164, 92);\">右側</span> 滑落）<span style=\"color: rgb(201, 164, 92);\">1、2、3 攻擊，4、5 防禦</span>"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "全體必殺<br><span style=\"color: rgb(226, 96, 79);\">前面四人的必殺會被減傷，要靠 </span><span style=\"color: rgb(201, 164, 92);\">最後一位攻擊手</span><span style=\"color: rgb(226, 96, 79);\"> 必殺 打破護盾</span>"
+      },
+      {
+        "col1": "T10、17",
+        "col2": "1、2、4、5 防禦，第 3 位 開大"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 50
+  },
+  {
+    "id": "stage_55",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "55",
+    "title": "魔法檢定所 第 27 季 55",
+    "enemies": [
+      {
+        "name": "幼年艾德",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_55_0_幼年艾德.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5387274256186689,
+        "imageOffsetY": 0.5428605962682653
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jc7grk06j\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十七季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【組隊事項】</span></p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">坦角放第3位</span></p><p>本關要跟隨副團的行動而行動</p><p>T6、10 有時候要必殺，有時候要防禦</p><p>所以帶3CD角靈活性較高，也可以靠星布隨時讓第5位的必殺</p><p><br></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">前期熱身──</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "T1",
+        "col2": "&nbsp;1、2、4、5 防禦，3 攻擊"
+      },
+      {
+        "col1": "T2",
+        "col2": "全體必殺，打掉自己身上的護盾"
+      },
+      {
+        "col1": "T3",
+        "col2": "坦角嘲諷（幫補師擋單擊）"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">4CD機制──</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "T6、10、14、18<br>(三種姿態隨機出現）",
+        "col2": "<span style=\"color: rgb(226, 96, 79);\">突刺&nbsp;</span>姿態：<span style=\"color: rgb(226, 96, 79);\">坦角嘲諷（幫補師擋單擊）</span><br><span style=\"color: rgb(79, 200, 176);\">進攻</span> 姿態：&nbsp;<span style=\"color: rgb(79, 200, 176);\">1、2、4、5 防禦，3 攻擊</span><br><span style=\"color: rgb(201, 164, 92);\">接招</span> 姿態：<span style=\"color: rgb(201, 164, 92);\">至少三個有傷害的必殺</span>"
+      },
+      {
+        "col1": "T7、11、15、19",
+        "col2": "全防"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 55
+  },
+  {
+    "id": "stage_60",
+    "chapter": "魔法檢定所 第 27 季",
+    "order": "60",
+    "title": "魔法檢定所 第 27 季 60",
+    "enemies": [
+      {
+        "name": "幼年奧利文",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_60_0_幼年奧利文.webp",
+        "imageZoom": 1.23,
+        "imageOffsetX": 0.5922006289488936,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jc7grk06j\" rel=\"noopener noreferrer\" target=\"_blank\">魔法檢定所 第二十七季 爬塔記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>雖然這關的 <span style=\"color: rgb(201, 164, 92);\">3星條件不能帶闇角</span></p><p>但帶闇角也不會被驅逐出場</p><p>可以分兩次拿滿星</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">要買到 小奧想要的書 (卡萊因的書) 5次才能通關</span></p><p>再暴力也要打11-12回合，跟上期小玖有點像。</p><p><br></p><p>如果第N回合不迎合、不買書，第N+1回就會看到卡萊因的書了</p><p>如果第N回合迎合買書，第N+1回還會繼續見到小奧沒興趣的書</p><hr class=\"ql-divider\"><p><br></p><p>版主補充：</p><p>建議兩個攻擊手輪流開必殺，幾乎是隔2~3回就會需要破盾，傷害不夠會變成「不買書」。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">機制──</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "看到「<span style=\"color: rgb(79, 200, 176);\">父親&nbsp;</span>說要看的童書」<br>或「<span style=\"color: rgb(79, 200, 176);\">聖堂&nbsp;</span>的人想要的食譜」",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">不要攻擊（不買書）</span><br>可補血或防禦"
+      },
+      {
+        "col1": "看到「<span style=\"color: rgb(201, 164, 92);\">卡萊因&nbsp;</span>的書」<br>奧利文身上有護盾",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">打破奧利文的護盾並造成傷害（買書）</span><br><br>"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">5CD機制──</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "T6、11、16",
+        "col2": "坦角嘲諷，其他人防禦"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 60
+  },
+  {
+    "id": "stage_8_1",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 1",
+    "title": "忘卻遺跡 第 24 季 7 - 1",
+    "enemies": [
+      {
+        "name": "雜技師",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_8_1_0_雜技師.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.6507675438596493,
+        "imageOffsetY": 0.47466398276698407
+      },
+      {
+        "name": "魔術師",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_8_1_1_魔術師.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.6304550129070616,
+        "imageOffsetY": 0.5477505179494548
+      },
+      {
+        "name": "操偶師",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_1_2_操偶師.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.480469239063752,
+        "imageOffsetY": 0.5705345928809317
+      },
+      {
+        "name": "馴獸師",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage_8_1_3_馴獸師.webp",
+        "imageZoom": 1.14,
+        "imageOffsetX": 0.5326709522680246,
+        "imageOffsetY": 0.5018573942638579
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3j74074l0u\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十三季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p>這關必須帶<span style=\"color: rgb(79, 200, 176);\">補師</span>，要帶<span style=\"color: rgb(79, 200, 176);\">破防角</span>（例如SR啖）且<span style=\"color: rgb(226, 96, 79);\">不能放在第3位</span></p><p>敵人1%鎖血（不會退場），但鎖血後會追加觸發傷害，打人更痛</p><p><span style=\"color: rgb(79, 200, 176);\">建議平均削血</span>，在同一回合或差不多的回合打到1%</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、10、18",
+        "col2": "（攻擊手A被上負面狀態）補師防禦，攻擊手A開大"
+      },
+      {
+        "col1": "T4、12、20",
+        "col2": "全防"
+      },
+      {
+        "col1": "T6、14、22",
+        "col2": "首先瞄準&nbsp;<span style=\"color: rgb(226, 96, 79);\">紅色操偶師</span>，第3位防禦，其他人普攻，最後由破防角破防攻擊"
+      },
+      {
+        "col1": "T8、16、24",
+        "col2": "3人必殺（必殺可以消掉33%護盾）"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 7.1
+  },
+  {
+    "id": "stage_8_2_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 2",
+    "title": "忘卻遺跡 第 24 季 7 - 2",
+    "enemies": [
+      {
+        "name": "驚嚇的猛獸",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_2_3_0_驚嚇的猛獸.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5514327155219184,
+        "imageOffsetY": 0.6054426107683408
+      },
+      {
+        "name": "兇暴的猛獸",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage_8_2_3_1_兇暴的猛獸.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.48793450925632614,
+        "imageOffsetY": 0.5385761260986328
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3j74074l0u\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十三季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過</p><p>這關必須<span style=\"color: rgb(79, 200, 176);\">帶守護，守護要放在 1 / 2 / 3 位</span></p><p><span style=\"color: rgb(79, 200, 176);\">補師放 1 / 2 / 3 位</span>，否則難以應付 T2、T3 的群攻</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、8、14",
+        "col2": "1、2、3 攻擊，4、5 防禦 【紅獸嘲諷中】"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "1、2、3 攻擊，坦角嘲諷，4、5 防禦 【綠獸嘲諷中】"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "瞄準&nbsp;<span style=\"color: rgb(226, 96, 79);\">紅獸</span>，建議儘量普攻<br>（紅獸攻擊力+500%，綠獸攻擊力+250%，普攻可以對目標降攻100%）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "瞄準 <span style=\"color: rgb(79, 200, 176);\">綠獸</span>，全體普攻"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "打破 <span style=\"color: rgb(226, 96, 79);\">紅獸</span> 的護盾"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "打破 <span style=\"color: rgb(79, 200, 176);\">綠獸</span> 的護盾"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 7.2
+  },
+  {
+    "id": "stage_8_3_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "7 - 3",
+    "title": "忘卻遺跡 第 24 季 7 - 3",
+    "enemies": [
+      {
+        "name": "布魯恩",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_3_2_0_布魯恩.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.5803629557291666,
+        "imageOffsetY": 0.5121149425798037
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3j74074l0u\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十三季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>開場直接扣到紅血</p><p>我方血量少於50%時，攻擊力減少50%，平常都是先補血再攻擊</p><p>敵方一般回合都會優先攻擊血量最少的角色（傷害較低），再普攻其他角色</p><p><br></p><p>這關要<span style=\"color: rgb(79, 200, 176);\">帶坦</span></p><p>留意 每 8 回合 要全員開大打護盾，但 <span style=\"color: rgb(79, 200, 176);\">只有最後必殺的人才能造成有效傷害</span></p><p>推薦 <span style=\"color: rgb(79, 200, 176);\">雙輔助 </span>或者 <span style=\"color: rgb(79, 200, 176);\">單輔助+普攻角/易傷角+強4CD攻擊手/大炮角 </span>的混合組合</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、13",
+        "col2": "坦角嘲諷"
+      },
+      {
+        "col1": "T8、16",
+        "col2": "確保全體補滿八成血，補不滿血就在綠血下防禦<br>（敵方按血量百分比來群攻）"
+      },
+      {
+        "col1": "T9、17",
+        "col2": "全體開必殺打護盾，先讓輔助+補師開大<br>（每人開大可以令全體造成傷害增加100%），<span style=\"color: rgb(201, 164, 92);\">主要攻擊 最後開大</span>"
+      },
+      {
+        "col1": "",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">註：如果無法打掉護盾，全體降攻50%</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 7.3
+  },
+  {
+    "id": "stage__01_4",
+    "chapter": "靈魂狂宴 高難",
+    "order": "狂熱-01",
+    "title": "靈魂狂宴 高難 狂熱-01",
+    "enemies": [
+      {
+        "name": "艾德蒙特",
+        "note": "不會受到傷害",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_4_0_艾德蒙特.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5142874541106047,
+        "imageOffsetY": 0.515009774102105
+      },
+      {
+        "name": "歛",
+        "note": "不會受到傷害",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_4_1_歛.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.47196903935185186,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "布儡",
+        "note": "不會受到傷害",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__01_4_2_布儡.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5292265078975446,
+        "imageOffsetY": 0.5463373520795037
+      }
+    ],
+    "guide": "<p><span style=\"color: rgb(226, 96, 79);\">★必須攜帶 </span><span style=\"color: rgb(79, 200, 176);\">五種不同定位</span><span style=\"color: rgb(226, 96, 79);\"> 的角色。（不然會直接被全滅）</span></p><p>機制關卡，不需要攻擊。</p><hr class=\"ql-divider\"><p>副團：<span style=\"color: rgb(79, 200, 176);\">【低吟】1、2、3 普攻，4、5 防禦</span></p><p>　　　<span style=\"color: rgb(201, 164, 92);\">【高歌】1、2 防禦，3、4、5 普攻</span></p><p><br></p><p>歛　：【獨奏】全防</p><p><br></p><p>布儡：【悲鳴】1、5 必殺，2、4 普攻，3 攻擊。（獲得護盾）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T2、8、14",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">【低吟】1、2、3 普攻，4、5 防禦</span><br><span style=\"color: rgb(201, 164, 92);\">【高歌】1、2 防禦，3、4、5 普攻</span>"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "全防<br>"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "1、5 必殺，2、4 普攻，3 攻擊"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_4",
+    "chapter": "靈魂狂宴 高難",
+    "order": "狂熱-02",
+    "title": "靈魂狂宴 高難 狂熱-02",
+    "enemies": [
+      {
+        "name": "狂燄吟詠者",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__02_4_0_狂燄吟詠者.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5571462843153212,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "蝕木吟詠者",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_4_1_蝕木吟詠者.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.5439467253508392,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "溟滅呤詠者",
+        "note": "會治療全體",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_4_2_溟滅呤詠者.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      },
+      {
+        "name": "噬光吟詠者",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__02_4_3_噬光吟詠者.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.5646988550821941,
+        "imageOffsetY": 0.4747869252594932
+      },
+      {
+        "name": "深淵貴公子",
+        "note": "最後才能打",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__02_4_4_深淵貴公子.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p><span style=\"color: rgb(79, 200, 176);\">不建議群攻/多站位攻擊</span>，要 先打完其他吟詠者，才可以打深淵貴公子。</p><p><span style=\"color: rgb(79, 200, 176);\">不推薦光屬性放 3 號位</span>，推薦持續治療放 4 號位。</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">—— 深淵貴公子 行動</span></p><p>【舉手】全普攻</p><p>【施捨】被印記的防禦</p><p>【大聲】全必殺</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">—— 深淵貴公子 血量 30% 鎖血後</span></p><p>【華麗！腐爛！】<span style=\"color: rgb(226, 96, 79);\">要在 5 回合內結束</span></p><p><br></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">—— 要先打完其他 吟詠者，才能攻擊 深淵貴公子。</span><br>"
+      },
+      {
+        "col1": "T2、8、14",
+        "col2": "全普攻"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "被印記的防禦"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "全必殺"
+      },
+      {
+        "col1": "<br>",
+        "col2": "<span style=\"color: rgb(201, 164, 92);\">—— 深淵貴公子 血量 30% 鎖血後（固定順序）</span>"
+      },
+      {
+        "col1": "T1 華麗 腐爛",
+        "col2": "全防"
+      },
+      {
+        "col1": "T2 左邊 腐爛",
+        "col2": "1、2、3 防禦，其他可攻擊"
+      },
+      {
+        "col1": "T3 右邊 腐爛",
+        "col2": "3、4、5 防禦，其他可攻擊"
+      },
+      {
+        "col1": "T4 怒濤 腐爛",
+        "col2": "1、3、5 防禦，其他可攻擊"
+      },
+      {
+        "col1": "T5 最後一回",
+        "col2": "全必殺/攻擊（ 這回合一定要打完 ）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_4",
+    "chapter": "靈魂狂宴 高難",
+    "order": "狂熱-03",
+    "title": "靈魂狂宴 高難 狂熱-03",
+    "enemies": [
+      {
+        "name": "魔力裝置",
+        "note": "主要敵人",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__03_4_0_魔力裝置.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5110260074596324
+      },
+      {
+        "name": "歛",
+        "note": "不會受到傷害",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_4_1_歛.webp",
+        "imageZoom": 1.18,
+        "imageOffsetX": 0.47196903935185186,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p>《實驗成功》要４層（ 魔力量達標 3次 ＝ 1層 ）</p><ul><li><span style=\"color: rgb(201, 164, 92);\">必須有１名 CD3的成員</span>，推薦 <span style=\"color: rgb(79, 200, 176);\">持續治療、普攻、水屬性 </span>成員。</li><li>施放必殺時，當回合使全隊攻擊力減少 </li></ul><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">—— 魔力裝置</span></p><ul><li>每回合自行補滿血</li><li>需要 <span style=\"color: rgb(79, 200, 176);\">將其血量降至 90%以下</span>，才會算一次〈魔力達標〉。</li></ul><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">—— 歛 行動</span></p><ul><li>《嘗試改良》：4 名普攻，1 名必殺</li><li>《調整覆蓋範圍》後對 [魔力裝置]  每回合造成傷害：</li></ul><p>　　　　大於 15% 傷害 →&nbsp;可加速獲得 1層《實驗成功》</p><p>　　　　少於 15% 傷害 →&nbsp;會被全體反傷</p><p><br></p><p>補充：還是可以帶強力必殺隊員，但必須其他四人普攻、一人必殺，以免傷害不夠。</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T4、8、12、16",
+        "col2": "4 名普攻，1 名必殺"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage__01_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-01",
+    "title": "失序驚魂夜 高難 機關-01",
+    "enemies": [
+      {
+        "name": "窮追不捨人偶",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_5_0_窮追不捨人偶.webp",
+        "imageZoom": 1.12,
+        "imageOffsetX": 0.4643516687359417,
+        "imageOffsetY": 0.5006145901150174
+      },
+      {
+        "name": "緊追在後人偶",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_5_1_緊追在後人偶.webp",
+        "imageZoom": 1.21,
+        "imageOffsetX": 0.6205518049894324,
+        "imageOffsetY": 0.5841876585787125
+      },
+      {
+        "name": "啖天",
+        "note": "不會受到持續傷害",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_5_2_啖天.webp",
+        "imageZoom": 1.14,
+        "imageOffsetX": 0.5945568084716797,
+        "imageOffsetY": 0.5499985655308417
+      },
+      {
+        "name": "艾德蒙特",
+        "note": "不會受到持續傷害",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_5_3_艾德蒙特.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.6452446932816387,
+        "imageOffsetY": 0.5974104139539931
+      }
+    ],
+    "guide": "<p>[官方Tips]</p><ul><li>超過17回即失敗</li><li>無法嘲諷</li><li>4、5號位，須帶CD３成員</li><li>推薦 持續傷害、普攻 隊伍</li><li>治癒放３號位</li></ul><p><br></p><p>★ 攻擊力夠，可以無視機制，直接打兩個人偶即可。（還沒打完前</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [],
+    "rowBreak": true,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-02",
+    "title": "失序驚魂夜 高難 機關-02",
+    "enemies": [
+      {
+        "name": "實驗人偶",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_5_0_實驗人偶.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.6246100051847895,
+        "imageOffsetY": 0.5153809262995135
+      },
+      {
+        "name": "緊追在後人偶",
+        "note": "不會受到傷害",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_5_1_緊追在後人偶.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5498152609813581,
+        "imageOffsetY": 0.4339953902500128
+      },
+      {
+        "name": "實驗人偶",
+        "note": "無視屬性相剋",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_5_2_實驗人偶.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.534510294596354,
+        "imageOffsetY": 0.45275228510393145
+      }
+    ],
+    "guide": "<p>[官方Tips]</p><ul><li>３號位帶 全體攻擊 或 指定兩人偶佔位攻擊</li><li>推薦 增加我方傷害 角色 降低負面狀態影響</li><li>推薦 攻擊型輔助</li></ul>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T3、10、17",
+        "col2": "攻擊兩人偶各兩次"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "３號位必殺（1、2、4、5 被麻痺）<br>"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "1、4 必殺 <span style=\"color: rgb(79, 200, 176);\">木人偶</span>，2、5 普攻 <span style=\"color: rgb(201, 164, 92);\">水人偶</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_5",
+    "chapter": "失序驚魂夜 高難",
+    "order": "機關-03",
+    "title": "失序驚魂夜 高難 機關-03",
+    "enemies": [
+      {
+        "name": "賈斯帕",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__03_5_0_賈斯帕.webp",
+        "imageZoom": 1.15,
+        "imageOffsetX": 0.5918039217200085,
+        "imageOffsetY": 0.5004916720920138
+      }
+    ],
+    "guide": "<p>賈斯帕《啟動》前不會受到任何 攻擊 傷害（ 持續傷害可 ）</p><hr class=\"ql-divider\"><p>推薦 持續傷害 / 普攻 / 觸發 隊伍</p><p>治療放３或４號位</p><p><br></p><p>★ 毒隊有練很輕鬆 👍</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": true,
+    "roundTable": [
+      {
+        "col1": "T1、7、13",
+        "col2": "全必殺（五枚硬幣）"
+      },
+      {
+        "col1": "T2、8、14<br>",
+        "col2": "２ &gt; １ &gt; ５防禦，３、４普攻<br>"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "可攻擊"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "全普攻 順序１ &gt; ４ &gt; ５ &gt; ３ &gt; ２（ 3CD隊可全必殺 ）<br>（ 1 &gt; 5 &gt; 4 &gt; 3 &gt; 2 也可）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "可攻擊"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "全防（該回合能打完的話可攻擊）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage__01_6",
+    "chapter": "隕石風暴 高難",
+    "order": "決心-01",
+    "title": "隕石風暴 高難 決心-01",
+    "enemies": [
+      {
+        "name": "奧利文",
+        "note": "無視屬性相剋",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__01_6_0_奧利文.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.48488418774178066,
+        "imageOffsetY": 0.48302833706724874
+      },
+      {
+        "name": "八雲",
+        "note": "無視屬性相剋",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_6_1_八雲.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5180599736232383,
+        "imageOffsetY": 0.4211172381798903
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hzk197i0t\" rel=\"noopener noreferrer\" target=\"_blank\">隕石風暴高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>這關要根據奧八的對話隨機行動</p><p>推薦帶 <span style=\"color: rgb(79, 200, 176);\">短CD角</span>，以免必殺時跟不上</p><p><br></p><p>單數回合：奧八會給予指示</p><p>雙數回合：我方按照奧八指示行動</p><p><br></p><p>看見「3次小幅推進」「碎石飛過來」</p><p>＞至少 <span style=\"color: rgb(201, 164, 92);\">普攻 </span>3次</p><p><br></p><p>看見「進入防護模式」「整齊劃一」</p><p>＞全員 <span style=\"color: rgb(79, 200, 176);\">防禦</span></p><p><br></p><p>看見「做好全力準備」「充滿能量3次」</p><p>＞至少 <span style=\"color: rgb(226, 96, 79);\">必殺 </span>3次</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_6",
+    "chapter": "隕石風暴 高難",
+    "order": "決心-02",
+    "title": "隕石風暴 高難 決心-02",
+    "enemies": [
+      {
+        "name": "星界怪物",
+        "note": "",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage__02_6_0_星界怪物.webp",
+        "imageZoom": 1.19,
+        "imageOffsetX": 0.5726837048427664,
+        "imageOffsetY": 0.6538042436566271
+      },
+      {
+        "name": "星界怪物光",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__02_6_1_星界怪物光.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.4838959937002144,
+        "imageOffsetY": 0.5325948673369723
+      },
+      {
+        "name": "星界怪物木",
+        "note": "",
+        "elementId": "wood",
+        "image": "assets/img/enemies/stage__02_6_2_星界怪物木.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.5438340504964193,
+        "imageOffsetY": 0.5264405447339255
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hzk197i0t\" rel=\"noopener noreferrer\" target=\"_blank\">隕石風暴高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>這關要打 3 Waves 的小怪，每 Wave 有 3隻小怪</p><p>要帶隻<span style=\"color: rgb(79, 200, 176);\">坦角</span>，開場自動觸發「全體受到傷害減少20%」</p><p>帶 <span style=\"color: rgb(79, 200, 176);\">輔 補 攻 攻 坦</span>，<span style=\"color: rgb(201, 164, 92);\">能攻擊的輔助更佳</span></p><p>建議 <span style=\"color: rgb(201, 164, 92);\">坦角 和 補師 放2、4位</span></p><p>強度足夠也可以不帶坦快速輾過去</p><p><br></p><p>每Wave都建議：</p><p>．<span style=\"color: rgb(226, 96, 79);\">先打 火怪</span>（每2回合全體加攻），<span style=\"color: rgb(79, 200, 176);\">再打 木怪</span>（每2回合全體加攻），最後打中間那隻（沒什麼特殊）</p><p>．輸出 <span style=\"color: rgb(201, 164, 92);\">弱的先攻</span>，輸出 強的後攻</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "Wave 1",
+        "col2": "沒特殊機制"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">Wave 2</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "　↳ T1",
+        "col2": "全防"
+      },
+      {
+        "col1": "　↳ T4",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">（ 敵方「ＯＯ探測 」，讓 1、3、5 被增加 CD ）</span>"
+      },
+      {
+        "col1": "　↳ T5",
+        "col2": "1、3、5 防禦（1、3、5位被敵方痛擊）"
+      },
+      {
+        "col1": "<span style=\"color: rgb(201, 164, 92);\">Wave 3</span>",
+        "col2": "<br>"
+      },
+      {
+        "col1": "　↳ T1",
+        "col2": "全防<br>（敵方全體狀態：受到傷害減少32%（Lv 8），被攻擊時會減少1層）<br>（我方第5位防禦，減傷效果減少50% 2回合）"
+      },
+      {
+        "col1": "　↳ T2",
+        "col2": "坦角嘲諷"
+      },
+      {
+        "col1": "　↳ T4",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">（ 敵方「ＯＯ探測 」，讓 1、3、5 被增加 CD ）</span>"
+      },
+      {
+        "col1": "　↳ T5",
+        "col2": "1、3、5 防禦（1、3、5位被敵方痛擊）"
+      },
+      {
+        "col1": "　↳ T6",
+        "col2": "坦角嘲諷"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_6",
+    "chapter": "隕石風暴 高難",
+    "order": "決心-03",
+    "title": "隕石風暴 高難 決心-03",
+    "enemies": [
+      {
+        "name": "遠古守衛者",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__03_6_0_遠古守衛者.webp",
+        "imageZoom": 1.16,
+        "imageOffsetX": 0.4105294545491536,
+        "imageOffsetY": 0.5496885216093633
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3hzk197i0t\" rel=\"noopener noreferrer\" target=\"_blank\">隕石風暴高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【 遠古守衛者 】</span></p><p>受到 攻擊，會以20%攻擊力 反擊 我方全體</p><p>受到 必殺，「攻擊力增加 1%（最多 50 層）」加 5 層</p><p>受到 普攻，「攻擊力增加 1%（最多 50 層）」減 2 層</p><p><br></p><p>我方 防禦，會令自身降攻 2%（最多 50 層）</p><p><br></p><p>建議把 <span style=\"color: rgb(79, 200, 176);\">補師 和 坦角 放第3、5位</span>，坦角帶 <span style=\"color: rgb(79, 200, 176);\">必殺嘲諷坦</span>，免麻痺 的嘲諷坦更佳</p><p>由於敵人有反擊機制，建議帶瞬補</p><p>推薦帶 <span style=\"color: rgb(79, 200, 176);\">3CD角 </span>去應對7CD機制</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、9、16",
+        "col2": "1、2、4 攻擊或防禦，補師攻擊，最後坦角防禦"
+      },
+      {
+        "col1": "",
+        "col2": "（防禦能獲得嘲諷；攻擊會對自身造成HP75%傷害 + 清除其他人的嘲諷效果，所以坦角最後防禦）<br>（坦角接受連擊後會被麻痺4回合）"
+      },
+      {
+        "col1": "T5、12、19",
+        "col2": "1、2、4 必殺（ 第1位 被連擊+下毒）"
+      },
+      {
+        "col1": "T7、14、21",
+        "col2": "3、5 必殺（ 遠古守護者先打坦角，再群攻）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  },
+  {
+    "id": "stage_8_1_2",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 1",
+    "title": "忘卻遺跡 第 24 季 8 - 1",
+    "enemies": [
+      {
+        "name": "學生",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage_8_1_2_0_學生.webp",
+        "imageZoom": 1.2,
+        "imageOffsetX": 0.6025404724602729,
+        "imageOffsetY": 0.49539195627406024
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>這關要帶齊 <span style=\"color: rgb(79, 200, 176);\">五屬性（火水木光闇）</span>，否則開場會被全滅</p><p>把對面打到1%就算贏了薔薇囉</p><p><br></p><p>這關主要是其中兩個回合要造成5%傷害</p><p>回合結束時，會看到 <span style=\"color: rgb(79, 200, 176);\">某２個屬性</span> 角色身上多了「被麻痺機率減少300%」和「好像有ｘｘ的香氣」</p><p>👉 叫你猜原料的回合，<span style=\"color: rgb(226, 96, 79);\">讓 這２人 攻擊</span>，這就叫『猜對原料』了</p><p><br></p><p>本關推薦 <span style=\"color: rgb(79, 200, 176);\">普攻角／觸發角</span>，不太推薦必殺隊，毒隊的毒傷不會計算在5%裡所以也不推薦</p><p><span style=\"color: rgb(201, 164, 92);\">補師建議帶緩補</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T1",
+        "col2": "全必殺（靠必殺獲得護盾，對抗開場群攻）"
+      },
+      {
+        "col1": "T3、9、15",
+        "col2": "本回合要打5%以上血量<br>（ 原料線索+1，打不過 5% 會永久受到持續傷害+10%）"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "本回合要打5%以上血量<br>（ 原料線索+1，打不過 5% 會永久受到持續傷害+10%）"
+      },
+      {
+        "col1": "T5、11、17",
+        "col2": "<span style=\"color: rgb(79, 200, 176);\">正確原料屬性的人攻擊，其他人防禦<br>（原料攻擊可以令敵人造成傷害減少30%）</span>"
+      },
+      {
+        "col1": "T7、13、19",
+        "col2": "打破學生的護盾"
+      }
+    ],
+    "rowBreak": true,
+    "sortOrder": 8.1
+  },
+  {
+    "id": "stage_8_2_4",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 2",
+    "title": "忘卻遺跡 第 24 季 8 - 2",
+    "enemies": [
+      {
+        "name": "貴族家長",
+        "note": "會反擊",
+        "elementId": "fire",
+        "image": "assets/img/enemies/stage_8_2_4_0_貴族家長.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5629157966063417,
+        "imageOffsetY": 0.5174073611988741
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR可以過，是今季最簡單直觀的關卡</p><p><br></p><p>敵方家長狀態：</p><p>．受到超過10%HP的傷害時會減少其50%傷害（不適合強必殺、大炮角）</p><p>．以25%攻擊力群攻反擊</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">首推毒隊</span>（無視傷害限制的機制），次推觸發隊或普攻隊</p><p>用必殺隊也可以過但容易被降低輸出</p><p>如果護盾回合容易被敵人打爆，可以帶觸發/必殺增益角加大護盾量</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、9、15",
+        "col2": "輔助/攻擊手攻擊直至全員紅血，不需要補血。<br><span style=\"color: rgb(79, 200, 176);\">通常兩人攻擊，其他人防禦就可以了</span><br>＝＝＝＝<br>我方攻擊會清除全體緩補狀態+全體吃傷害<br><span style=\"color: rgb(79, 200, 176);\">回合結束時我方全體必須血量35%以下</span>"
+      },
+      {
+        "col1": "T4、10、16",
+        "col2": "（本回合我方全體獲得99%減傷，可以盡情攻擊）"
+      },
+      {
+        "col1": "T6、12、18",
+        "col2": "全員防禦（防禦可觸發獲得護盾）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 8.2
+  },
+  {
+    "id": "stage_8_3_3",
+    "chapter": "忘卻遺跡 第 24 季",
+    "order": "8 - 3",
+    "title": "忘卻遺跡 第 24 季 8 - 3",
+    "enemies": [
+      {
+        "name": "青年執事",
+        "note": "反擊傷害",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage_8_3_3_0_青年執事.webp",
+        "imageZoom": 1.17,
+        "imageOffsetX": 0.5885586856740583,
+        "imageOffsetY": 0.4856164512551168
+      }
+    ],
+    "guide": "<p>本篇攻略內容，全文轉載自噗浪『小爛．日常』&nbsp;的攻略噗</p><p><a href=\"https://www.plurk.com/p/3jh3z8kpyq\" rel=\"noopener noreferrer\" target=\"_blank\">忘卻遺跡 第二十四季 記錄</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p><span style=\"color: rgb(201, 164, 92);\">【概要】</span></p><p>全SR不能過</p><p><br></p><p>不用帶坦，<span style=\"color: rgb(79, 200, 176);\">第3位放隻血厚的輔助</span>吧，如果會被打死可以考慮兔伊那種輔助坦</p><p>由於有反擊+減療機制，加上打護盾的特殊機制，<span style=\"color: rgb(79, 200, 176);\">可以考慮雙輔助</span> 增加輔助量和補量</p><p><br></p><p>推薦以 <span style=\"color: rgb(201, 164, 92);\">強輔助</span><span style=\"color: rgb(79, 200, 176);\">+1隻大炮+易傷/普攻/下毒/觸發 </span>的混合隊伍來打護盾</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T5、11、17",
+        "col2": "1、2、4、5 防禦（第3位被打）"
+      },
+      {
+        "col1": "T6、12、19",
+        "col2": "（第3位破防一擊）"
+      },
+      {
+        "col1": "T8、14、20",
+        "col2": "打掉護盾，輸出強度一定要夠<br>・必殺會令執事受到傷害減少20%<br>・<span style=\"color: rgb(79, 200, 176);\">推薦易傷/普攻角 or 多輔助搭大炮</span><br>・<span style=\"color: rgb(226, 96, 79);\">先普攻後必殺&nbsp;</span>"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 8.3
+  },
+  {
+    "id": "stage__01_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-01",
+    "title": "永恆凝願 高難 酷寒-01",
+    "enemies": [
+      {
+        "name": "八雲",
+        "note": "",
+        "elementId": "light",
+        "image": "assets/img/enemies/stage__01_7_0_八雲.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5641171371591703,
+        "imageOffsetY": 0.5224798153608273
+      },
+      {
+        "name": "玖夜",
+        "note": "",
+        "elementId": "dark",
+        "image": "assets/img/enemies/stage__01_7_1_玖夜.webp",
+        "imageZoom": 1.11,
+        "imageOffsetX": 0.5242551416742119,
+        "imageOffsetY": 0.5003352309718276
+      },
+      {
+        "name": "可爾",
+        "note": "",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__01_7_2_可爾.webp",
+        "imageZoom": 1.1,
+        "imageOffsetX": 0.5411833692717072,
+        "imageOffsetY": 0.41380691528320324
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>敵方八雲狀態：</p><p>．每過一回合，使敵方全體受到治療量減少2.5%（最多50層）</p><p><br></p><p><span style=\"color: rgb(226, 96, 79);\">【八雲】</span></p><p>《 料理出爐 》➔ 普攻、防、普攻、防、普攻（避免被延長CD）</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">【玖夜】</span></p><p>《 百般無聊 》➔ 施放必殺３次</p><p>《 休憩一下 》➔ 全體防禦</p><p><br></p><p><span style=\"color: rgb(79, 200, 176);\">【可爾】</span></p><p>《 整理時 》➔ 進行３次 <span style=\"color: rgb(79, 200, 176);\">有傷害的普攻</span></p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">官方Tips：治療放１、３、５，或帶持續治療。</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、8",
+        "col2": "1、3、5 攻擊，2、4 防禦"
+      },
+      {
+        "col1": "T4、10",
+        "col2": "找３人放必殺技<br>（開必殺獲得減傷25%，老玩家等級高就不用怕；放必殺後敵人有必殺減傷1回合，推薦分別對玖八可放必殺）<br>"
+      },
+      {
+        "col1": "T5、11",
+        "col2": "全防（老玩家也要防，否則被聖誕玖夜全滅）"
+      },
+      {
+        "col1": "T6、12",
+        "col2": "找３個攻擊手，對可爾造成&nbsp;<span style=\"color: rgb(79, 200, 176);\">普攻傷害</span>３次"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 1
+  },
+  {
+    "id": "stage__02_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-02",
+    "title": "永恆凝願 高難 酷寒-02",
+    "enemies": [
+      {
+        "name": "冰雕男孩",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__02_7_0_冰雕男孩.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.5,
+        "imageOffsetY": 0.5
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>要帶 <span style=\"color: rgb(79, 200, 176);\">坦</span>，補師建議放第1位</p><p>再另外帶隻 3CD 角色放在 第5位（T4要開大）</p><p><br></p><p>敵人狀態：</p><p>．屬性相剋無效</p><p>．每過一回合，使敵方全體受到回復量減少3%（最多50層）</p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T2、9",
+        "col2": "補師開大，令敵方降攻 100%（敵方群攻）"
+      },
+      {
+        "col1": "T4、11",
+        "col2": "１普攻，２、３、４防禦，５必殺（沒按指示行動會永久降療30%）"
+      },
+      {
+        "col1": "T5、12",
+        "col2": "坦嘲諷"
+      },
+      {
+        "col1": "T7、14",
+        "col2": "全防"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 2
+  },
+  {
+    "id": "stage__03_7",
+    "chapter": "永恆凝願 高難",
+    "order": "酷寒-03",
+    "title": "永恆凝願 高難 酷寒-03",
+    "enemies": [
+      {
+        "name": "白露",
+        "note": "無視屬性相剋",
+        "elementId": "water",
+        "image": "assets/img/enemies/stage__03_7_0_白露.webp",
+        "imageZoom": 1.13,
+        "imageOffsetX": 0.6252401442754838,
+        "imageOffsetY": 0.39721888587588344
+      }
+    ],
+    "guide": "<p>本篇攻略內容全文轉載、整理自噗浪『小爛．日常』&nbsp;的攻略噗！</p><p><a href=\"https://www.plurk.com/p/3jjtzsz9ax\" rel=\"noopener noreferrer\" target=\"_blank\">永恆凝願高難01-03</a></p><p>🌹感謝小爛授權轉載</p><hr class=\"ql-divider\"><p>【 白露 】</p><p>．屬性相剋無效</p><p>．受到傷害減少 40%</p><p>．攻擊有 100% 吸血效果</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">累積《故事的一頁》</span><span style=\"color: rgb(226, 96, 79);\">達到２０層</span><span style=\"color: rgb(201, 164, 92);\"> + 白露１% 才能贏</span></p><p><span style=\"color: rgb(201, 164, 92);\">★必殺一次，白露獲得１層</span></p><p><br></p><p>我方全體狀態：</p><p>．普攻時，獲得1層《寒意》「攻擊力減少3%」，最多15層</p><p>．必殺時，獲得3層《寒意》「攻擊力減少3%」，最多15層</p><p><br></p><p>【特殊機制】</p><p><span style=\"color: rgb(79, 200, 176);\">伊得、八雲、玖夜 和 可爾 四人免疫CD倒數 和 免疫睡眠</span></p><p>為了儘快疊滿20層通關，建議帶3-4CD攻擊手，魔伊更佳</p><p><br></p><p>由於T5必須吃麻痺，<span style=\"color: rgb(79, 200, 176);\">推薦帶 免疫麻痺</span>（例如SR八雲）</p><p>如果沒有練麻痺角，建議帶伊得或妖族三人組的緩補來撐過麻痺回合，有海軍八也可以靠必殺帶來緩補</p><p><br></p><p><span style=\"color: rgb(201, 164, 92);\">站主補充：我方ＨＰ需超過 6000 以上，T1開場會全體攻擊，木屬性HP不夠也會噴掉。</span></p>",
+    "recommendedTags": [],
+    "hidden": false,
+    "archived": false,
+    "roundTable": [
+      {
+        "col1": "T3、7、11",
+        "col2": "（我方CD歸零）<br>伊得和妖族三人組可以攻擊，其他人必須防禦（防禦可避免睡眠）"
+      },
+      {
+        "col1": "T4、8、12",
+        "col2": "能必殺的，可以趁現在必殺"
+      },
+      {
+        "col1": "T5、9、13",
+        "col2": "（我方全體CD重置+被麻痺）"
+      }
+    ],
+    "rowBreak": false,
+    "sortOrder": 3
+  }
+]
