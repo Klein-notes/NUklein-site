@@ -12,7 +12,7 @@ const LET = { ssr: [['S', '#7CF5D8'], ['S', '#FFF04D'], ['R', '#FFC4FF']], sr: [
 const EL = { wood: '木', fire: '火', water: '水', light: '光', dark: '闇' }, CL = { atk: '攻擊', buf: '輔助', heal: '治癒', tank: '守護', debuf: '妨礙' };
 const face = i => { const c = DB[i], g = GLOW[c[5]], e = EL[c[3]], k = CL[c[4]]; return { n: c[1], c: c[2], alt: c[2] + '，' + c[1] + '，' + c[5].toUpperCase() + '，' + e + '屬性，' + k, pos: D.cardPos(i), im: D.cardSrc(i), iz: D.cardSet(i), edge: 'background:linear-gradient(135deg, ' + EDGE[c[5]] + ')', r: LET[c[5]].map(x => ({ t: x[0], s: 'color:' + x[1] + (g ? ';text-shadow:0 0 6px ' + g + ',0 1px 4px rgba(0,0,0,.9)' : '') })), e: U(e), k: U(k) }; };
 const BUST = D.BUST;
-const bust = (n, f) => { const b = BUST[n], h = 100 / (b[1] + .02), w = h * 1.1 * f[2] / f[3]; return ';--ph:' + h.toFixed(1) + '%;--pt:' + (h * .02).toFixed(1) + '%;--pl:' + (50 - b[0] * w).toFixed(1) + '%'; };
+const bust = (n, f) => { const b = BUST[n], h = 100 / (BUST['啖天'][1] + .02) * f[3] / FIG['啖天'][3], w = h * 1.1 * f[2] / f[3]; return ';--ph:' + h.toFixed(1) + '%;--pt:' + (2 / (BUST['啖天'][1] + .02)).toFixed(1) + '%;--pl:' + (50 - b[0] * w).toFixed(1) + '%'; };
 const FIG = D.FIG;
 const C = D.C;
 const COL = D.COL;
@@ -26,7 +26,7 @@ const DK = D.DK;
 const tone = (n, dark) => dark ? [DK[n], 'color-mix(in srgb,' + DK[n] + ' 72%,#f3eee2)', '#f3eee2'] : [COL[n][0], COL[n][1], '#16161a'];
 const nm = n => n === '蒼葉' ? '聯動' : n;
 class Component extends DCLogic {
-constructor(p) { super(p); this.state = { dark: true, tab: 'stats', y: SITE.year(), focus: '', who: '', t: '全部', view: '八雲' }; }
+constructor(p) { super(p); this.state = { dark: true, tab: 'stats', y: SITE.year(), focus: '', who: '', t: '全部', view: '伊得' }; }
 top() { setTimeout(() => { if (this.pg) this.pg.querySelectorAll('.sc,.rb,.ls,.pn').forEach(n => { n.scrollTop = 0; }); }, 30); }
 fit() { const n = this.sc; if (n) { const v = n.clientWidth < 1020, w = true; if (v !== !!this.state.nar || w !== !!this.state.ph) this.setState({ nar: v, ph: w }); } }
 componentWillUnmount() { if (this.rz) window.removeEventListener('resize', this.rz); }
@@ -46,9 +46,9 @@ const nums = tab === 'stats' ? [[Object.values(ST).reduce((a, c) => a + c.new.le
 const base = yl.filter(b => (b[0] === '特殊契約') === (tab === 'special')), ty = ['全部', '新活動', '復刻活動', '復刻卡池', '音像活動'].filter(v => v === '全部' || base.some(b => b[0] === v)), tt = ty.includes(t) ? t : '全部';
 const typed = base.filter(b => tab === 'special' || tt === '全部' || b[0] === tt), pres = new Set(typed.flatMap(b => b[6].map(c => c[1])));
 const gs = []; typed.filter(b => !who || b[6].some(c => c[1] === who)).forEach(b => { let g = gs[gs.length - 1]; if (!g || g.m0 !== b[5]) gs.push(g = { m0: b[5], m: String(+b[5]), y: b[4], items: [] }); g.items.push({ k: b[0] === '新活動' ? 'lr nw' : 'lr', d: b[2], t: b[0], n: b[1], x: b[3], c: b[6].map(c => ({ r: c[0] === '音像' ? '♪' : c[0], c: c[1], k: c[2], rs: 'flex:0 0 40px;text-align:center;font-size:14px;' + (c[0] === 'SSR' ? 'font-weight:700' : 'color:var(--soft)'), ps: 'flex:0 0 auto;box-sizing:border-box;min-width:88px;padding:2px 12px;border-radius:999px;text-align:center;white-space:nowrap;font-size:14px;font-weight:700;color:#16161a;background:' + COL[c[1]][0] + ';box-shadow:inset 0 0 0 1.5px ' + COL[c[1]][1], es: 'flex:none;width:7px;height:7px;transform:rotate(45deg);background:' + COL[c[1]][1] })) }); });
-const TB = Object.keys(TITLE), cn = view === '聯動' ? '蒼葉' : view === '總覽' ? '' : view, q = ST[cn || '八雲'], fig = FIG[cn || '八雲'];
-const names = C.map(c => c.n), mx = Math.max(...names.map(n => ST[n].new.length));
-const lst = a => ({ n: a.length, none: !a.length, l: a.map(x => { const d = x[1].slice().sort().reverse(); return { k: x[0], al: '卡片資訊：' + x[0], ci: ev => { const w = cn || '八雲', q0 = DB.find(c => (c[2] === w || (w === '蒼葉' && c[2] === '聯動')) && (c[1] === x[0] || c[1].startsWith(x[0] + ' '))) || DB.find(c => c[1] === x[0]); if (q0) this.setState({ ci: q0[0], ciAt: ev.clientY }); }, d: d.join('、'), z: d[0] }; }).sort((m, n) => m.z < n.z ? 1 : -1) });
+const TB = Object.keys(TITLE), cn = view === '聯動' ? '蒼葉' : view === '總覽' ? '' : view, q = ST[cn || '伊得'], fig = FIG[cn || '伊得'];
+const names = ['伊得'].concat(C.map(c => c.n).filter(n => n !== '伊得')), mx = Math.max(...names.map(n => ST[n].new.length));
+const lst = a => ({ n: a.length, none: !a.length, l: a.map(x => { const d = x[1].slice().sort().reverse(); return { k: x[0], al: '卡片資訊：' + x[0], ci: ev => { const w = cn || '伊得', q0 = DB.find(c => (c[2] === w || (w === '蒼葉' && c[2] === '聯動')) && (c[1] === x[0] || c[1].startsWith(x[0] + ' '))) || DB.find(c => c[1] === x[0]); if (q0) this.setState({ ci: q0[0], ciAt: ev.clientY }); }, d: d.join('、'), z: d[0] }; }).sort((m, n) => m.z < n.z ? 1 : -1) });
 return {
 theme: dark ? THEME.dark : THEME.light, L: SITE.L, dk: dark, ph: true, ci: this.state.ci, ciAt: this.state.ciAt, ciO: !!this.state.ci, ciX: () => this.setState({ ci: 0 }), lt: !this.state.dark, toggle: () => SITE.toggle(), tgS: 'transform:translateX(' + (this.state.dark ? 24 : 0) + 'px)' + (matchMedia('(prefers-reduced-motion: reduce)').matches ? '' : ';transition:transform .22s ease'), toggleLabel: dark ? '切換淺色' : '切換深色',
 title: TITLE[tab], isT: tab === 'timeline', isL: tab === 'list' || tab === 'special', isS: tab === 'stats',
@@ -74,9 +74,9 @@ groups: gs, none: !gs.length,
 sub: ['總覽'].concat(names, ['聯動']).map(n => { const on = view === n, c = COL[n === '聯動' ? '蒼葉' : n]; return { l: n, on: String(on), pick: () => { this.setState({ view: n }); this.top(); }, s: 'border:0;background:transparent;padding:0;height:46px;white-space:nowrap;font-size:16px;color:' + (on ? 'var(--ink);font-weight:700' : 'var(--soft)') + ';box-shadow:' + (on ? 'inset 0 -3px 0 ' + (c ? c[1] : 'var(--ink)') : 'none') }; }),
 isHome: view === '總覽', isCol: view === '聯動', isChar: view !== '總覽', colN: ST['蒼葉'].new.length,
 bars: names.concat(['蒼葉']).map(n => ({ n: nm(n), v: ST[n].new.length, a: nm(n) + ' ' + ST[n].new.length + ' 張', pick: () => this.setState({ view: nm(n) }), s: 'display:block;width:100%;max-width:72px;border-radius:0 28px 0 0;background:linear-gradient(180deg,' + BARC[n][0] + ',' + BARC[n][1] + ');height:' + ST[n].new.length / mx * 84 + '%' })),
-c: { pn: 'pn full', bd: fig ? 'bd' : 'bd co', n: cn || '八雲', num: q.new.length, ssr: q.new.filter(x => x[2] === 'SSR').length, sr: q.new.filter(x => x[2] !== 'SSR').length, rer: lst(q.rer), sp: lst(q.sp), av: lst(q.av), hasF: !!FIG[cn || '八雲'], img: fig ? D.src(fig[0]) : '',
-block: 'border-radius:min(60.84px,300px) 0 0 0;background:linear-gradient(180deg,' + BARC[cn || '八雲'][0] + ',' + BARC[cn || '八雲'][1] + ')',
-is: fig ? 'left:' + 52.3 + '%;transform:translateX(-50%);width:auto;max-width:none;height:' + fig[1] + '%;aspect-ratio:' + fig[2] + '/' + fig[3] + bust(cn || '八雲', fig) : '',
+c: { pn: 'pn full', bd: fig ? 'bd' : 'bd co', n: cn || '伊得', num: q.new.length, ssr: q.new.filter(x => x[2] === 'SSR').length, sr: q.new.filter(x => x[2] !== 'SSR').length, rer: lst(q.rer), sp: lst(q.sp), av: lst(q.av), hasF: !!FIG[cn || '伊得'], img: fig ? D.src(fig[0]) : '',
+block: 'border-radius:min(60.84px,300px) 0 0 0;background:linear-gradient(180deg,' + BARC[cn || '伊得'][0] + ',' + BARC[cn || '伊得'][1] + ')',
+is: fig ? 'left:' + 52.3 + '%;transform:translateX(-50%);width:auto;max-width:none;height:' + fig[1] + '%;aspect-ratio:' + fig[2] + '/' + fig[3] + bust(cn || '伊得', fig) : '',
 cards: q.new.slice().reverse().map(x => ({ ...face(x[5]), n: (cn === '蒼葉' ? '蒼葉　' : '') + x[1], ev: x[3], d: x[0].split('.').map(Number).join('/'), ci: ev => this.setState({ ci: DB[x[5]][0], ciAt: ev.clientY }), tip: x[4].length ? '同場：' + x[4].join('、') : '單人' })) }
 };
 }
