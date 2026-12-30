@@ -8,7 +8,7 @@ const may = (s, re, to) => s.replace(re, to);
 export function siteLogic(name, s) {
   const R = (what, re, to) => { s = must(name, what, s, re, to); }, has = (x) => s.includes(x), home = HOME.includes(name), mod = MOD.test(name);
   // 資料
-  for (const k of ['DB', 'INFO', 'CT', 'WN', 'TAGS', 'AV', 'C', 'EVS', 'LI', 'IM', 'SD', 'DD', 'FIG', 'BUST', 'BARC', 'DK', 'FULL', 'PEO']) s = may(s, new RegExp(`^const ${k} = [\\[{].*?[\\]}];$`, 'm'), `const ${k} = D.${k};`);
+  for (const k of ['DB', 'INFO', 'CT', 'WN', 'TAGS', 'AV', 'C', 'EVS', 'LI', 'IM', 'SD', 'DD', 'FIG', 'BUST', 'FACE', 'BARC', 'DK', 'FULL', 'PEO']) s = may(s, new RegExp(`^const ${k} = [\\[{].*?[\\]}];$`, 'm'), `const ${k} = D.${k};`);
   s = may(s, / PEO = \[[^\]]*\];/, ' PEO = D.PEO;');
   s = may(s, /^const GROUPS = \[.*\];$/m, `const GROUPS = D.GROUPS.${/^const GK = 'card-tag-groups-phone'/m.test(s) ? 'phone' : 'desktop'};`);
   s = may(s, /^const loadG = .*$/m, 'const loadG = () => lined(GROUPS);');

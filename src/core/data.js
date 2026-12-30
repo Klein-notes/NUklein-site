@@ -109,7 +109,7 @@ export function build(J, today) {
   const DEF = { light: '#a29f9e', dark: '#666163', mark: '#b2b8bb', pair: ['#d8dcdd', '#b2b8bb'], bar: ['#a9adaf', '#ededed'], deep: '#565c60' };
   const pick = (k) => { const o = {}; names.concat(chars.map((c) => c.name).filter((n) => n !== '聯動' && !style[n])).forEach((n) => { o[n] = (style[n] || DEF)[k]; }); return o; };
   D.LG = pick('light'); D.DG = pick('dark'); D.MK = pick('mark'); D.COL = pick('pair'); D.BARC = pick('bar'); D.DK = pick('deep');
-  D.FIG = {}; D.BUST = {}; names.forEach((n) => { const f = style[n].figure; if (f) { D.FIG[n] = [f.image, f.height, f.w, f.h]; D.BUST[n] = f.bust; } });
+  D.FIG = {}; D.BUST = {}; D.FACE = {}; names.forEach((n) => { const f = style[n].figure; if (f) { D.FIG[n] = [f.image, f.height, f.w, f.h]; D.BUST[n] = f.bust; const k = f.face; D.FACE[n] = k ? [k.centerX, k.centerY, k.left, k.top, k.size, k.opacity] : [50, 10, 50, 60, 100, 0]; } });
 
   // ---- 首頁 ----
   D.newsColors = J.home.newsColors;

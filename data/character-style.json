@@ -20,7 +20,15 @@
    "bust": [
     0.6,
     0.29
-   ]
+   ],
+   "face": {
+    "centerX": 61.1,
+    "centerY": 9.2,
+    "left": 39,
+    "top": 61,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "艾德蒙特": {
@@ -44,7 +52,15 @@
    "bust": [
     0.57,
     0.31
-   ]
+   ],
+   "face": {
+    "centerX": 59.7,
+    "centerY": 10.8,
+    "left": 26.5,
+    "top": 58.5,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "奧利文": {
@@ -68,7 +84,15 @@
    "bust": [
     0.67,
     0.31
-   ]
+   ],
+   "face": {
+    "centerX": 71.4,
+    "centerY": 10.1,
+    "left": 34.5,
+    "top": 61,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "崑西": {
@@ -86,13 +110,21 @@
   "deep": "#7a6333",
   "figure": {
    "image": "assets/img/characters/full/char_07.webp",
-   "height": 96.9,
+   "height": 97.4,
    "w": 752,
    "h": 1856,
    "bust": [
     0.46,
     0.27
-   ]
+   ],
+   "face": {
+    "centerX": 41.0,
+    "centerY": 10.6,
+    "left": 14,
+    "top": 59.5,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "玖夜": {
@@ -116,7 +148,15 @@
    "bust": [
     0.48,
     0.27
-   ]
+   ],
+   "face": {
+    "centerX": 45.9,
+    "centerY": 10.1,
+    "left": 27,
+    "top": 58.5,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "可爾": {
@@ -140,7 +180,15 @@
    "bust": [
     0.45,
     0.31
-   ]
+   ],
+   "face": {
+    "centerX": 41.0,
+    "centerY": 12.5,
+    "left": 30.5,
+    "top": 61,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "布儡": {
@@ -164,7 +212,15 @@
    "bust": [
     0.46,
     0.32
-   ]
+   ],
+   "face": {
+    "centerX": 49.8,
+    "centerY": 13.1,
+    "left": 27,
+    "top": 63.5,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "啖天": {
@@ -188,7 +244,15 @@
    "bust": [
     0.63,
     0.31
-   ]
+   ],
+   "face": {
+    "centerX": 63.8,
+    "centerY": 12.4,
+    "left": 30,
+    "top": 63.5,
+    "size": 103,
+    "opacity": 20
+   }
   }
  },
  "歛": {
@@ -212,7 +276,15 @@
    "bust": [
     0.5,
     0.3
-   ]
+   ],
+   "face": {
+    "centerX": 51.1,
+    "centerY": 12.4,
+    "left": 33.5,
+    "top": 51.5,
+    "size": 102,
+    "opacity": 20
+   }
   }
  },
  "伊得": {
@@ -236,7 +308,15 @@
    "bust": [
     0.66,
     0.33
-   ]
+   ],
+   "face": {
+    "centerX": 66.9,
+    "centerY": 11.4,
+    "left": 33.5,
+    "top": 63.5,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "艾斯特": {
@@ -260,7 +340,15 @@
    "bust": [
     0.42,
     0.3
-   ]
+   ],
+   "face": {
+    "centerX": 38.7,
+    "centerY": 12.5,
+    "left": 31.5,
+    "top": 58,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "墨菲": {
@@ -284,7 +372,15 @@
    "bust": [
     0.43,
     0.27
-   ]
+   ],
+   "face": {
+    "centerX": 44.8,
+    "centerY": 11.6,
+    "left": 75,
+    "top": 59,
+    "size": 100,
+    "opacity": 20
+   }
   }
  },
  "蒼葉": {
