@@ -88,6 +88,8 @@ function syncUrl() {
   else if (small.matches && want === LIST() && history.state && history.state.klein) { history.back(); return; } else history.replaceState(history.state, '', want);
   if (want !== LIST()) trackVisit('stage-detail', id);
 }
+// 所有圖示、圖片都不能拖出來（有特別設定可以拖的除外）
+document.addEventListener('dragstart', (e) => { const n = e.target.nodeType === 1 ? e.target : e.target.parentElement; if (n && !n.closest('[draggable="true"]') && (n.matches('img, svg, svg *') || (n.matches('a') && n.querySelector('img, svg')))) e.preventDefault(); });
 addEventListener('popstate', () => {
   if (page !== 'stages' || !view) return; const m = /\/stage\/([^/]+)\.html$/.exec(location.pathname), id = m && decodeURIComponent(m[1]), l = view.logic;
   if (id && D.stage[id]) { if (l.ls !== id || !l.state.dt) l.goSt(id); } else if (l.state.dt) l.setState({ dt: false, T: l.kept(), nt: null });

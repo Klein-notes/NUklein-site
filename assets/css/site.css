@@ -10,3 +10,5 @@ body{margin:0}
 .nf{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:17px/1.8 "Noto Sans TC",sans-serif;color:#5b6480}
 .nf a{color:#c2a663}
 html.dk .nf{color:#a2abc2}
+/* 圖示和圖片只能點，不能拖、不會被選取反白 */
+#app img,#app svg{-webkit-user-drag:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
