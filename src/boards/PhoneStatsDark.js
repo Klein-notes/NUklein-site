@@ -26,7 +26,7 @@ const DK = D.DK;
 const tone = (n, dark) => dark ? [DK[n], 'color-mix(in srgb,' + DK[n] + ' 72%,#f3eee2)', '#f3eee2'] : [COL[n][0], COL[n][1], '#16161a'];
 const nm = n => n === '蒼葉' ? '聯動' : n;
 class Component extends DCLogic {
-constructor(p) { super(p); this.state = { dark: true, tab: 'stats', y: SITE.year(), focus: '', who: '', t: '全部', view: '伊得' }; }
+constructor(p) { super(p); this.state = { dark: true, tab: 'stats', y: SITE.year(), focus: '', who: '', t: '全部', view: SITE.randomChar() }; }
 top() { setTimeout(() => { if (this.pg) this.pg.querySelectorAll('.sc,.rb,.ls,.pn').forEach(n => { n.scrollTop = 0; }); }, 30); }
 fit() { const n = this.sc; if (n) { const v = n.clientWidth < 1020, w = true; if (v !== !!this.state.nar || w !== !!this.state.ph) this.setState({ nar: v, ph: w }); } }
 componentWillUnmount() { if (this.rz) window.removeEventListener('resize', this.rz); }

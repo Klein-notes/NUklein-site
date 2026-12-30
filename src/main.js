@@ -34,6 +34,11 @@ function makeSite() {
     open: (k) => { location.href = url(PAGES[k].file); },
     year: () => { const y = +query.get('y'); return /^(list|special)$/.test(page) && D.YEARS.includes(y) ? y : D.Y; },
     teams: () => teams,
+    // 隨機挑一個有全身圖的角色，不跟上一次重複
+    randomChar: () => {
+      const k = 'klein-site:last-char'; let last = ''; try { last = localStorage.getItem(k) || ''; } catch (e) { /* 存不了就只是可能重複 */ }
+      const L = Object.keys(D.FIG).filter((n) => n !== last), n = L[Math.floor(Math.random() * L.length)]; try { localStorage.setItem(k, n); } catch (e) { /* 同上 */ } return n;
+    },
     // 電腦用滑鼠按住左右拖；手機和觸控板本來就能滑
     drag: (n) => {
       let x0 = 0, s0 = 0, on = false, moved = false; const cur = () => { n.style.cursor = n.scrollWidth > n.clientWidth + 2 ? 'grab' : ''; };

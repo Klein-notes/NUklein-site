@@ -29,6 +29,8 @@ export function siteLogic(name, s) {
   if (/\bL: \(d =>/.test(s)) R('L', /\bL: \(d => (?:\{[\s\S]*?return o; \}|\(\{[\s\S]*?\}\))\)\([\w.]+\)/, 'L: SITE.L');
   s = may(s, /toggle: \(\) => this\.setState\(\{ dark: !(?:s\.)?dark \}\)/g, 'toggle: () => SITE.toggle()');
   if (name.startsWith('SearchBox')) { R('L', /, L: \(ph \? 'Phone' : ''\) \+ 'Stages' \+ \(dark \? 'Dark' : ''\) \+ '\.dc\.html'/, ''); R('go', /k: x\.s\[1\], n: x\.s\[2\]/, "h: SITE.stage(x.s[0]), k: x.s[1], n: x.s[2]"); R('go-stage', / try \{ localStorage\.setItem\('go-stage', x\.s\[0\]\); \} catch \(e\) \{\}/, ''); }
+  // 角色統計每次打開隨機一個角色
+  if (/^(Phone)?Stats/.test(name)) R('隨機角色', /view: '伊得'/, 'view: SITE.randomChar()');
   if (/EventInfo/.test(name)) { R('L', / L: [^\n]*?'\.dc\.html',/, ''); R('go', /al: s\[1\], go: ev =>/, 'al: s[1], h: SITE.stage(s[0]), go: ev =>'); R('go-stage', / try \{ localStorage\.setItem\('go-stage', s\[0\]\); \} catch \(x\) \{\}/, ''); R('key', /EV\.find\(x => x\[1\] \+ '\|' \+ x\[2\] === key\)/, "EV.find(x => x[1] + '|' + x[2] === key)"); }
   s = may(s, /goS: \(\) => \{ try \{ localStorage\.setItem\('go-stage', sid\); \} catch \(e\) \{\} \},/g, 'goS: () => {},');
   if (/const J = \(\(\) =>/.test(s)) { R('J', /const J = \(\(\) => \{ try \{.*?catch \(e\) \{ return null; \} \}\)\(\);/, mod ? 'const J = null;' : "const J = !this.props.start || this.props.start === 'list' ? SITE.pickStage() : null;"); }
