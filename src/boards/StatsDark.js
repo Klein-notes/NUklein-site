@@ -12,7 +12,7 @@ const LET = { ssr: [['S', '#7CF5D8'], ['S', '#FFF04D'], ['R', '#FFC4FF']], sr: [
 const EL = { wood: '木', fire: '火', water: '水', light: '光', dark: '闇' }, CL = { atk: '攻擊', buf: '輔助', heal: '治癒', tank: '守護', debuf: '妨礙' };
 const face = i => { const c = DB[i], g = GLOW[c[5]], e = EL[c[3]], k = CL[c[4]]; return { n: c[1], c: c[2], alt: c[2] + '，' + c[1] + '，' + c[5].toUpperCase() + '，' + e + '屬性，' + k, pos: D.cardPos(i), im: D.cardSrc(i), iz: D.cardSet(i), edge: 'background:linear-gradient(135deg, ' + EDGE[c[5]] + ')', r: LET[c[5]].map(x => ({ t: x[0], s: 'color:' + x[1] + (g ? ';text-shadow:0 0 6px ' + g + ',0 1px 4px rgba(0,0,0,.9)' : '') })), e: U(e), k: U(k) }; };
 const BUST = D.BUST;
-const bust = (n, f) => { const b = BUST[n], h = 100 / (BUST['啖天'][1] + .02) * f[3] / FIG['啖天'][3], w = h * 1.1 * f[2] / f[3]; return ';--ph:' + h.toFixed(1) + '%;--pt:' + (2 / (BUST['啖天'][1] + .02)).toFixed(1) + '%;--pl:' + (50 - b[0] * w).toFixed(1) + '%'; };
+const bust = (n, f) => { const b = BUST[n], h = 100 / (BUST['啖天'][1] + .02) * f[1] / FIG['啖天'][1], w = h * 1.1 * f[2] / f[3]; return ';--ph:' + h.toFixed(1) + '%;--pt:' + (2 / (BUST['啖天'][1] + .02)).toFixed(1) + '%;--pl:' + (50 - b[0] * w).toFixed(1) + '%'; };
 const FIG = D.FIG;
 const C = D.C;
 const COL = D.COL;
