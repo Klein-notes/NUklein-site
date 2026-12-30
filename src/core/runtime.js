@@ -77,7 +77,9 @@ function drop(v) { // 收尾（ref、元件），不動畫面
 function remove(v) { drop(v); detach(v); }
 function detach(v) { if (v.t === 3) v.c.forEach(detach); else if (v.dom && v.dom.parentNode) v.dom.parentNode.removeChild(v.dom); }
 function patch(o, n, parent, before, ctx) {
-  if (o.t !== n.t || o.tag !== n.tag || o.name !== n.name || (o.t === 2 && o.key !== n.key)) {
+  // 換成另一張圖時整個換新的 <img>：沿用同一個的話，新圖下載完之前，舊圖會先被套上新圖的大小（看起來忽大忽小）
+  const swap = n.tag === 'img' && o.tag === 'img' && o.a.src !== n.a.src && n.a.src; if (swap) n.a = { loading: 'eager', decoding: 'sync', ...n.a };
+  if (swap || o.t !== n.t || o.tag !== n.tag || o.name !== n.name || (o.t === 2 && o.key !== n.key)) {
     const d = first(o) || before; mount(n, parent, d, ctx); remove(o); return;
   }
   if (n.t === 0) { n.dom = o.dom; if (o.s !== n.s) n.dom.nodeValue = n.s; return; }

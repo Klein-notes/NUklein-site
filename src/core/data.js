@@ -29,7 +29,7 @@ const trim = (a) => { while (a.length && !a[a.length - 1].length) a.pop(); retur
 const rows = (t) => (t || []).map((r) => [joined(lines(r.col1)), trim(lines(r.col2))]).filter((r) => r[0].length || r[1].some((l) => l.length));
 export const plain = (html) => blocks(html).map((b) => b.runs.map((r) => r[0]).join('')).filter((t) => t.trim()).join('\n');
 
-export const num = (id) => +String(id).slice(5);
+export const num = (id) => +String(id).replace(/\D+/g, '');
 const nb = (o) => String(o).replace(/\s+/g, ''), day = (s) => Date.parse(s + 'T00:00:00Z') / 864e5;
 const sd = (s) => s.split('-').map(Number).join('/');
 const bySort = (a, b) => (a.sortOrder ?? 0) - (b.sortOrder ?? 0);
@@ -127,21 +127,32 @@ export function usedImages(J) {
   return S;
 }
 
-const TYPE_COLOR = { 新活動: ['#c6def4', '#234a72'], 復刻活動: ['#cfe6dd', '#24493f'], 特殊契約: ['#e2dcd3', '#463d35'], 音像活動: ['#ece2c6', '#4d4326'], 復刻卡池: ['#cbe7ee', '#1f4a56'] };
+// 活動長條的底色 [淺色, 深色]。events.json 沒填 barColor 就照編號輪流用
+const BAR = [['#c6def4', '#234a72'], ['#f4d8d2', '#5c2f2d'], ['#cfe6dd', '#24493f'], ['#e2dcd3', '#463d35'], ['#dcd8f2', '#3b3763'], ['#ece2c6', '#4d4326'], ['#cbe7ee', '#1f4a56']];
+const mix = (a, b, k) => '#' + [1, 3, 5].map((i) => Math.round(parseInt(a.substr(i, 2), 16) * (1 - k) + parseInt(b.substr(i, 2), 16) * k).toString(16).padStart(2, '0')).join('');
 function home(D, J, E, cs, stOf, pu) {
-  const [y, m] = D.today.split('-').map(Number), first = (k) => new Date(Date.UTC(y, m - 1 + k, 1)), iso = (d) => d.toISOString().slice(0, 10);
-  const from = iso(first(-1)), to = iso(first(2)), T0 = day(from), SPAN = day(to) - T0, H = {};
-  H.T0 = T0; H.SPAN = SPAN; H.now = m + '/' + +D.today.slice(8);
-  H.months = [-1, 0, 1].map((k) => ({ l: first(k).getUTCMonth() + 1 + ' 月', d: day(iso(first(k + 1))) - day(iso(first(k))) }));
-  // 只放這三個月內開始的；超過一張卡的特殊契約不放
+  const [y, m] = D.today.split('-').map(Number), iso = (d) => d.toISOString().slice(0, 10), H = {};
+  // 排位置的先後：新活動和復刻活動、特殊契約、音像活動、復刻卡池；同類依開始日，各自放進最上面有空的一排
   const RANK = { 新活動: 0, 復刻活動: 0, 特殊契約: 1, 音像活動: 2, 復刻卡池: 3 };
-  const L = E.filter((e) => e.start >= from && e.start < to && !(e.type === '特殊契約' && (e.cards || []).length > 1)).sort((a, b) => RANK[a.type] - RANK[b.type] || (a.start < b.start ? -1 : 1)), ends = [];
-  H.EV = L.map((e) => { const a = day(e.start), z = day(e.end); let row = ends.findIndex((r) => r.every((x) => z <= x[0] || a >= x[1])); if (row < 0) row = ends.push([]) - 1; ends[row].push([a, z]);
-    const long = z - T0 > SPAN && z - a > 60, c = e.barColor || TYPE_COLOR[e.type] || TYPE_COLOR.新活動;
-    return { id: e.id, n: e.name.replace(/ 特殊契約PU$/, ''), sh: (e.homeName || (e.type === '特殊契約' ? pu(e) : e.name)) + (long ? '，到 ' + sd(e.end) : ''), t: e.type, s: e.start, e: e.end, b: e.image || '', c: cs(e).map((x) => num(x.id)), st: stOf(e), row, l: c[0], d: c[1], x: e.poolEnd ? '卡池開放到 ' + sd(e.poolEnd) : e.shopEnd ? '音像商城開放到 ' + sd(e.shopEnd) : e.note || '' }; });
-  H.rows = ends.length;
-  const main = H.EV.filter((e) => /活動$/.test(e.t) && e.t !== '音像活動'), live = main.filter((e) => e.s <= D.today && e.e >= D.today);
-  H.first = (live.sort((a, b) => (a.s < b.s ? 1 : -1))[0] || main.filter((e) => e.s <= D.today).sort((a, b) => (a.s < b.s ? 1 : -1))[0] || H.EV[0] || {}).id || '';
+  /** 一段時間軸：從 (y0, m0) 月開始共 n 個月，只放這段期間開始的活動；超過一張卡的特殊契約不放 */
+  const span = (y0, m0, n) => {
+    const first = (k) => new Date(Date.UTC(y0, m0 - 1 + k, 1)), from = iso(first(0)), to = iso(first(n)), T0 = day(from), SPAN = day(to) - T0, ends = [];
+    const L = E.filter((e) => e.start >= from && e.start < to && !(e.type === '特殊契約' && (e.cards || []).length > 1)).sort((a, b) => RANK[a.type] - RANK[b.type] || (a.start < b.start ? -1 : 1));
+    const EV = L.map((e) => {
+      const a = day(e.start), z = day(e.end); let row = ends.findIndex((r) => r.every((x) => z <= x[0] || a >= x[1])); if (row < 0) row = ends.push([]) - 1; ends[row].push([a, z]);
+      const long = z - T0 > SPAN && z - a > 60, c = e.barColor || BAR[num(e.id) % BAR.length];
+      return { id: e.id, n: e.name.replace(/ 特殊契約PU$/, ''), sh: (e.homeName || (e.type === '特殊契約' ? pu(e) : e.name)) + (long ? '，到 ' + sd(e.end) : ''), t: e.type, s: e.start, e: e.end, b: e.image || '', c: cs(e).map((x) => num(x.id)), st: stOf(e), row, l: c[0], d: c[1], kl: mix(c[0], '#1b2342', 0.16), kd: mix(c[1], '#e8ebf3', 0.16), x: e.poolEnd ? '卡池開放到 ' + sd(e.poolEnd) : e.shopEnd ? '音像商城開放到 ' + sd(e.shopEnd) : e.note || '' };
+    });
+    return { T0, SPAN, EV, rows: ends.length, months: Array.from({ length: n }, (_, k) => ({ l: first(k).getUTCMonth() + 1 + ' 月', d: day(iso(first(k + 1))) - day(iso(first(k))) })) };
+  };
+  Object.assign(H, span(y, m - 1, 3)); H.now = m + '/' + +D.today.slice(8);
+  const big = (L) => L.filter((e) => e.t === '新活動' || e.t === '復刻活動'), late = (L) => L.slice().sort((a, b) => (a.s < b.s ? 1 : -1))[0];
+  H.first = (late(big(H.EV).filter((e) => e.s <= D.today && e.e >= D.today)) || late(big(H.EV).filter((e) => e.s <= D.today)) || H.EV[0] || {}).id || '';
+  // 點年份：那一年從 1 月排到 12 月（今年排到下個月），左右拖著看
+  const Y = {}; H.year = (v) => Y[v] || (Y[v] = span(v, 1, v === y ? Math.max(12, m + 1) : 12));
+  H.pick = (v) => { if (v === y) return H.first; const L = H.year(v).EV; return ((big(L).length ? big(L) : L).slice().sort((a, b) => (a.s < b.s ? -1 : 1))[0] || {}).id || ''; };
+  H.find = (id) => H.EV.concat(...D.YEARS.map((v) => H.year(v).EV)).find((e) => e.id === id) || H.year(D.YEARS[D.YEARS.length - 1]).EV[0];
+  H.maxRows = Math.max(H.rows, ...D.YEARS.map((v) => H.year(v).rows));
   // 關卡入口：忘卻遺跡、魔法檢定所，還有正在復刻、尚未移到過往的活動高難
   const cur = D.SD.st.filter((s) => !s.past), season = (n) => { const s = cur.find((x) => x.ch.startsWith(n)); return s ? (/第\s*(\S+)\s*季/.exec(s.ch) || [0, ''])[1] : ''; };
   H.tiles = ['忘卻遺跡', '魔法檢定所'].map((n) => ({ s: n, n, sub: '', no: season(n), u: '季' }));

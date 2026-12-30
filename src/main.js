@@ -16,7 +16,7 @@ const small = matchMedia('(max-width: 1099px), (max-height: 500px) and (pointer:
 const isDark = () => (themePref() ? themePref() === 'dark' : nightOS.matches);
 
 let D, SITE, view = null, dark = isDark(), teams = {}, seo, swapping = 0;
-const defs = {}, wait = {};
+const defs = {}, wait = {}, hold = [];
 
 function makeSite() {
   // 圖
@@ -34,6 +34,14 @@ function makeSite() {
     open: (k) => { location.href = url(PAGES[k].file); },
     year: () => { const y = +query.get('y'); return /^(list|special)$/.test(page) && D.YEARS.includes(y) ? y : D.Y; },
     teams: () => teams,
+    // 電腦用滑鼠按住左右拖；手機和觸控板本來就能滑
+    drag: (n) => {
+      let x0 = 0, s0 = 0, on = false, moved = false; const cur = () => { n.style.cursor = n.scrollWidth > n.clientWidth + 2 ? 'grab' : ''; };
+      n.addEventListener('pointerenter', cur); n.addEventListener('pointerdown', (e) => { if (e.pointerType !== 'mouse' || e.button) return; on = true; moved = false; x0 = e.clientX; s0 = n.scrollLeft; });
+      n.addEventListener('dragstart', (e) => e.preventDefault());
+      n.addEventListener('pointermove', (e) => { if (!on) return; if (!e.buttons) { on = false; return; } const d = e.clientX - x0; if (!moved && Math.abs(d) < 5) return; if (!moved) { moved = true; n.setPointerCapture(e.pointerId); } n.scrollLeft = s0 - d; });
+      n.addEventListener('pointerup', () => { on = false; setTimeout(() => { moved = false; }); }); n.addEventListener('click', (e) => { if (moved) { e.preventDefault(); e.stopPropagation(); } }, true);
+    },
     toggle: () => { dark = !dark; saveTheme(dark ? 'dark' : 'light'); show(); },
     pickStage: () => { const id = document.body.dataset.stage || query.get('id'), s = D.stage[id]; if (s) return [s.past ? '過往關卡' : '全部', id]; const v = query.get('s'); return v && (v === '過往關卡' || D.SD.st.some((x) => !x.past && x.ch.split(' ')[0] === v)) ? [v] : null; },
   };
@@ -95,5 +103,7 @@ small.addEventListener('change', () => show()); nightOS.addEventListener('change
   const [S, ...all] = await Promise.all(['seo', ...FILES].map(json)); await first; seo = S;
   D = build(Object.fromEntries(FILES.map((f, i) => [f, all[i]])), todayTW()); makeSite(); await show();
   onOutsideChange((k) => { if (k === null || k === 'myTeams') { teams = loadTeams(); view.each((x) => { if (x.state && 'T' in x.state && page !== 'mod') x.setState({ T: teams }); }); } else view.each((x) => x.forceUpdate()); });
+  // 角色全身圖先下載好，切換角色時才不會等
+  if (/^(stats|timeline)$/.test(page)) (window.requestIdleCallback || setTimeout)(() => Object.values(D.FIG).forEach((f) => { const i = new Image(); i.fetchPriority = 'low'; i.src = D.src(f[0]); hold.push(i); }));
   trackVisit(page === 'home' ? 'index' : page === 'stages' && document.body.dataset.stage ? 'stage-detail' : PAGES[page].file.replace('.html', ''), document.body.dataset.stage);
 })().catch((e) => { console.error(e); box.innerHTML = '<p style="padding:48px 24px;text-align:center;font-family:sans-serif">資料讀取失敗，請重新整理。</p>'; });
