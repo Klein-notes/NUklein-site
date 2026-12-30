@@ -73,7 +73,7 @@ tg: df[1].map(i => ({ l: TAGS[i], p: tint(i), s: 'background:' + col[1], pick: (
 }
 }
 const THEME = {
-light: '--g1:#0b7564;--g2:#8a6210;--g3:#b03a2a;--ti:#4a5a8c;--tt:#5d6a92;--kb:#ad1f66;--kn:#0f5c96;--kd:#6638bd;--kt:#755300;--aq:#c4cbe1;--pk:#1f2a5a;--on-pk:#f4f6fb;--bg:#f1f4f8;--well:#d5deed;--tile:#1f2a5a;--on-tile:#f4f6fb;--ink:#1b2342;--soft:#5b6480;--line:#c6cddb;--on-ac:#ffffff;--badge:#3a4468;--r:10px;--ac:#b92a22;--deep:#1f2a5a;--on-deep:#f4f6fb;color-scheme:light',
+light: '--g1:#0da589;--g2:#c7a11a;--g3:#dc422e;--ti:#4a5a8c;--tt:#5d6a92;--kb:#ad1f66;--kn:#0f5c96;--kd:#6638bd;--kt:#755300;--aq:#c4cbe1;--pk:#1f2a5a;--on-pk:#f4f6fb;--bg:#f1f4f8;--well:#d5deed;--tile:#1f2a5a;--on-tile:#f4f6fb;--ink:#1b2342;--soft:#5b6480;--line:#c6cddb;--on-ac:#ffffff;--badge:#3a4468;--r:10px;--ac:#b92a22;--deep:#1f2a5a;--on-deep:#f4f6fb;color-scheme:light',
 dark: '--g1:#6fd6c0;--g2:#e0c07c;--g3:#f08a78;--kb:#ff9ec7;--kn:#8ecdf2;--kd:#c3a6f7;--kt:#f2e07a;--aq:#c4cbe1;--pk:#c4cbe1;--on-pk:#1b1b1e;--bg:#1b1b1e;--well:#393943;--tile:#1b1b1e;--on-tile:#e8ebf3;--ink:#e8ebf3;--soft:#a2abc2;--line:#46464f;--on-ac:#2a1013;--badge:#3a4468;--r:10px;--ac:#ff8a7a;--deep:#26304f;--on-deep:#eef1f8;color-scheme:dark' };
 return Component;
 };

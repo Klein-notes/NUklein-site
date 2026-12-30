@@ -56,7 +56,7 @@ for (const [k, p] of Object.entries(PAGES)) { const s = seo.pages[k], title = s.
 const keep = new Set();
 for (const s of D.SD.st) {
   const f = stageFile(s.id), raw = J.stages.find((x) => x.id === s.id); keep.add(path.basename(decodeURIComponent(f)));
-  const body = `<h1>${h(`新世界狂歡 ${name(s)} 攻略`)}</h1><p>敵人：${h(s.e.map((e) => e[0] + (e[3] ? `（${e[3]}）` : '')).join('、'))}</p>${plain(raw.guide).split('\n').map((l) => `<p>${h(l)}</p>`).join('')}${(raw.roundTable || []).map((r) => `<p>${h([plain(r.col1), plain(r.col2)].filter(Boolean).join('：').replace(/\n/g, ' '))}</p>`).join('')}${nav('../')}`;
+  const body = `<h1>${h(`新世界狂歡 ${name(s)} 攻略`)}</h1><p>敵人：${h(s.e.map((e) => e[0] + (e[3] ? `（${e[3]}）` : '')).join('、'))}</p>${s.src ? `<p>${h(s.src[0])}</p>${s.src[2] ? `<p><a href="${h(s.src[2])}">${h(s.src[1])}</a></p>` : ''}<p>${h(s.src[3])}</p>` : ''}${plain(raw.guide).split('\n').map((l) => `<p>${h(l)}</p>`).join('')}${(raw.roundTable || []).map((r) => `<p>${h([plain(r.col1), plain(r.col2)].filter(Boolean).join('：').replace(/\n/g, ' '))}</p>`).join('')}${nav('../')}`;
   write(decodeURIComponent(f), doc({ up: '../', page: 'stages', stage: s.id, title: stageTitle(seo, s), desc: stageDescription(seo, s), file: f, body })); urls.push(f);
 }
 for (const f of fs.readdirSync(path.join(root, 'stage'))) if (!keep.has(f)) console.log('這一關已經不在 stages.json，可以刪掉：stage/' + f);

@@ -22,6 +22,8 @@ export function blocks(html) {
   }
   return out.filter((b) => !(b.cont && !b.runs.length));
 }
+// 轉載資訊：[來源說明, 連結文字, 連結網址, 感謝文字]，全部沒填就不顯示
+const source = (o) => { const u = o && /^https?:\/\//i.test(o.linkUrl || '') ? o.linkUrl : '', a = o ? [o.text || '', u ? o.linkText || u : '', u, o.thanks || ''] : []; return a.some(Boolean) ? a : null; };
 const lines = (html) => blocks(html).map((b) => b.runs);
 const guide = (html) => { const o = []; for (const b of blocks(html)) { const last = o[o.length - 1]; if (b.k === 'hr') { if (last && last[0] === 3) o.pop(); o.push([1]); } else if (!b.runs.some((r) => r[0].trim())) { if (last && last[0] !== 3 && last[0] !== 1) o.push([3]); } else o.push([b.k === 'li' ? 2 : 0, b.runs]); } if (o.length && o[o.length - 1][0] === 3) o.pop(); return o; };
 const joined = (L) => { const a = []; L.forEach((l, i) => { if (i && a.length) a[a.length - 1] = [a[a.length - 1][0] + '\n', ...a[a.length - 1].slice(1)]; a.push(...l); }); return a; };
@@ -68,7 +70,7 @@ export function build(J, today) {
   const st = J.stages.filter((s) => !s.hidden).slice().sort(bySort);
   const five = (m) => [0, 1, 2, 3, 4].map((i) => (m && m[i] ? num(m[i]) : 0));
   D.SD = {
-    st: st.map((s) => ({ id: s.id, ch: s.chapter, o: s.order, past: s.archived ? 1 : 0, rb: s.rowBreak ? 1 : 0, e: (s.enemies || []).map((e) => [e.name, e.elementId || '', enemies.push(e) - 1, e.note || '']), g: guide(s.guide), r: rows(s.roundTable), off: (teams[s.id] || []).map((t) => [t.name, five(t.members), t.note || '']) })),
+    st: st.map((s) => ({ id: s.id, ch: s.chapter, o: s.order, past: s.archived ? 1 : 0, rb: s.rowBreak ? 1 : 0, e: (s.enemies || []).map((e) => [e.name, e.elementId || '', enemies.push(e) - 1, e.note || '']), g: guide(s.guide), src: source(s.source), r: rows(s.roundTable), off: (teams[s.id] || []).map((t) => [t.name, five(t.members), t.note || '']) })),
     mod: Object.fromEntries(Object.entries(J['mod-teams']).map(([k, v]) => [k, [five(v.members), rows(v.roundTable)]])),
     ord: S.seriesOrder || [],
   };

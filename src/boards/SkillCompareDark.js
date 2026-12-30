@@ -10,7 +10,7 @@ const TAGS = D.TAGS;
 const KW = { '必殺': '--kb', '普攻': '--kn', '持續': '--kd', '觸發': '--kt' };
 const tint = i => TAGS[i].split(/(必殺|普攻|持續|觸發)/).filter(Boolean).map(w => ({ t: w, s: KW[w] ? 'color:var(' + KW[w] + ');font-weight:700' : '' }));
 const yes = v => v === true || v === 'true';
-const TH = { light: '--gt:#c2a663;--gl:#d0c29f;--gb:#bb9e5f;--bl:#cbb171;--g1:#0b7564;--g2:#8a6210;--g3:#b03a2a;--bg:#f1f4f8;--ink:#1b2342;--soft:#5b6480;--line:#c6cddb;--wash:linear-gradient(160deg,#F5F1E5 38%,#F2F4F8 100%);--kb:#e3a0c1;--kn:#77b5e4;--kd:#c1a0ff;--kt:#eabc62;color-scheme:light',
+const TH = { light: '--gt:#c2a663;--gl:#d0c29f;--gb:#bb9e5f;--bl:#cbb171;--g1:#0da589;--g2:#c7a11a;--g3:#dc422e;--bg:#f1f4f8;--ink:#1b2342;--soft:#5b6480;--line:#c6cddb;--wash:linear-gradient(160deg,#F5F1E5 38%,#F2F4F8 100%);--kb:#e3a0c1;--kn:#77b5e4;--kd:#c1a0ff;--kt:#eabc62;color-scheme:light',
 dark: '--g1:#6fd6c0;--g2:#e0c07c;--g3:#f08a78;--bg:#1b1b1e;--ink:#e8ebf3;--soft:#a2abc2;--line:#5a5a72;--wash:linear-gradient(180deg,#464661 1%,#2a2a33 100%);--kb:#ff9ec7;--kn:#8ecdf2;--kd:#c3a6f7;--kt:#f2e07a;color-scheme:dark' };
 const DD = D.DD;
 const IMM = [39, 40, 41];
