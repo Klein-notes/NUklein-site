@@ -9,6 +9,8 @@ body{margin:0}
 .pre{opacity:0;max-width:800px;margin:0 auto;padding:24px 20px;font:15px/1.8 sans-serif}
 .nf{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:17px/1.8 "Noto Sans TC",sans-serif;color:#5b6480}
 .nf a{color:#c2a663}
+.nf h1,.nf p{margin:0;font-weight:400}
+.nf h1{font-size:24px}
 html.dk .nf{color:#a2abc2}
 /* 圖示和圖片只能點，不能拖、不會被選取反白 */
 #app img,#app svg{-webkit-user-drag:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}

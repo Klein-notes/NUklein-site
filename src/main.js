@@ -108,7 +108,10 @@ small.addEventListener('change', () => show()); nightOS.addEventListener('change
   const json = (n) => fetch(url(`data/${n}.json`)).then((r) => { if (!r.ok) throw Error(`${n}.json ${r.status}`); return r.json(); });
   safeCopy(); teams = loadTeams(); const first = import(`./boards/${boardOf(page, small.matches, dark)}.js`);
   const [S, ...all] = await Promise.all(['seo', ...FILES].map(json)); await first; seo = S;
-  D = build(Object.fromEntries(FILES.map((f, i) => [f, all[i]])), todayTW()); makeSite(); await show();
+  D = build(Object.fromEntries(FILES.map((f, i) => [f, all[i]])), todayTW()); makeSite();
+  // 隱藏或已經沒有的關卡，用舊連結打開時和舊站一樣顯示找不到
+  if (page === 'stages' && document.body.dataset.stage && !D.stage[document.body.dataset.stage]) { box.innerHTML = `<div class="nf"><h1>找不到這個關卡</h1><p>可能已被移除，請回到關卡列表重新選擇。</p><a href="${url('stages.html')}">關卡列表</a></div>`; document.title = '找不到這個關卡｜卡萊因攻略'; return; }
+  await show();
   onOutsideChange((k) => { if (k === null || k === 'myTeams') { teams = loadTeams(); view.each((x) => { if (x.state && 'T' in x.state && page !== 'mod') x.setState({ T: teams }); }); } else view.each((x) => x.forceUpdate()); });
   // 角色全身圖先下載好，切換角色時才不會等
   if (/^(stats|timeline)$/.test(page)) (window.requestIdleCallback || setTimeout)(() => Object.values(D.FIG).forEach((f) => { const i = new Image(); i.fetchPriority = 'low'; i.src = D.src(f[0]); hold.push(i); }));

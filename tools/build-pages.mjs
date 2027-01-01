@@ -59,6 +59,8 @@ for (const s of D.SD.st) {
   const body = `<h1>${h(`新世界狂歡 ${name(s)} 攻略`)}</h1><p>敵人：${h(s.e.map((e) => e[0] + (e[3] ? `（${e[3]}）` : '')).join('、'))}</p>${s.src ? `<p>${h(s.src[0])}</p>${s.src[2] ? `<p><a href="${h(s.src[2])}">${h(s.src[1])}</a></p>` : ''}<p>${h(s.src[3])}</p>` : ''}${plain(raw.guide).split('\n').map((l) => `<p>${h(l)}</p>`).join('')}${(raw.roundTable || []).map((r) => `<p>${h([plain(r.col1), plain(r.col2)].filter(Boolean).join('：').replace(/\n/g, ' '))}</p>`).join('')}${nav('../')}`;
   write(decodeURIComponent(f), doc({ up: '../', page: 'stages', stage: s.id, title: stageTitle(seo, s), desc: stageDescription(seo, s), file: f, body })); urls.push(f);
 }
+// 隱藏的關卡：網址留著，但不放內容、不給 Google 收錄；取消隱藏後重跑就會恢復
+for (const id of D.hidden) { const f = decodeURIComponent(stageFile(id)); keep.add(path.basename(f)); write(f, doc({ up: '../', page: 'stages', stage: id, title: '找不到這個關卡｜卡萊因攻略', desc: '', file: f, noindex: true, body: '<h1>找不到這個關卡</h1>' })); }
 for (const f of fs.readdirSync(path.join(root, 'stage'))) if (!keep.has(f)) console.log('這一關已經不在 stages.json，可以刪掉：stage/' + f);
 write('sitemap.xml', `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((u) => `<url><loc>${h(base + u)}</loc></url>`).join('\n')}\n</urlset>\n`);
 write('404.html', doc({ up: base, page: 'home', title: '找不到這一頁｜卡萊因攻略', desc: '', file: '404.html', noindex: true, body: '' }).replace(/<script type="module".*?<\/script>/, '').replace(/<div id="app">[\s\S]*<\/noscript>/, `<div class="nf"><p>找不到這一頁</p><a href="${base}">回首頁</a></div>`));

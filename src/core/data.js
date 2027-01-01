@@ -69,6 +69,7 @@ export function build(J, today) {
   const teams = Object.fromEntries(J['stage-teams'].map((x) => [x.stageId, x.teams])), S = J['site-settings'];
   const st = J.stages.filter((s) => !s.hidden).slice().sort(bySort);
   const five = (m) => [0, 1, 2, 3, 4].map((i) => (m && m[i] ? num(m[i]) : 0));
+  D.hidden = J.stages.filter((s) => s.hidden).map((s) => s.id);
   D.SD = {
     st: st.map((s) => ({ id: s.id, ch: s.chapter, o: s.order, past: s.archived ? 1 : 0, rb: s.rowBreak ? 1 : 0, e: (s.enemies || []).map((e) => [e.name, e.elementId || '', enemies.push(e) - 1, e.note || '']), g: guide(s.guide), src: source(s.source), r: rows(s.roundTable), off: (teams[s.id] || []).map((t) => [t.name, five(t.members), t.note || '']) })),
     mod: Object.fromEntries(Object.entries(J['mod-teams']).map(([k, v]) => [k, [five(v.members), rows(v.roundTable)]])),
@@ -157,7 +158,7 @@ function home(D, J, E, cs, stOf, pu) {
   H.maxRows = Math.max(H.rows, ...D.YEARS.map((v) => H.year(v).rows));
   // 關卡入口：忘卻遺跡、魔法檢定所，還有正在復刻、尚未移到過往的活動高難
   const cur = D.SD.st.filter((s) => !s.past), season = (n) => { const s = cur.find((x) => x.ch.startsWith(n)); return s ? (/第\s*(\S+)\s*季/.exec(s.ch) || [0, ''])[1] : ''; };
-  H.tiles = ['忘卻遺跡', '魔法檢定所'].map((n) => ({ s: n, n, sub: '', no: season(n), u: '季' }));
+  H.tiles = ['忘卻遺跡', '魔法檢定所'].map((n) => ({ s: n, n, sub: '', no: season(n), u: '季', off: !cur.some((s) => s.ch.startsWith(n)) })); // off：整個系列都隱藏，入口不顯示
   [...new Set(cur.map((s) => s.ch).filter((c) => c.includes('高難')))].forEach((ch) => { const a = cur.filter((s) => s.ch === ch), e = E.find((x) => (x.stages || []).some((id) => a.some((s) => s.id === id))); if (e && e.type.startsWith('復刻')) H.tiles.push({ s: ch.split(' ')[0], n: ch.split(' ')[0], sub: '復刻', no: String(a.length), u: '關' }); });
   H.tiles = H.tiles.slice(0, 4); H.news = J.home.news.map((n) => ({ d: sd(n.date), t: n.text })); H.hero = J.home.heroImage; H.heroAlt = J.home.heroAlt || ''; H.heroPos = J.home.heroPosition || '';
   return H;
